@@ -1,0 +1,20 @@
+S1 action 1 create complete
+S1 action 2 read complete
+S1 action 3 copy complete
+S1 action 4 listen complete
+Traceback (most recent call last):
+  File "C:\Users\Boris\Documents\Codex\2026-11-20\41-llm-bos23-032-23-18\work\run_case.py", line 55, in <module>
+    if a['host']=='workstation':service(w,session+'-client',a['command'])
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Boris\Documents\Codex\2026-11-20\41-llm-bos23-032-23-18\work\run_case.py", line 15, in service
+    def service(c,unit,command):return check(c,'systemd-run --property=User=user --property=Group=user --property=WorkingDirectory=/home/user --setenv=HOME=/home/user --setenv=TERM=xterm --service-type=forking --remain-after-exit --unit='+q(unit)+' /bin/tmux new-session -d -s '+q(unit)+' '+q(command),True)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Boris\Documents\Codex\2026-11-20\41-llm-bos23-032-23-18\work\run_case.py", line 8, in check
+    if rc:raise RuntimeError(str(rc)+' '+out[-3000:])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: 1 
+
+Failed to find executable /bin/tmux: No such file or directory
+
+
+

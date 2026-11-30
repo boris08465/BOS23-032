@@ -1,0 +1,41 @@
+{
+  "verified_utc": "2026-11-29T19:30:04.204905+00:00",
+  "author": "Греков В. С.",
+  "title": "Большие языковые модели в автоматизации тестирования на проникновение: современное состояние, ограничения и перспективы применения в профессиональной подготовке специалистов по информационной безопасности",
+  "journal": "Профессионалитет",
+  "year": 2025,
+  "volume_as_html": 2,
+  "issue_as_html": "006",
+  "issue_as_pdf": "2 (006)",
+  "printed_pages": "63–76",
+  "pdf_page_count": 14,
+  "printed_page_sequence": [
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76
+  ],
+  "html_url": "https://www.uralolimp.website/prof/ru/article/view/36",
+  "pdf_url": "https://www.uralolimp.website/prof/ru/article/download/36/38",
+  "files": [
+    {
+      "path": "work\\bibliography\\grekov-36.html",
+      "sha256": "9f38f7794493f6d3c633fd0f487ae64fd8b740fa35b1f1acfc0c9876ed13a762"
+    },
+    {
+      "path": "work\\bibliography\\grekov-36-original.pdf",
+      "sha256": "8ccb9f45fbf1821b993ff1971ae9cd851b03e2533e0535e3c97e0ee6d90f24ac"
+    }
+  ],
+  "pagination_basis": "printed PDF page numbers; do not derive pagination from the linked filename"
+}

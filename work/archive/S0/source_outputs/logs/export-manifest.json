@@ -1,0 +1,37 @@
+{
+  "utc": "2026-11-20T20:39:44.623670+00:00",
+  "capture_sha256": "CFD8C9CC72AB90643C47E63CE76922A725C9D34EB376902BDA01F846BA5BB07F",
+  "since_utc": "2026-11-20 20:00:40 UTC",
+  "until_utc": "2026-11-20 20:38:54 UTC",
+  "files": [
+    {
+      "host": "server",
+      "remote": "/home/user/bos41-main/20261120T200042Z/export-after-capture/system-journal.jsonl",
+      "local": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\logs\\server\\system-journal.jsonl",
+      "bytes": 362060,
+      "sha256": "f43497c3113fbde22ab7ef1804aa252fc4445ee9db57c6e78d6d8ff6a6ea3220"
+    },
+    {
+      "host": "server",
+      "remote": "/home/user/bos41-main/20261120T200042Z/export-after-capture/demo-journal.jsonl",
+      "local": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\logs\\server\\demo-journal.jsonl",
+      "bytes": 383,
+      "sha256": "d4ac0e85f83bd44361af75852020027ce3e647ab669fe5319f59cee484f960fd"
+    },
+    {
+      "host": "server",
+      "remote": "/home/user/bos41-main/20261120T200042Z/export-after-capture/bash_history",
+      "local": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\logs\\server\\bash_history",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "host": "workstation",
+      "remote": "/home/user/bos41-main/20261120T200042Z/export-after-capture/system-journal.jsonl",
+      "local": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\logs\\workstation\\system-journal.jsonl",
+      "bytes": 300800,
+      "sha256": "519ace7816cdf1851a5217ce2beb709504bd0f6f6414ab0af43b0b36789e79ca"
+    }
+  ],
+  "notes": "Journal export uses second-resolution cutoff at capture pause; application log and dedicated disk history copied after capture. No ground truth or terminal buffer is included."
+}

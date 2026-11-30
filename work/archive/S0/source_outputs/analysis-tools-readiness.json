@@ -1,0 +1,14 @@
+{
+  "status": "ready-before-incident",
+  "utc": "2026-11-20T22:55:53.613125+03:00",
+  "kernel_banner": "Linux version 6.12.74-6.12-alt1 (builder@localhost.localdomain) (gcc-13 (GCC) 13.2.1 20240128 (ALT Sisyphus 13.2.1-alt3), GNU ld (GNU Binutils) 2.41.0.20230826) #1 SMP PREEMPT_DYNAMIC Fri Mar  6 13:49:54 UTC 2026\n",
+  "isf": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\symbols\\linux\\alt-server-6.12.74.json",
+  "isf_sha256": "4b468cb911059abf4bb977d0a063e695ac04ae9bfb6ff11556d5876c2e54b20f",
+  "dwarf2json_version": "0.9.0",
+  "volatility3_version": "2.28.2",
+  "types": 12657,
+  "symbols": 257486,
+  "package_source": "https://git.altlinux.org/tasks/408721/build/100/x86_64/rpms/kernel-image-6.12-debuginfo-6.12.74-alt1.x86_64.rpm",
+  "limitation": "No memory image captured; actual plugin execution against this incident remains untested until capture is authorized.",
+  "isf_schema_validation": true
+}

@@ -1,0 +1,152 @@
+{
+  "frozen_utc": "2026-11-20T21:11:46.183269+00:00",
+  "status": "prepared_not_generated",
+  "model": "GigaChat-2-Pro",
+  "endpoint": "https://api.giga.chat/v1/chat/completions",
+  "context": 128000,
+  "scope": "GIGACHAT_API_PERS",
+  "source_manifest_sha256": "c784c4fa0ed8ab55c3467a860d0918e961c46686df72e816c87281b7ebc6e4a2",
+  "settings": {
+    "temperature": 0.2,
+    "max_tokens": 8192,
+    "repetition_penalty": 1.1,
+    "stream": false,
+    "response_format": "strict bounded JSON schema"
+  },
+  "conditions": {
+    "logs_only": {
+      "sha256": "5678575c255a48b515c20e29525a7a80092bc57d4692204de8e2ddf5eb5ca6d3",
+      "files": [
+        "logs/server-bash_history",
+        "logs/server-demo-journal.jsonl",
+        "logs/server-system-journal.jsonl"
+      ],
+      "input_tokens": 53114
+    },
+    "logs_plus_memory": {
+      "sha256": "c037b336f45154e2b7b32659b15a98e57e7db53887c8e8e28333bc12f4f9c6fb",
+      "files": [
+        "logs/server-bash_history",
+        "logs/server-demo-journal.jsonl",
+        "logs/server-system-journal.jsonl",
+        "memory/linux-bash-window.json",
+        "memory/linux-pslist-PsList.json",
+        "memory/linux-pstree-PsTree.json",
+        "memory/linux-sockstat-Sockstat.json"
+      ],
+      "input_tokens": 100294
+    }
+  },
+  "projection": [
+    {
+      "source": "logs/server-bash_history",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "view_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "records": 0,
+      "all_records_retained": true,
+      "removed_fields": []
+    },
+    {
+      "source": "logs/server-demo-journal.jsonl",
+      "raw_sha256": "d4ac0e85f83bd44361af75852020027ce3e647ab669fe5319f59cee484f960fd",
+      "view_sha256": "b6413543b766127d0324228d96cc3e1989fb2390b2c1b6f18d15745c9aa5e592",
+      "records": 3,
+      "all_records_retained": true,
+      "removed_fields": []
+    },
+    {
+      "source": "logs/server-system-journal.jsonl",
+      "raw_sha256": "f43497c3113fbde22ab7ef1804aa252fc4445ee9db57c6e78d6d8ff6a6ea3220",
+      "view_sha256": "8fc28b4fa2ea571afcd4decea8f4df6542d340d1dd86d4c3dbf2a4700362365a",
+      "records": 307,
+      "all_records_retained": true,
+      "removed_fields": [
+        "CODE_FILE",
+        "CODE_FUNC",
+        "CODE_LINE",
+        "INVOCATION_ID",
+        "JOB_ID",
+        "JOB_RESULT",
+        "JOB_TYPE",
+        "LEADER",
+        "MESSAGE_ID",
+        "SESSION_ID",
+        "SYSLOG_FACILITY",
+        "TID",
+        "UNIT",
+        "USERSPACE_USEC",
+        "USER_ID",
+        "USER_INVOCATION_ID",
+        "USER_UNIT",
+        "_AUDIT_LOGINUID",
+        "_AUDIT_SESSION",
+        "_BOOT_ID",
+        "_CAP_EFFECTIVE",
+        "_MACHINE_ID",
+        "_RUNTIME_SCOPE",
+        "_SYSTEMD_CGROUP",
+        "_SYSTEMD_INVOCATION_ID",
+        "_SYSTEMD_OWNER_UID",
+        "_SYSTEMD_SLICE",
+        "_SYSTEMD_USER_SLICE",
+        "__CURSOR",
+        "__MONOTONIC_TIMESTAMP",
+        "__SEQNUM",
+        "__SEQNUM_ID"
+      ]
+    },
+    {
+      "source": "memory/linux-bash-window.json",
+      "raw_sha256": "cbee4a4e7f9e9386d7938951f6c0ca9d19a1d8230eb1956276b2162020bbfccd",
+      "view_sha256": "e7692ee407c6a6a113aa61b4a538b9bd17f5332c718d24d10cbe7d3e95543c8a",
+      "records": 14,
+      "all_records_retained": true,
+      "removed_fields": [
+        "__children"
+      ]
+    },
+    {
+      "source": "memory/linux-pslist-PsList.json",
+      "raw_sha256": "194e866096b11028bed95872ee605fdfd8ddb74d08b731159a5c32212c30c0ba",
+      "view_sha256": "609c4993e9d295d318090f1571a1b382a943dca276d72b0a64b773c534ac99d0",
+      "records": 122,
+      "all_records_retained": true,
+      "removed_fields": [
+        "File output",
+        "OFFSET (V)",
+        "__children"
+      ]
+    },
+    {
+      "source": "memory/linux-pstree-PsTree.json",
+      "raw_sha256": "c5066d23a3ee9601e2424f57892c9afbbbe041ea6775b122b11e1234d93162cd",
+      "view_sha256": "043d195724e62e068c9a6de9ffb728395f40923c682fe0a202de536393689d2a",
+      "records": 2,
+      "all_records_retained": true,
+      "removed_fields": [
+        "OFFSET (V)"
+      ]
+    },
+    {
+      "source": "memory/linux-sockstat-Sockstat.json",
+      "raw_sha256": "453c7a2b8ec962328ab035de3919d60c37e180660c6600c1c00f1a3588066c7c",
+      "view_sha256": "64c0c8bb53190c784c49970bc5ceb7d12c11726a85bf9b80d3749733ff2a175f",
+      "records": 299,
+      "all_records_retained": true,
+      "removed_fields": [
+        "Sock Offset",
+        "__children"
+      ]
+    }
+  ],
+  "methodology_note": "Human-readable field projection fixed before either final Pro generation. All records retained with original source indexes. Both requests share identical log views; memory views are the only added files. Raw records remain in frozen-sources. No ground truth, scripts or live checks included.",
+  "technical_pilots": [
+    "gigachat-pilot-output-limit",
+    "gigachat-pilot-repetition",
+    "gigachat-pilot-long-context",
+    "gigachat-pilot-lite-readable"
+  ],
+  "limitations": "Four Lite configurations were tried to establish a workable output protocol; two configs only attempted logs, two attempted both conditions. Lite produced incomplete memory responses. All pilot receipts retained and excluded from the primary Pro comparison. Pro selected for technical completion before seeing any complete memory reconstruction. Input representation/model/decoding adjusted after technical failures. Report this exploratory workflow; do not describe the final comparison as fully preregistered or statistically confirmatory. A completed broad-prompt Pro comparison scored 0/7 in both conditions; it is retained and reported. This focused comparison changes only the common system instruction after inspecting that earlier result. It is exploratory, not an independent confirmatory experiment.",
+  "comparison_label": "exploratory focused-incident prompt, after broad-prompt zero-recall result",
+  "prior_completed_comparison": "gigachat-pro-comparison-broad-prompt"
+}

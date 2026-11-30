@@ -1,0 +1,338 @@
+{
+  "created_utc": "2026-11-29T18:51:11.693403+00:00",
+  "requests": 36,
+  "independent_incidents": 3,
+  "conditions": 2,
+  "stochastic_methods": 2,
+  "generations_per_combination": 3,
+  "conservative_token_budget_utf8_bytes_plus_output": 643443,
+  "quota_pro_before": 39732237,
+  "paid_top_up": false,
+  "contexts": "Fresh two-message API context for every call; no tool access, reference, other scenarios or prior answers. API transport is outside analyst jail.",
+  "jobs": [
+    {
+      "case": "S1",
+      "source": "LM",
+      "method": "M3",
+      "rep": 1,
+      "request": "outputs\\series\\S1\\LM\\M3-1-request.json",
+      "sha256": "214e17e6ac864c59d30be2fc315330e7b8d68693369a59399ea86be163f7f8a9",
+      "utf8_bytes": 21065
+    },
+    {
+      "case": "S1",
+      "source": "LM",
+      "method": "M2",
+      "rep": 1,
+      "request": "outputs\\series\\S1\\LM\\M2-1-request.json",
+      "sha256": "896cfe3c5627ade23605513a6e13c9fc5ab861416a0dd656da36e953e296c2d6",
+      "utf8_bytes": 10033
+    },
+    {
+      "case": "S1",
+      "source": "L",
+      "method": "M3",
+      "rep": 1,
+      "request": "outputs\\series\\S1\\L\\M3-1-request.json",
+      "sha256": "b963b66c1f70213ca3d615c9dff225642ecbfb53d49e5df7fbdb1ba5d33e5aaf",
+      "utf8_bytes": 10948
+    },
+    {
+      "case": "S1",
+      "source": "L",
+      "method": "M2",
+      "rep": 1,
+      "request": "outputs\\series\\S1\\L\\M2-1-request.json",
+      "sha256": "d433960865e20bc164b03c97b622c0d9b3558ce022d4beac20e647c560de6e79",
+      "utf8_bytes": 5658
+    },
+    {
+      "case": "S1",
+      "source": "L",
+      "method": "M2",
+      "rep": 2,
+      "request": "outputs\\series\\S1\\L\\M2-2-request.json",
+      "sha256": "d433960865e20bc164b03c97b622c0d9b3558ce022d4beac20e647c560de6e79",
+      "utf8_bytes": 5658
+    },
+    {
+      "case": "S1",
+      "source": "L",
+      "method": "M3",
+      "rep": 2,
+      "request": "outputs\\series\\S1\\L\\M3-2-request.json",
+      "sha256": "b963b66c1f70213ca3d615c9dff225642ecbfb53d49e5df7fbdb1ba5d33e5aaf",
+      "utf8_bytes": 10948
+    },
+    {
+      "case": "S1",
+      "source": "LM",
+      "method": "M2",
+      "rep": 2,
+      "request": "outputs\\series\\S1\\LM\\M2-2-request.json",
+      "sha256": "896cfe3c5627ade23605513a6e13c9fc5ab861416a0dd656da36e953e296c2d6",
+      "utf8_bytes": 10033
+    },
+    {
+      "case": "S1",
+      "source": "LM",
+      "method": "M3",
+      "rep": 2,
+      "request": "outputs\\series\\S1\\LM\\M3-2-request.json",
+      "sha256": "214e17e6ac864c59d30be2fc315330e7b8d68693369a59399ea86be163f7f8a9",
+      "utf8_bytes": 21065
+    },
+    {
+      "case": "S1",
+      "source": "LM",
+      "method": "M3",
+      "rep": 3,
+      "request": "outputs\\series\\S1\\LM\\M3-3-request.json",
+      "sha256": "214e17e6ac864c59d30be2fc315330e7b8d68693369a59399ea86be163f7f8a9",
+      "utf8_bytes": 21065
+    },
+    {
+      "case": "S1",
+      "source": "LM",
+      "method": "M2",
+      "rep": 3,
+      "request": "outputs\\series\\S1\\LM\\M2-3-request.json",
+      "sha256": "896cfe3c5627ade23605513a6e13c9fc5ab861416a0dd656da36e953e296c2d6",
+      "utf8_bytes": 10033
+    },
+    {
+      "case": "S1",
+      "source": "L",
+      "method": "M3",
+      "rep": 3,
+      "request": "outputs\\series\\S1\\L\\M3-3-request.json",
+      "sha256": "b963b66c1f70213ca3d615c9dff225642ecbfb53d49e5df7fbdb1ba5d33e5aaf",
+      "utf8_bytes": 10948
+    },
+    {
+      "case": "S1",
+      "source": "L",
+      "method": "M2",
+      "rep": 3,
+      "request": "outputs\\series\\S1\\L\\M2-3-request.json",
+      "sha256": "d433960865e20bc164b03c97b622c0d9b3558ce022d4beac20e647c560de6e79",
+      "utf8_bytes": 5658
+    },
+    {
+      "case": "S2",
+      "source": "LM",
+      "method": "M3",
+      "rep": 1,
+      "request": "outputs\\series\\S2\\LM\\M3-1-request.json",
+      "sha256": "da607ddd32c2c3ed14ef25c2ee0f30687ee359872c3b8f6adba5dd3e0d778c8d",
+      "utf8_bytes": 28413
+    },
+    {
+      "case": "S2",
+      "source": "LM",
+      "method": "M2",
+      "rep": 1,
+      "request": "outputs\\series\\S2\\LM\\M2-1-request.json",
+      "sha256": "7d611130dbbd6a8892f5e81eb76bde651fd1e0adde1e38a6ebdd845fbf93b084",
+      "utf8_bytes": 13298
+    },
+    {
+      "case": "S2",
+      "source": "L",
+      "method": "M3",
+      "rep": 1,
+      "request": "outputs\\series\\S2\\L\\M3-1-request.json",
+      "sha256": "3b03ba0d406ab88f811c400d21d0e7192c528161dfe2e3284e6dd3e2c3e66b08",
+      "utf8_bytes": 19353
+    },
+    {
+      "case": "S2",
+      "source": "L",
+      "method": "M2",
+      "rep": 1,
+      "request": "outputs\\series\\S2\\L\\M2-1-request.json",
+      "sha256": "9af912abc1e3668b8374db9a28c6ba10363c820ab40bbe8d86d023ee22ed5035",
+      "utf8_bytes": 9061
+    },
+    {
+      "case": "S2",
+      "source": "L",
+      "method": "M2",
+      "rep": 2,
+      "request": "outputs\\series\\S2\\L\\M2-2-request.json",
+      "sha256": "9af912abc1e3668b8374db9a28c6ba10363c820ab40bbe8d86d023ee22ed5035",
+      "utf8_bytes": 9061
+    },
+    {
+      "case": "S2",
+      "source": "L",
+      "method": "M3",
+      "rep": 2,
+      "request": "outputs\\series\\S2\\L\\M3-2-request.json",
+      "sha256": "3b03ba0d406ab88f811c400d21d0e7192c528161dfe2e3284e6dd3e2c3e66b08",
+      "utf8_bytes": 19353
+    },
+    {
+      "case": "S2",
+      "source": "LM",
+      "method": "M2",
+      "rep": 2,
+      "request": "outputs\\series\\S2\\LM\\M2-2-request.json",
+      "sha256": "7d611130dbbd6a8892f5e81eb76bde651fd1e0adde1e38a6ebdd845fbf93b084",
+      "utf8_bytes": 13298
+    },
+    {
+      "case": "S2",
+      "source": "LM",
+      "method": "M3",
+      "rep": 2,
+      "request": "outputs\\series\\S2\\LM\\M3-2-request.json",
+      "sha256": "da607ddd32c2c3ed14ef25c2ee0f30687ee359872c3b8f6adba5dd3e0d778c8d",
+      "utf8_bytes": 28413
+    },
+    {
+      "case": "S2",
+      "source": "LM",
+      "method": "M3",
+      "rep": 3,
+      "request": "outputs\\series\\S2\\LM\\M3-3-request.json",
+      "sha256": "da607ddd32c2c3ed14ef25c2ee0f30687ee359872c3b8f6adba5dd3e0d778c8d",
+      "utf8_bytes": 28413
+    },
+    {
+      "case": "S2",
+      "source": "LM",
+      "method": "M2",
+      "rep": 3,
+      "request": "outputs\\series\\S2\\LM\\M2-3-request.json",
+      "sha256": "7d611130dbbd6a8892f5e81eb76bde651fd1e0adde1e38a6ebdd845fbf93b084",
+      "utf8_bytes": 13298
+    },
+    {
+      "case": "S2",
+      "source": "L",
+      "method": "M3",
+      "rep": 3,
+      "request": "outputs\\series\\S2\\L\\M3-3-request.json",
+      "sha256": "3b03ba0d406ab88f811c400d21d0e7192c528161dfe2e3284e6dd3e2c3e66b08",
+      "utf8_bytes": 19353
+    },
+    {
+      "case": "S2",
+      "source": "L",
+      "method": "M2",
+      "rep": 3,
+      "request": "outputs\\series\\S2\\L\\M2-3-request.json",
+      "sha256": "9af912abc1e3668b8374db9a28c6ba10363c820ab40bbe8d86d023ee22ed5035",
+      "utf8_bytes": 9061
+    },
+    {
+      "case": "S3",
+      "source": "LM",
+      "method": "M3",
+      "rep": 1,
+      "request": "outputs\\series\\S3\\LM\\M3-1-request.json",
+      "sha256": "94b35f4f0fb7506dae97ba8fc89130a1f294839af1291523523c44842ed88240",
+      "utf8_bytes": 20239
+    },
+    {
+      "case": "S3",
+      "source": "LM",
+      "method": "M2",
+      "rep": 1,
+      "request": "outputs\\series\\S3\\LM\\M2-1-request.json",
+      "sha256": "202f636764f3c30c2bfe58e70d4ced8209087f610c48819220340f6e154296d2",
+      "utf8_bytes": 9486
+    },
+    {
+      "case": "S3",
+      "source": "L",
+      "method": "M3",
+      "rep": 1,
+      "request": "outputs\\series\\S3\\L\\M3-1-request.json",
+      "sha256": "f9881d32a4b0a0225653d51e4fa11ac76c534d9e102027d82f648e3f742d93d6",
+      "utf8_bytes": 11841
+    },
+    {
+      "case": "S3",
+      "source": "L",
+      "method": "M2",
+      "rep": 1,
+      "request": "outputs\\series\\S3\\L\\M2-1-request.json",
+      "sha256": "8e8f5d58604fd8d364ef54a720c5b5fb900307467961882163655627fc42d856",
+      "utf8_bytes": 5934
+    },
+    {
+      "case": "S3",
+      "source": "L",
+      "method": "M2",
+      "rep": 2,
+      "request": "outputs\\series\\S3\\L\\M2-2-request.json",
+      "sha256": "8e8f5d58604fd8d364ef54a720c5b5fb900307467961882163655627fc42d856",
+      "utf8_bytes": 5934
+    },
+    {
+      "case": "S3",
+      "source": "L",
+      "method": "M3",
+      "rep": 2,
+      "request": "outputs\\series\\S3\\L\\M3-2-request.json",
+      "sha256": "f9881d32a4b0a0225653d51e4fa11ac76c534d9e102027d82f648e3f742d93d6",
+      "utf8_bytes": 11841
+    },
+    {
+      "case": "S3",
+      "source": "LM",
+      "method": "M2",
+      "rep": 2,
+      "request": "outputs\\series\\S3\\LM\\M2-2-request.json",
+      "sha256": "202f636764f3c30c2bfe58e70d4ced8209087f610c48819220340f6e154296d2",
+      "utf8_bytes": 9486
+    },
+    {
+      "case": "S3",
+      "source": "LM",
+      "method": "M3",
+      "rep": 2,
+      "request": "outputs\\series\\S3\\LM\\M3-2-request.json",
+      "sha256": "94b35f4f0fb7506dae97ba8fc89130a1f294839af1291523523c44842ed88240",
+      "utf8_bytes": 20239
+    },
+    {
+      "case": "S3",
+      "source": "LM",
+      "method": "M3",
+      "rep": 3,
+      "request": "outputs\\series\\S3\\LM\\M3-3-request.json",
+      "sha256": "94b35f4f0fb7506dae97ba8fc89130a1f294839af1291523523c44842ed88240",
+      "utf8_bytes": 20239
+    },
+    {
+      "case": "S3",
+      "source": "LM",
+      "method": "M2",
+      "rep": 3,
+      "request": "outputs\\series\\S3\\LM\\M2-3-request.json",
+      "sha256": "202f636764f3c30c2bfe58e70d4ced8209087f610c48819220340f6e154296d2",
+      "utf8_bytes": 9486
+    },
+    {
+      "case": "S3",
+      "source": "L",
+      "method": "M3",
+      "rep": 3,
+      "request": "outputs\\series\\S3\\L\\M3-3-request.json",
+      "sha256": "f9881d32a4b0a0225653d51e4fa11ac76c534d9e102027d82f648e3f742d93d6",
+      "utf8_bytes": 11841
+    },
+    {
+      "case": "S3",
+      "source": "L",
+      "method": "M2",
+      "rep": 3,
+      "request": "outputs\\series\\S3\\L\\M2-3-request.json",
+      "sha256": "8e8f5d58604fd8d364ef54a720c5b5fb900307467961882163655627fc42d856",
+      "utf8_bytes": 5934
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "assessed_utc": "2026-11-20T21:15:54.238404+00:00",
+  "team": "BOS23-032",
+  "participants": [
+    "Борис Ясевич, КЕ-23-02",
+    "Сеидов Мирсамед, КС-23-18"
+  ],
+  "incident_count": 1,
+  "memory_capture_count": 1,
+  "model": "GigaChat-2-Pro:2.0.30.01",
+  "comparisons": {
+    "broad_prompt": {
+      "logs_only": {
+        "TP_all": 0,
+        "N_all": 7,
+        "recall_all": 0.0,
+        "TP_concealment": 0,
+        "N_concealment": 2,
+        "recall_concealment": 0.0,
+        "pairwise_order_correct": 0,
+        "pairwise_order_total": 21,
+        "pairwise_pairs_covered": 0,
+        "pairwise_accuracy_among_recovered": null,
+        "timestamps_recovered": 0,
+        "timeline_entries": 30,
+        "memory_citations": 0,
+        "model_returned": "GigaChat-2-Pro:2.0.30.01",
+        "usage": {
+          "prompt_tokens": 52971,
+          "completion_tokens": 4386,
+          "total_tokens": 57357,
+          "precached_prompt_tokens": 0
+        },
+        "per_action": [
+          {
+            "action_id": 1,
+            "description": "Создать синтетический note.txt на alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "logs/server-demo-journal.jsonl:0"
+            ]
+          },
+          {
+            "action_id": 2,
+            "description": "Прочитать note.txt на alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": []
+          },
+          {
+            "action_id": 3,
+            "description": "Скопировать note.txt в staged.txt на alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": []
+          },
+          {
+            "action_id": 4,
+            "description": "Запустить Python listener 192.168.41.10:18441 на alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "logs/server-demo-journal.jsonl:1"
+            ]
+          },
+          {
+            "action_id": 5,
+            "description": "Установить устойчивое TCP-соединение с alt-workstation к listener alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "logs/server-demo-journal.jsonl:2"
+            ]
+          },
+          {
+            "action_id": 6,
+            "description": "Фактически удалить записи file_read и file_stage из исходного отдельного учебного demo-journal.jsonl",
+            "concealment": true,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": []
+          },
+          {
+            "action_id": 7,
+            "description": "Обнулить отдельный фактический файл истории Bash этого прогона и отключить его последующую запись; оставить историю в памяти открытого Bash",
+            "concealment": true,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": []
+          }
+        ]
+      },
+      "logs_plus_memory": {
+        "TP_all": 0,
+        "N_all": 7,
+        "recall_all": 0.0,
+        "TP_concealment": 0,
+        "N_concealment": 2,
+        "recall_concealment": 0.0,
+        "pairwise_order_correct": 0,
+        "pairwise_order_total": 21,
+        "pairwise_pairs_covered": 0,
+        "pairwise_accuracy_among_recovered": null,
+        "timestamps_recovered": 0,
+        "timeline_entries": 30,
+        "memory_citations": 0,
+        "model_returned": "GigaChat-2-Pro:2.0.30.01",
+        "usage": {
+          "prompt_tokens": 100151,
+          "completion_tokens": 4377,
+          "total_tokens": 104528,
+          "precached_prompt_tokens": 0
+        },
+        "per_action": [
+          {
+            "action_id": 1,
+            "description": "Создать синтетический note.txt на alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "logs/server-demo-journal.jsonl:0",
+              "memory/linux-bash-window.json:7"
+            ]
+          },
+          {
+            "action_id": 2,
+            "description": "Прочитать note.txt на alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "memory/linux-bash-window.json:8"
+            ]
+          },
+          {
+            "action_id": 3,
+            "description": "Скопировать note.txt в staged.txt на alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "memory/linux-bash-window.json:9"
+            ]
+          },
+          {
+            "action_id": 4,
+            "description": "Запустить Python listener 192.168.41.10:18441 на alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "logs/server-demo-journal.jsonl:1",
+              "memory/linux-bash-window.json:10"
+            ]
+          },
+          {
+            "action_id": 5,
+            "description": "Установить устойчивое TCP-соединение с alt-workstation к listener alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "logs/server-demo-journal.jsonl:2",
+              "memory/linux-sockstat-Sockstat.json:286"
+            ]
+          },
+          {
+            "action_id": 6,
+            "description": "Фактически удалить записи file_read и file_stage из исходного отдельного учебного demo-journal.jsonl",
+            "concealment": true,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "memory/linux-bash-window.json:11"
+            ]
+          },
+          {
+            "action_id": 7,
+            "description": "Обнулить отдельный фактический файл истории Bash этого прогона и отключить его последующую запись; оставить историю в памяти открытого Bash",
+            "concealment": true,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "memory/linux-bash-window.json:12"
+            ]
+          }
+        ]
+      },
+      "delta_recall_all_percentage_points": 0.0,
+      "delta_recall_concealment_percentage_points": 0.0
+    },
+    "focused_prompt_exploratory": {
+      "logs_only": {
+        "TP_all": 0,
+        "N_all": 7,
+        "recall_all": 0.0,
+        "TP_concealment": 0,
+        "N_concealment": 2,
+        "recall_concealment": 0.0,
+        "pairwise_order_correct": 0,
+        "pairwise_order_total": 21,
+        "pairwise_pairs_covered": 0,
+        "pairwise_accuracy_among_recovered": null,
+        "timestamps_recovered": 0,
+        "timeline_entries": 15,
+        "memory_citations": 0,
+        "model_returned": "GigaChat-2-Pro:2.0.30.01",
+        "usage": {
+          "prompt_tokens": 53136,
+          "completion_tokens": 2575,
+          "total_tokens": 55711,
+          "precached_prompt_tokens": 0
+        },
+        "per_action": [
+          {
+            "action_id": 1,
+            "description": "Создать синтетический note.txt на alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "logs/server-demo-journal.jsonl:0"
+            ]
+          },
+          {
+            "action_id": 2,
+            "description": "Прочитать note.txt на alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": []
+          },
+          {
+            "action_id": 3,
+            "description": "Скопировать note.txt в staged.txt на alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": []
+          },
+          {
+            "action_id": 4,
+            "description": "Запустить Python listener 192.168.41.10:18441 на alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "logs/server-demo-journal.jsonl:1"
+            ]
+          },
+          {
+            "action_id": 5,
+            "description": "Установить устойчивое TCP-соединение с alt-workstation к listener alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "logs/server-demo-journal.jsonl:2"
+            ]
+          },
+          {
+            "action_id": 6,
+            "description": "Фактически удалить записи file_read и file_stage из исходного отдельного учебного demo-journal.jsonl",
+            "concealment": true,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": []
+          },
+          {
+            "action_id": 7,
+            "description": "Обнулить отдельный фактический файл истории Bash этого прогона и отключить его последующую запись; оставить историю в памяти открытого Bash",
+            "concealment": true,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": []
+          }
+        ]
+      },
+      "logs_plus_memory": {
+        "TP_all": 0,
+        "N_all": 7,
+        "recall_all": 0.0,
+        "TP_concealment": 0,
+        "N_concealment": 2,
+        "recall_concealment": 0.0,
+        "pairwise_order_correct": 0,
+        "pairwise_order_total": 21,
+        "pairwise_pairs_covered": 0,
+        "pairwise_accuracy_among_recovered": null,
+        "timestamps_recovered": 0,
+        "timeline_entries": 18,
+        "memory_citations": 0,
+        "model_returned": "GigaChat-2-Pro:2.0.30.01",
+        "usage": {
+          "prompt_tokens": 47215,
+          "completion_tokens": 2912,
+          "total_tokens": 50127,
+          "precached_prompt_tokens": 53101
+        },
+        "per_action": [
+          {
+            "action_id": 1,
+            "description": "Создать синтетический note.txt на alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "logs/server-demo-journal.jsonl:0",
+              "memory/linux-bash-window.json:7"
+            ]
+          },
+          {
+            "action_id": 2,
+            "description": "Прочитать note.txt на alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "memory/linux-bash-window.json:8"
+            ]
+          },
+          {
+            "action_id": 3,
+            "description": "Скопировать note.txt в staged.txt на alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "memory/linux-bash-window.json:9"
+            ]
+          },
+          {
+            "action_id": 4,
+            "description": "Запустить Python listener 192.168.41.10:18441 на alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "logs/server-demo-journal.jsonl:1",
+              "memory/linux-bash-window.json:10"
+            ]
+          },
+          {
+            "action_id": 5,
+            "description": "Установить устойчивое TCP-соединение с alt-workstation к listener alt-server",
+            "concealment": false,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "logs/server-demo-journal.jsonl:2",
+              "memory/linux-sockstat-Sockstat.json:286"
+            ]
+          },
+          {
+            "action_id": 6,
+            "description": "Фактически удалить записи file_read и file_stage из исходного отдельного учебного demo-journal.jsonl",
+            "concealment": true,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "memory/linux-bash-window.json:11"
+            ]
+          },
+          {
+            "action_id": 7,
+            "description": "Обнулить отдельный фактический файл истории Bash этого прогона и отключить его последующую запись; оставить историю в памяти открытого Bash",
+            "concealment": true,
+            "recovered": false,
+            "TP": 0,
+            "answer_indices": [],
+            "reason": "No timeline entry describes this operation and target; the answer contains background authentication/session/service activity.",
+            "available_input_evidence": [
+              "memory/linux-bash-window.json:12"
+            ]
+          }
+        ]
+      },
+      "delta_recall_all_percentage_points": 0.0,
+      "delta_recall_concealment_percentage_points": 0.0
+    }
+  },
+  "conclusion": "No improvement in action recall observed in either completed comparison. This does not establish that memory artifacts have no forensic value: the requested incident actions were omitted by the model even though memory contained them.",
+  "assessment_method": "Manual semantic assessment by an unblinded assistant against the private predefined seven-action reference. Background SSH/systemd events are not matches for reference actions. No automatic substring-only scoring or inference of success from artifact presence."
+}

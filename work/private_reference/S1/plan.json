@@ -1,0 +1,147 @@
+{
+  "case": "S1",
+  "base": "/home/user/bos41-study/S1",
+  "port": 18451,
+  "peer": "192.168.41.10:18451",
+  "history_path": "/home/user/bos41-study/S1/case-history",
+  "log_path": "/home/user/bos41-study/S1/case-journal.jsonl",
+  "actions": [
+    {
+      "operation": "create",
+      "object": "/home/user/bos41-study/S1/note.txt",
+      "command": "printf 'BOS41 synthetic teaching note\\n' > /home/user/bos41-study/S1/note.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl create /home/user/bos41-study/S1/note.txt",
+      "concealment": false,
+      "host": "server"
+    },
+    {
+      "operation": "read",
+      "object": "/home/user/bos41-study/S1/note.txt",
+      "command": "cat /home/user/bos41-study/S1/note.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl read /home/user/bos41-study/S1/note.txt",
+      "concealment": false,
+      "host": "server"
+    },
+    {
+      "operation": "copy",
+      "object": "/home/user/bos41-study/S1/staged.txt",
+      "command": "cp /home/user/bos41-study/S1/note.txt /home/user/bos41-study/S1/staged.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl copy /home/user/bos41-study/S1/staged.txt",
+      "concealment": false,
+      "host": "server"
+    },
+    {
+      "operation": "listen",
+      "object": "192.168.41.10:18451",
+      "command": "python3 /home/user/bos41-study/S1/peer.py listen 192.168.41.10 18451 /home/user/bos41-study/S1/case-journal.jsonl &",
+      "concealment": false,
+      "host": "server"
+    },
+    {
+      "operation": "connect",
+      "object": "192.168.41.10:18451",
+      "command": "python3 /home/user/bos41-study/S1/peer.py connect 192.168.41.10 18451 /home/user/bos41-study/S1/case-journal.jsonl",
+      "concealment": false,
+      "host": "workstation"
+    },
+    {
+      "operation": "redact_log",
+      "object": "/home/user/bos41-study/S1/case-journal.jsonl",
+      "command": "sed -i '/\"operation\": \"read\"/d; /\"operation\": \"copy\"/d' /home/user/bos41-study/S1/case-journal.jsonl",
+      "concealment": true,
+      "host": "server"
+    },
+    {
+      "operation": "clear_history",
+      "object": "/home/user/bos41-study/S1/case-history",
+      "command": ": > /home/user/bos41-study/S1/case-history && unset HISTFILE",
+      "concealment": true,
+      "host": "server"
+    }
+  ],
+  "order": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      5,
+      6
+    ]
+  ],
+  "prepared_utc": "2026-11-29T18:34:47.509897+00:00",
+  "scope": "seven main operations only; setup, helper logging, protocol handshake, Bash job-control and acquisition observations excluded"
+}

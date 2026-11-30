@@ -1,0 +1,236 @@
+[
+  {
+    "id": "JS:1",
+    "source": "server-case-journal.jsonl",
+    "index": 1,
+    "host": "alt-server",
+    "time": "2026-11-29T18:45:29.352084+00:00",
+    "time_precision": "observed",
+    "pid": 3870,
+    "ppid": null,
+    "operation": "create",
+    "object": "/home/user/bos41-study/S3/payload.txt",
+    "raw": "{\"_raw_index\": 1, \"object\": \"/home/user/bos41-study/S3/payload.txt\", \"operation\": \"create\", \"pid\": 3870, \"result\": \"utility_exit_zero\", \"time\": \"2026-11-29T18:45:29.352084+00:00\"}",
+    "kind": "journal",
+    "data": {
+      "time": "2026-11-29T18:45:29.352084+00:00",
+      "operation": "create",
+      "object": "/home/user/bos41-study/S3/payload.txt",
+      "pid": 3870,
+      "result": "utility_exit_zero",
+      "_raw_index": 1
+    }
+  },
+  {
+    "id": "JS:2",
+    "source": "server-case-journal.jsonl",
+    "index": 2,
+    "host": "alt-server",
+    "time": "2026-11-29T18:45:32.540594+00:00",
+    "time_precision": "observed",
+    "pid": 3870,
+    "ppid": null,
+    "operation": "connect",
+    "object": "192.168.41.20:18453",
+    "raw": "{\"_raw_index\": 2, \"object\": \"192.168.41.20:18453\", \"operation\": \"connect\", \"pid\": 3870, \"result\": \"utility_exit_zero\", \"time\": \"2026-11-29T18:45:32.540594+00:00\"}",
+    "kind": "journal",
+    "data": {
+      "time": "2026-11-29T18:45:32.540594+00:00",
+      "operation": "connect",
+      "object": "192.168.41.20:18453",
+      "pid": 3870,
+      "result": "utility_exit_zero",
+      "_raw_index": 2
+    }
+  },
+  {
+    "id": "JS:3",
+    "source": "server-case-journal.jsonl",
+    "index": 3,
+    "host": "alt-server",
+    "time": "2026-11-29T18:45:35.686572+00:00",
+    "time_precision": "observed",
+    "pid": 3870,
+    "ppid": null,
+    "operation": "close_connection",
+    "object": "192.168.41.20:18453",
+    "raw": "{\"_raw_index\": 3, \"object\": \"192.168.41.20:18453\", \"operation\": \"close_connection\", \"pid\": 3870, \"result\": \"utility_exit_zero\", \"time\": \"2026-11-29T18:45:35.686572+00:00\"}",
+    "kind": "journal",
+    "data": {
+      "time": "2026-11-29T18:45:35.686572+00:00",
+      "operation": "close_connection",
+      "object": "192.168.41.20:18453",
+      "pid": 3870,
+      "result": "utility_exit_zero",
+      "_raw_index": 3
+    }
+  },
+  {
+    "id": "JW:1",
+    "source": "workstation-case-journal.jsonl",
+    "index": 1,
+    "host": "alt-workstation",
+    "time": "2026-11-29T18:45:30.748615+00:00",
+    "time_precision": "observed",
+    "pid": 2506,
+    "ppid": null,
+    "operation": "listen",
+    "object": "192.168.41.20:18453",
+    "raw": "{\"_raw_index\": 1, \"object\": \"192.168.41.20:18453\", \"operation\": \"listen\", \"pid\": 2506, \"time\": \"2026-11-29T18:45:30.748615+00:00\"}",
+    "kind": "journal",
+    "data": {
+      "time": "2026-11-29T18:45:30.748615+00:00",
+      "operation": "listen",
+      "object": "192.168.41.20:18453",
+      "pid": 2506,
+      "_raw_index": 1
+    }
+  },
+  {
+    "id": "JW:2",
+    "source": "workstation-case-journal.jsonl",
+    "index": 2,
+    "host": "alt-workstation",
+    "time": "2026-11-29T18:45:35.067108+00:00",
+    "time_precision": "observed",
+    "pid": 2506,
+    "ppid": null,
+    "operation": "connect",
+    "object": "192.168.41.20:18453",
+    "raw": "{\"_raw_index\": 2, \"object\": \"192.168.41.20:18453\", \"operation\": \"connect\", \"pid\": 2506, \"time\": \"2026-11-29T18:45:35.067108+00:00\"}",
+    "kind": "journal",
+    "data": {
+      "time": "2026-11-29T18:45:35.067108+00:00",
+      "operation": "connect",
+      "object": "192.168.41.20:18453",
+      "pid": 2506,
+      "_raw_index": 2
+    }
+  },
+  {
+    "id": "JW:3",
+    "source": "workstation-case-journal.jsonl",
+    "index": 3,
+    "host": "alt-workstation",
+    "time": "2026-11-29T18:45:36.671596+00:00",
+    "time_precision": "observed",
+    "pid": null,
+    "ppid": null,
+    "operation": null,
+    "object": null,
+    "raw": "{\"_raw_index\": 3, \"bytes\": 19, \"observation\": \"received\", \"peer\": [\"192.168.41.10\", 49346], \"sha256\": \"db541df2d3658c673b205ac7e78afff0dcc71f270522be3532faa459aa3418e9\", \"time\": \"2026-11-29T18:45:36.671596+00:00\"}",
+    "kind": "journal",
+    "data": {
+      "time": "2026-11-29T18:45:36.671596+00:00",
+      "observation": "received",
+      "peer": [
+        "192.168.41.10",
+        49346
+      ],
+      "bytes": 19,
+      "sha256": "db541df2d3658c673b205ac7e78afff0dcc71f270522be3532faa459aa3418e9",
+      "_raw_index": 3
+    }
+  },
+  {
+    "id": "F:1",
+    "source": "filesystem-observation-journal.json",
+    "index": 1,
+    "host": "alt-server",
+    "time": "2026-11-29T18:45:44.078849+00:00",
+    "time_precision": "observed",
+    "pid": null,
+    "ppid": null,
+    "operation": null,
+    "object": null,
+    "raw": "{\"_raw_index\": 1, \"ctime\": \"2026-11-29T18:45:27.203941+00:00\", \"mtime\": \"2026-11-29T18:45:27.203941+00:00\", \"path\": \"/home/user/bos41-study/S3/case-history\", \"sha256\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\", \"size\": 0, \"time\": \"2026-11-29T18:45:44.078849+00:00\", \"type\": \"file\"}",
+    "kind": "inventory",
+    "data": {
+      "type": "file",
+      "path": "/home/user/bos41-study/S3/case-history",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mtime": "2026-11-29T18:45:27.203941+00:00",
+      "ctime": "2026-11-29T18:45:27.203941+00:00",
+      "time": "2026-11-29T18:45:44.078849+00:00",
+      "_raw_index": 1
+    }
+  },
+  {
+    "id": "F:2",
+    "source": "filesystem-observation-journal.json",
+    "index": 2,
+    "host": "alt-server",
+    "time": "2026-11-29T18:45:44.078876+00:00",
+    "time_precision": "observed",
+    "pid": null,
+    "ppid": null,
+    "operation": null,
+    "object": null,
+    "raw": "{\"_raw_index\": 2, \"ctime\": \"2026-11-29T18:45:38.735193+00:00\", \"mtime\": \"2026-11-29T18:45:38.735193+00:00\", \"path\": \"/home/user/bos41-study/S3/case-journal.jsonl\", \"sha256\": \"ccd6bc47e16fcc2f06de0f9609566c5e5d4cc9ea0b673bedf1ab6833e3424f13\", \"size\": 464, \"time\": \"2026-11-29T18:45:44.078876+00:00\", \"type\": \"file\"}",
+    "kind": "inventory",
+    "data": {
+      "type": "file",
+      "path": "/home/user/bos41-study/S3/case-journal.jsonl",
+      "size": 464,
+      "sha256": "ccd6bc47e16fcc2f06de0f9609566c5e5d4cc9ea0b673bedf1ab6833e3424f13",
+      "mtime": "2026-11-29T18:45:38.735193+00:00",
+      "ctime": "2026-11-29T18:45:38.735193+00:00",
+      "time": "2026-11-29T18:45:44.078876+00:00",
+      "_raw_index": 2
+    }
+  },
+  {
+    "id": "F:3",
+    "source": "filesystem-observation-journal.json",
+    "index": 3,
+    "host": "alt-server",
+    "time": "2026-11-29T18:45:44.078996+00:00",
+    "time_precision": "observed",
+    "pid": null,
+    "ppid": null,
+    "operation": null,
+    "object": null,
+    "raw": "{\"_raw_index\": 3, \"ctime\": \"2026-11-29T18:45:37.204160+00:00\", \"mtime\": \"2020-01-02T03:04:05+00:00\", \"path\": \"/home/user/bos41-study/S3/renamed.txt\", \"sha256\": \"db541df2d3658c673b205ac7e78afff0dcc71f270522be3532faa459aa3418e9\", \"size\": 19, \"time\": \"2026-11-29T18:45:44.078996+00:00\", \"type\": \"file\"}",
+    "kind": "inventory",
+    "data": {
+      "type": "file",
+      "path": "/home/user/bos41-study/S3/renamed.txt",
+      "size": 19,
+      "sha256": "db541df2d3658c673b205ac7e78afff0dcc71f270522be3532faa459aa3418e9",
+      "mtime": "2020-01-02T03:04:05+00:00",
+      "ctime": "2026-11-29T18:45:37.204160+00:00",
+      "time": "2026-11-29T18:45:44.078996+00:00",
+      "_raw_index": 3
+    }
+  },
+  {
+    "id": "F:4",
+    "source": "filesystem-observation-journal.json",
+    "index": 4,
+    "host": "alt-server",
+    "time": "2026-11-29T18:45:44.079007+00:00",
+    "time_precision": "observed",
+    "pid": null,
+    "ppid": null,
+    "operation": null,
+    "object": null,
+    "raw": "{\"_raw_index\": 4, \"acquisition_relation\": \"after paused memory capture; read-only observation, no incident commands since capture\", \"directory\": \"/home/user/bos41-study/S3\", \"excluded_technical_names\": [\"baseline.txt\", \"bashrc\", \"controller-input\", \"event.py\", \"peer.py\", \"setup.txt\"], \"time\": \"2026-11-29T18:45:44.079007+00:00\", \"type\": \"complete_directory_inventory\"}",
+    "kind": "inventory",
+    "data": {
+      "type": "complete_directory_inventory",
+      "directory": "/home/user/bos41-study/S3",
+      "excluded_technical_names": [
+        "baseline.txt",
+        "bashrc",
+        "controller-input",
+        "event.py",
+        "peer.py",
+        "setup.txt"
+      ],
+      "time": "2026-11-29T18:45:44.079007+00:00",
+      "acquisition_relation": "after paused memory capture; read-only observation, no incident commands since capture",
+      "_raw_index": 4
+    }
+  }
+]

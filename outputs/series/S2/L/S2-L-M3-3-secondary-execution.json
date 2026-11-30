@@ -1,0 +1,9 @@
+{
+  "utc": "2026-11-29T18:58:00.195547+00:00",
+  "command": "/home/user/bos41-revision-tools/sandbox-run.sh /home/user/bos41-revision-input/S2-L-M3-3-secondary /home/user/bos41-revision-output/S2-L-M3-3-secondary verify",
+  "returncode": 0,
+  "stdout": "\r\n",
+  "input_packet": "packet.json",
+  "mode": "verify",
+  "transport": "Paramiko outside jail; no truth/control sources mounted"
+}

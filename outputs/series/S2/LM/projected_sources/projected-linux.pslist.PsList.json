@@ -1,0 +1,23 @@
+[
+  {
+    "COMM": "tmux: server",
+    "CREATION TIME": "2026-11-29T18:42:08.550115+00:00",
+    "PID": 3115,
+    "PPID": 1,
+    "_raw_index": 121
+  },
+  {
+    "COMM": "bash",
+    "CREATION TIME": "2026-11-29T18:42:08.554843+00:00",
+    "PID": 3116,
+    "PPID": 3115,
+    "_raw_index": 122
+  },
+  {
+    "COMM": "python3",
+    "CREATION TIME": "2026-11-29T18:42:16.346924+00:00",
+    "PID": 3156,
+    "PPID": 3116,
+    "_raw_index": 123
+  }
+]

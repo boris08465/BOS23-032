@@ -1,0 +1,16 @@
+alt-workstation
+Linux alt-workstation 6.12.41-6.12-alt1 #1 SMP PREEMPT_DYNAMIC Fri Aug  1 16:25:14 UTC 2025 x86_64 GNU/Linux
+2026-11-20T20:00:42,390812842+00:00
+               Local time: Fri 2026-11-20 23:00:42 MSK
+           Universal time: Fri 2026-11-20 20:00:42 UTC
+                 RTC time: Fri 2026-11-20 19:53:04
+                Time zone: Europe/Moscow (MSK, +0300)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s3           UP             10.0.2.15/24 fd17:625c:f037:2:a00:27ff:fe5d:3b78/64 fe80::a00:27ff:fe5d:3b78/64 
+enp0s8           UP             192.168.41.20/24 fe80::a00:27ff:fe93:ad20/64 
+               total        used        free      shared  buff/cache   available
+Mem:      2067079168  1119174656    81563648     6594560  1022570496   947904512
+Swap:     6240071680     5541888  6234529792

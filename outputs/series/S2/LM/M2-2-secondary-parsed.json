@@ -1,0 +1,94 @@
+{
+  "events": [
+    {
+      "operation": "create",
+      "object": "/home/user/bos41-study/S2/ledger.txt",
+      "time": "2026-11-29T18:42:10.427490+00:00",
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "JS:1",
+        "H:5",
+        "B:1"
+      ],
+      "reason": "Create operation recorded in journal, history, and bash source"
+    },
+    {
+      "operation": "append",
+      "object": "/home/user/bos41-study/S2/ledger.txt",
+      "time": "2026-11-29T18:42:12.012023+00:00",
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "JS:2",
+        "H:6",
+        "B:2"
+      ],
+      "reason": "Append operation recorded in journal, history, and bash source"
+    },
+    {
+      "operation": "archive",
+      "object": "/home/user/bos41-study/S2/bundle.tar",
+      "time": "2026-11-29T18:42:13.619279+00:00",
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "JS:3",
+        "H:8",
+        "B:3"
+      ],
+      "reason": "Archive operation recorded in journal, history, and bash source"
+    },
+    {
+      "operation": "connect",
+      "object": "192.168.41.20:18452",
+      "time": "2026-11-29T18:42:15.211532+00:00",
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "JS:4",
+        "H:7"
+      ],
+      "reason": "Connect operation recorded in journal and history"
+    },
+    {
+      "operation": "connect",
+      "object": "192.168.41.20:18452",
+      "time": "2026-11-29T18:42:15.130689+00:00",
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "JW:1"
+      ],
+      "reason": "Connect operation recorded in workstation journal"
+    },
+    {
+      "operation": "start_worker",
+      "object": "/home/user/bos41-study/S2/bundle.tar",
+      "time": "2026-11-29T18:42:16.741958+00:00",
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "JS:5",
+        "H:8",
+        "B:5"
+      ],
+      "reason": "Start worker operation recorded in journal, history, and bash source"
+    },
+    {
+      "operation": "redact_log",
+      "object": "/home/user/bos41-study/S2/case-history",
+      "time": "2026-11-29T18:42:19+00:00",
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "H:9",
+        "B:7"
+      ],
+      "reason": "Redaction command present in both history and bash source"
+    },
+    {
+      "operation": "delete",
+      "object": "/home/user/bos41-study/S2/bundle.tar",
+      "time": "2026-11-29T18:42:18+00:00",
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "B:6"
+      ],
+      "reason": "Delete command present in bash source"
+    }
+  ]
+}

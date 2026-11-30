@@ -1,0 +1,268 @@
+{
+  "timeline": [
+    {
+      "time": "2026-11-20T23:00:40+03:00",
+      "host": "alt-server",
+      "action": "SSH authentication and session establishment",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 0
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 1
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Session management events",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 2
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 3
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:44+03:00",
+      "host": "alt-server",
+      "action": "Additional SSH login attempts",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 19
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 20
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:46+03:00",
+      "host": "alt-server",
+      "action": "Multiple SSH sessions established",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 38
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 43
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:01:01+03:00",
+      "host": "alt-server",
+      "action": "System cron job execution",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 70
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:01:11+03:00",
+      "host": "alt-server",
+      "action": "SSH sessions terminated",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 73
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 74
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:02:23+03:00",
+      "host": "alt-server",
+      "action": "More SSH login attempts",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 106
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 114
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:02:44+03:00",
+      "host": "alt-server",
+      "action": "Further SSH.login attempts",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 122
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 138
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:10:01+03:00",
+      "host": "alt-server",
+      "action": "Cron job executed",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 147
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:17:45+03:00",
+      "host": "alt-server",
+      "action": "SSH.login attempt",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 195
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:20:01+03:00",
+      "host": "alt-server",
+      "action": "User runtime directory initialized",
+      "object": "/run/user/0",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 205
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:20:02+03:00",
+      "host": "alt-server",
+      "action": "User manager started",
+      "object": "user@0.service",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 207
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:30:01+03:00",
+      "host": "alt-server",
+      "action": "User runtime directory initialized",
+      "object": "/run/user/0",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 253
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:30:01+03:00",
+      "host": "alt-server",
+      "action": "User manager started",
+      "object": "user@0.service",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 255
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:32:12+03:00",
+      "host": "alt-server",
+      "action": "Session termination",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 298
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:38:48+03:00",
+      "host": "alt-server",
+      "action": "SSH.login attempt",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 299
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:38:48+03:00",
+      "host": "alt-server",
+      "action": "SSH.session opened",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 301
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:38:48+03:00",
+      "host": "alt-server",
+      "action": "SSH.session closed",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 304
+        }
+      ],
+      "confidence": 1
+    }
+  ],
+  "hypotheses": [],
+  "limitations": []
+}

@@ -1,0 +1,13 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "windows": "Windows-11-10.0.26300-SP0",
+  "dependencies": {
+    "paramiko": "5.1.0",
+    "cryptography": "50.0.2",
+    "volatility3": "2.28.2",
+    "zstandard": "0.25.0",
+    "pefile": "2024.8.26",
+    "jsonschema": "4.26.0",
+    "pyelftools": "0.33"
+  }
+}

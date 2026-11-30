@@ -1,0 +1,1044 @@
+
+[
+  {
+    "COMM": "systemd",
+    "OFFSET (V)": 152137424601088,
+    "PID": 1,
+    "PPID": 0,
+    "TID": 1,
+    "__children": [
+      {
+        "COMM": "systemd-journal",
+        "OFFSET (V)": 152137479541120,
+        "PID": 513,
+        "PPID": 1,
+        "TID": 513,
+        "__children": []
+      },
+      {
+        "COMM": "rpcbind",
+        "OFFSET (V)": 152137482305536,
+        "PID": 524,
+        "PPID": 1,
+        "TID": 524,
+        "__children": []
+      },
+      {
+        "COMM": "multipathd",
+        "OFFSET (V)": 152137494024576,
+        "PID": 565,
+        "PPID": 1,
+        "TID": 565,
+        "__children": []
+      },
+      {
+        "COMM": "systemd-udevd",
+        "OFFSET (V)": 152137493981376,
+        "PID": 571,
+        "PPID": 1,
+        "TID": 571,
+        "__children": []
+      },
+      {
+        "COMM": "systemd-userdbd",
+        "OFFSET (V)": 152137493991808,
+        "PID": 574,
+        "PPID": 1,
+        "TID": 574,
+        "__children": [
+          {
+            "COMM": "systemd-userwor",
+            "OFFSET (V)": 152137430859776,
+            "PID": 2121,
+            "PPID": 574,
+            "TID": 2121,
+            "__children": []
+          },
+          {
+            "COMM": "systemd-userwor",
+            "OFFSET (V)": 152137507481792,
+            "PID": 2122,
+            "PPID": 574,
+            "TID": 2122,
+            "__children": []
+          },
+          {
+            "COMM": "systemd-userwor",
+            "OFFSET (V)": 152137479651328,
+            "PID": 2123,
+            "PPID": 574,
+            "TID": 2123,
+            "__children": []
+          },
+          {
+            "COMM": "systemd-userwor",
+            "OFFSET (V)": 152137482043392,
+            "PID": 2247,
+            "PPID": 574,
+            "TID": 2247,
+            "__children": []
+          },
+          {
+            "COMM": "systemd-userwor",
+            "OFFSET (V)": 152137482053824,
+            "PID": 2248,
+            "PPID": 574,
+            "TID": 2248,
+            "__children": []
+          },
+          {
+            "COMM": "systemd-userwor",
+            "OFFSET (V)": 152137544204288,
+            "PID": 2249,
+            "PPID": 574,
+            "TID": 2249,
+            "__children": []
+          },
+          {
+            "COMM": "systemd-userwor",
+            "OFFSET (V)": 152137435173248,
+            "PID": 2414,
+            "PPID": 574,
+            "TID": 2414,
+            "__children": []
+          },
+          {
+            "COMM": "systemd-userwor",
+            "OFFSET (V)": 152137482228096,
+            "PID": 2415,
+            "PPID": 574,
+            "TID": 2415,
+            "__children": []
+          }
+        ]
+      },
+      {
+        "COMM": "chronyd",
+        "OFFSET (V)": 152137452955840,
+        "PID": 715,
+        "PPID": 1,
+        "TID": 715,
+        "__children": []
+      },
+      {
+        "COMM": "dbus-daemon",
+        "OFFSET (V)": 152137455380672,
+        "PID": 717,
+        "PPID": 1,
+        "TID": 717,
+        "__children": []
+      },
+      {
+        "COMM": "systemd-logind",
+        "OFFSET (V)": 152137544225152,
+        "PID": 719,
+        "PPID": 1,
+        "TID": 719,
+        "__children": []
+      },
+      {
+        "COMM": "dhcpcd",
+        "OFFSET (V)": 152137454233792,
+        "PID": 794,
+        "PPID": 1,
+        "TID": 794,
+        "__children": [
+          {
+            "COMM": "dhcpcd",
+            "OFFSET (V)": 152137544149184,
+            "PID": 795,
+            "PPID": 794,
+            "TID": 795,
+            "__children": [
+              {
+                "COMM": "dhcpcd",
+                "OFFSET (V)": 152137533772160,
+                "PID": 859,
+                "PPID": 795,
+                "TID": 859,
+                "__children": []
+              }
+            ]
+          },
+          {
+            "COMM": "dhcpcd",
+            "OFFSET (V)": 152137453535232,
+            "PID": 796,
+            "PPID": 794,
+            "TID": 796,
+            "__children": []
+          }
+        ]
+      },
+      {
+        "COMM": "crond",
+        "OFFSET (V)": 152137494014144,
+        "PID": 928,
+        "PPID": 1,
+        "TID": 928,
+        "__children": []
+      },
+      {
+        "COMM": "agetty",
+        "OFFSET (V)": 152137544105984,
+        "PID": 929,
+        "PPID": 1,
+        "TID": 929,
+        "__children": []
+      },
+      {
+        "COMM": "sshd",
+        "OFFSET (V)": 152137455370240,
+        "PID": 941,
+        "PPID": 1,
+        "TID": 941,
+        "__children": []
+      },
+      {
+        "COMM": "master",
+        "OFFSET (V)": 152137493970944,
+        "PID": 1243,
+        "PPID": 1,
+        "TID": 1243,
+        "__children": [
+          {
+            "COMM": "pickup",
+            "OFFSET (V)": 152137482195328,
+            "PID": 1244,
+            "PPID": 1243,
+            "TID": 1244,
+            "__children": []
+          },
+          {
+            "COMM": "qmgr",
+            "OFFSET (V)": 152137618729152,
+            "PID": 1245,
+            "PPID": 1243,
+            "TID": 1245,
+            "__children": []
+          }
+        ]
+      },
+      {
+        "COMM": "tmux: server",
+        "OFFSET (V)": 152137453545664,
+        "PID": 2291,
+        "PPID": 1,
+        "TID": 2291,
+        "__children": [
+          {
+            "COMM": "bash",
+            "OFFSET (V)": 152137616118144,
+            "PID": 2292,
+            "PPID": 2291,
+            "TID": 2292,
+            "__children": [
+              {
+                "COMM": "python3",
+                "OFFSET (V)": 152138064341184,
+                "PID": 2325,
+                "PPID": 2292,
+                "TID": 2325,
+                "__children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "COMM": "systemd",
+        "OFFSET (V)": 152137482217664,
+        "PID": 2446,
+        "PPID": 1,
+        "TID": 2446,
+        "__children": [
+          {
+            "COMM": "(sd-pam)",
+            "OFFSET (V)": 152137425987776,
+            "PID": 2448,
+            "PPID": 2446,
+            "TID": 2448,
+            "__children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "COMM": "kthreadd",
+    "OFFSET (V)": 152137424611520,
+    "PID": 2,
+    "PPID": 0,
+    "TID": 2,
+    "__children": [
+      {
+        "COMM": "pool_workqueue_",
+        "OFFSET (V)": 152137424621952,
+        "PID": 3,
+        "PPID": 2,
+        "TID": 3,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-kvfre",
+        "OFFSET (V)": 152137425158144,
+        "PID": 4,
+        "PPID": 2,
+        "TID": 4,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-rcu_g",
+        "OFFSET (V)": 152137425168576,
+        "PID": 5,
+        "PPID": 2,
+        "TID": 5,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-sync_",
+        "OFFSET (V)": 152137425179008,
+        "PID": 6,
+        "PPID": 2,
+        "TID": 6,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-slub_",
+        "OFFSET (V)": 152137425190912,
+        "PID": 7,
+        "PPID": 2,
+        "TID": 7,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-netns",
+        "OFFSET (V)": 152137425201344,
+        "PID": 8,
+        "PPID": 2,
+        "TID": 8,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/0:0H",
+        "OFFSET (V)": 152137425234112,
+        "PID": 11,
+        "PPID": 2,
+        "TID": 11,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/u8:0",
+        "OFFSET (V)": 152137425244544,
+        "PID": 12,
+        "PPID": 2,
+        "TID": 12,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-mm_pe",
+        "OFFSET (V)": 152137425256448,
+        "PID": 13,
+        "PPID": 2,
+        "TID": 13,
+        "__children": []
+      },
+      {
+        "COMM": "rcu_tasks_kthre",
+        "OFFSET (V)": 152137425266880,
+        "PID": 14,
+        "PPID": 2,
+        "TID": 14,
+        "__children": []
+      },
+      {
+        "COMM": "rcu_tasks_rude_",
+        "OFFSET (V)": 152137425277312,
+        "PID": 15,
+        "PPID": 2,
+        "TID": 15,
+        "__children": []
+      },
+      {
+        "COMM": "rcu_tasks_trace",
+        "OFFSET (V)": 152137425289216,
+        "PID": 16,
+        "PPID": 2,
+        "TID": 16,
+        "__children": []
+      },
+      {
+        "COMM": "ksoftirqd/0",
+        "OFFSET (V)": 152137425299648,
+        "PID": 17,
+        "PPID": 2,
+        "TID": 17,
+        "__children": []
+      },
+      {
+        "COMM": "rcu_preempt",
+        "OFFSET (V)": 152137425310080,
+        "PID": 18,
+        "PPID": 2,
+        "TID": 18,
+        "__children": []
+      },
+      {
+        "COMM": "rcu_exp_par_gp_",
+        "OFFSET (V)": 152137425879040,
+        "PID": 19,
+        "PPID": 2,
+        "TID": 19,
+        "__children": []
+      },
+      {
+        "COMM": "rcu_exp_gp_kthr",
+        "OFFSET (V)": 152137425889472,
+        "PID": 20,
+        "PPID": 2,
+        "TID": 20,
+        "__children": []
+      },
+      {
+        "COMM": "migration/0",
+        "OFFSET (V)": 152137425899904,
+        "PID": 21,
+        "PPID": 2,
+        "TID": 21,
+        "__children": []
+      },
+      {
+        "COMM": "idle_inject/0",
+        "OFFSET (V)": 152137425911808,
+        "PID": 22,
+        "PPID": 2,
+        "TID": 22,
+        "__children": []
+      },
+      {
+        "COMM": "cpuhp/0",
+        "OFFSET (V)": 152137425932672,
+        "PID": 23,
+        "PPID": 2,
+        "TID": 23,
+        "__children": []
+      },
+      {
+        "COMM": "cpuhp/1",
+        "OFFSET (V)": 152137425944576,
+        "PID": 24,
+        "PPID": 2,
+        "TID": 24,
+        "__children": []
+      },
+      {
+        "COMM": "idle_inject/1",
+        "OFFSET (V)": 152137425955008,
+        "PID": 25,
+        "PPID": 2,
+        "TID": 25,
+        "__children": []
+      },
+      {
+        "COMM": "migration/1",
+        "OFFSET (V)": 152137425965440,
+        "PID": 26,
+        "PPID": 2,
+        "TID": 26,
+        "__children": []
+      },
+      {
+        "COMM": "ksoftirqd/1",
+        "OFFSET (V)": 152137425977344,
+        "PID": 27,
+        "PPID": 2,
+        "TID": 27,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/u9:0",
+        "OFFSET (V)": 152137426010112,
+        "PID": 30,
+        "PPID": 2,
+        "TID": 30,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/u10:0",
+        "OFFSET (V)": 152137426020544,
+        "PID": 31,
+        "PPID": 2,
+        "TID": 31,
+        "__children": []
+      },
+      {
+        "COMM": "kdevtmpfs",
+        "OFFSET (V)": 152137426030976,
+        "PID": 32,
+        "PPID": 2,
+        "TID": 32,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-inet_",
+        "OFFSET (V)": 152137426075648,
+        "PID": 33,
+        "PPID": 2,
+        "TID": 33,
+        "__children": []
+      },
+      {
+        "COMM": "kauditd",
+        "OFFSET (V)": 152137426086080,
+        "PID": 34,
+        "PPID": 2,
+        "TID": 34,
+        "__children": []
+      },
+      {
+        "COMM": "khungtaskd",
+        "OFFSET (V)": 152137426096512,
+        "PID": 35,
+        "PPID": 2,
+        "TID": 35,
+        "__children": []
+      },
+      {
+        "COMM": "oom_reaper",
+        "OFFSET (V)": 152137432203264,
+        "PID": 36,
+        "PPID": 2,
+        "TID": 36,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-write",
+        "OFFSET (V)": 152137432224128,
+        "PID": 38,
+        "PPID": 2,
+        "TID": 38,
+        "__children": []
+      },
+      {
+        "COMM": "kcompactd0",
+        "OFFSET (V)": 152137430870208,
+        "PID": 40,
+        "PPID": 2,
+        "TID": 40,
+        "__children": []
+      },
+      {
+        "COMM": "ksmd",
+        "OFFSET (V)": 152137430880640,
+        "PID": 41,
+        "PPID": 2,
+        "TID": 41,
+        "__children": []
+      },
+      {
+        "COMM": "khugepaged",
+        "OFFSET (V)": 152137430990848,
+        "PID": 42,
+        "PPID": 2,
+        "TID": 42,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-kinte",
+        "OFFSET (V)": 152137431001280,
+        "PID": 43,
+        "PPID": 2,
+        "TID": 43,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-kbloc",
+        "OFFSET (V)": 152137431011712,
+        "PID": 44,
+        "PPID": 2,
+        "TID": 44,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-blkcg",
+        "OFFSET (V)": 152137435152384,
+        "PID": 45,
+        "PPID": 2,
+        "TID": 45,
+        "__children": []
+      },
+      {
+        "COMM": "irq/9-acpi",
+        "OFFSET (V)": 152137435162816,
+        "PID": 46,
+        "PPID": 2,
+        "TID": 46,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-tpm_d",
+        "OFFSET (V)": 152137435316224,
+        "PID": 48,
+        "PPID": 2,
+        "TID": 48,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-md",
+        "OFFSET (V)": 152137435326656,
+        "PID": 49,
+        "PPID": 2,
+        "TID": 49,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-md_bi",
+        "OFFSET (V)": 152137435337088,
+        "PID": 50,
+        "PPID": 2,
+        "TID": 50,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-devfr",
+        "OFFSET (V)": 152137435348992,
+        "PID": 51,
+        "PPID": 2,
+        "TID": 51,
+        "__children": []
+      },
+      {
+        "COMM": "watchdogd",
+        "OFFSET (V)": 152137435359424,
+        "PID": 52,
+        "PPID": 2,
+        "TID": 52,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/u10:1",
+        "OFFSET (V)": 152137435369856,
+        "PID": 53,
+        "PPID": 2,
+        "TID": 53,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-quota",
+        "OFFSET (V)": 152137436594176,
+        "PID": 54,
+        "PPID": 2,
+        "TID": 54,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/1:1H",
+        "OFFSET (V)": 152137436604608,
+        "PID": 55,
+        "PPID": 2,
+        "TID": 55,
+        "__children": []
+      },
+      {
+        "COMM": "kswapd0",
+        "OFFSET (V)": 152137436615040,
+        "PID": 56,
+        "PPID": 2,
+        "TID": 56,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-kthro",
+        "OFFSET (V)": 152137452584960,
+        "PID": 57,
+        "PPID": 2,
+        "TID": 57,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-mld",
+        "OFFSET (V)": 152137452595392,
+        "PID": 58,
+        "PPID": 2,
+        "TID": 58,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-ipv6_",
+        "OFFSET (V)": 152137452605824,
+        "PID": 59,
+        "PPID": 2,
+        "TID": 59,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/u8:1",
+        "OFFSET (V)": 152137452716032,
+        "PID": 60,
+        "PPID": 2,
+        "TID": 60,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-kstrp",
+        "OFFSET (V)": 152137452726464,
+        "PID": 61,
+        "PPID": 2,
+        "TID": 61,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/u11:0",
+        "OFFSET (V)": 152137473851392,
+        "PID": 63,
+        "PPID": 2,
+        "TID": 63,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/u12:0",
+        "OFFSET (V)": 152137473861824,
+        "PID": 64,
+        "PPID": 2,
+        "TID": 64,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/u13:0",
+        "OFFSET (V)": 152137473872256,
+        "PID": 65,
+        "PPID": 2,
+        "TID": 65,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-charg",
+        "OFFSET (V)": 152137473894592,
+        "PID": 78,
+        "PPID": 2,
+        "TID": 78,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/0:1H",
+        "OFFSET (V)": 152137432268800,
+        "PID": 79,
+        "PPID": 2,
+        "TID": 79,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/1:2",
+        "OFFSET (V)": 152137475107008,
+        "PID": 223,
+        "PPID": 2,
+        "TID": 223,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-ata_s",
+        "OFFSET (V)": 152137491665280,
+        "PID": 298,
+        "PPID": 2,
+        "TID": 298,
+        "__children": []
+      },
+      {
+        "COMM": "scsi_eh_0",
+        "OFFSET (V)": 152137491654848,
+        "PID": 299,
+        "PPID": 2,
+        "TID": 299,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-scsi_",
+        "OFFSET (V)": 152137491644416,
+        "PID": 300,
+        "PPID": 2,
+        "TID": 300,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/u10:2",
+        "OFFSET (V)": 152137475117440,
+        "PID": 301,
+        "PPID": 2,
+        "TID": 301,
+        "__children": []
+      },
+      {
+        "COMM": "jbd2/sda2-8",
+        "OFFSET (V)": 152137473884160,
+        "PID": 375,
+        "PPID": 2,
+        "TID": 375,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-ext4-",
+        "OFFSET (V)": 152137482326400,
+        "PID": 376,
+        "PPID": 2,
+        "TID": 376,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/0:2",
+        "OFFSET (V)": 152137482207232,
+        "PID": 496,
+        "PPID": 2,
+        "TID": 496,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/u9:3",
+        "OFFSET (V)": 152137457084608,
+        "PID": 523,
+        "PPID": 2,
+        "TID": 523,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-kmpat",
+        "OFFSET (V)": 152137452966272,
+        "PID": 530,
+        "PPID": 2,
+        "TID": 530,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-kmpat",
+        "OFFSET (V)": 152137452945408,
+        "PID": 531,
+        "PPID": 2,
+        "TID": 531,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-kalua",
+        "OFFSET (V)": 152137482315968,
+        "PID": 532,
+        "PPID": 2,
+        "TID": 532,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-kmpat",
+        "OFFSET (V)": 152137473905024,
+        "PID": 533,
+        "PPID": 2,
+        "TID": 533,
+        "__children": []
+      },
+      {
+        "COMM": "psimon",
+        "OFFSET (V)": 152137479672192,
+        "PID": 584,
+        "PPID": 2,
+        "TID": 584,
+        "__children": []
+      },
+      {
+        "COMM": "psimon",
+        "OFFSET (V)": 152137494003712,
+        "PID": 586,
+        "PPID": 2,
+        "TID": 586,
+        "__children": []
+      },
+      {
+        "COMM": "scsi_eh_1",
+        "OFFSET (V)": 152137455391104,
+        "PID": 639,
+        "PPID": 2,
+        "TID": 639,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-scsi_",
+        "OFFSET (V)": 152137544116416,
+        "PID": 640,
+        "PPID": 2,
+        "TID": 640,
+        "__children": []
+      },
+      {
+        "COMM": "scsi_eh_2",
+        "OFFSET (V)": 152137544126848,
+        "PID": 641,
+        "PPID": 2,
+        "TID": 641,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-scsi_",
+        "OFFSET (V)": 152137467756544,
+        "PID": 642,
+        "PPID": 2,
+        "TID": 642,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-crypt",
+        "OFFSET (V)": 152137507492224,
+        "PID": 647,
+        "PPID": 2,
+        "TID": 647,
+        "__children": []
+      },
+      {
+        "COMM": "irq/18-vmwgfx",
+        "OFFSET (V)": 152137453556096,
+        "PID": 652,
+        "PPID": 2,
+        "TID": 652,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-ttm",
+        "OFFSET (V)": 152137468379136,
+        "PID": 654,
+        "PPID": 2,
+        "TID": 654,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/1:3",
+        "OFFSET (V)": 152137544159616,
+        "PID": 688,
+        "PPID": 2,
+        "TID": 688,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/1:2H",
+        "OFFSET (V)": 152137468389568,
+        "PID": 690,
+        "PPID": 2,
+        "TID": 690,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/R-cfg80",
+        "OFFSET (V)": 152137616107712,
+        "PID": 800,
+        "PPID": 2,
+        "TID": 800,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/u10:4",
+        "OFFSET (V)": 152137533761728,
+        "PID": 1258,
+        "PPID": 2,
+        "TID": 1258,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/0:1",
+        "OFFSET (V)": 152137425223680,
+        "PID": 1367,
+        "PPID": 2,
+        "TID": 1367,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/u9:1",
+        "OFFSET (V)": 152137482174464,
+        "PID": 1368,
+        "PPID": 2,
+        "TID": 1368,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/1:0",
+        "OFFSET (V)": 152137618718720,
+        "PID": 1691,
+        "PPID": 2,
+        "TID": 1691,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/0:0",
+        "OFFSET (V)": 152137618739584,
+        "PID": 1796,
+        "PPID": 2,
+        "TID": 1796,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/u9:2",
+        "OFFSET (V)": 152137533751296,
+        "PID": 1798,
+        "PPID": 2,
+        "TID": 1798,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/1:1",
+        "OFFSET (V)": 152137432279232,
+        "PID": 1807,
+        "PPID": 2,
+        "TID": 1807,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/u10:3",
+        "OFFSET (V)": 152137616097280,
+        "PID": 1950,
+        "PPID": 2,
+        "TID": 1950,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/u10:5",
+        "OFFSET (V)": 152137467766976,
+        "PID": 1951,
+        "PPID": 2,
+        "TID": 1951,
+        "__children": []
+      },
+      {
+        "COMM": "psimon",
+        "OFFSET (V)": 152138014162944,
+        "PID": 2019,
+        "PPID": 2,
+        "TID": 2019,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/u9:4",
+        "OFFSET (V)": 152137442371776,
+        "PID": 2114,
+        "PPID": 2,
+        "TID": 2114,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/u9:5",
+        "OFFSET (V)": 152137945196736,
+        "PID": 2115,
+        "PPID": 2,
+        "TID": 2115,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/u9:6",
+        "OFFSET (V)": 152137479661760,
+        "PID": 2116,
+        "PPID": 2,
+        "TID": 2116,
+        "__children": []
+      },
+      {
+        "COMM": "kworker/0:3",
+        "OFFSET (V)": 152137467777408,
+        "PID": 2354,
+        "PPID": 2,
+        "TID": 2354,
+        "__children": []
+      }
+    ]
+  }
+]

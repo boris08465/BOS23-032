@@ -1,0 +1,232 @@
+{
+  "n": 7,
+  "tp": 3,
+  "fp": 6,
+  "recall": 0.42857142857142855,
+  "hide_recall": 0.0,
+  "other_recall": 0.6,
+  "precision": 0.3333333333333333,
+  "claimed_confirmed_n": 3,
+  "unsupported_confirmation_n": 3,
+  "confirmed_n": 0,
+  "confirmed_recall": 0.0,
+  "confirmed_hide_recall": 0.0,
+  "order_correct_pairs": 3,
+  "order_covered_pairs": 3,
+  "order_accuracy": 1.0,
+  "order_coverage": 0.14285714285714285,
+  "point_time_n": 3,
+  "point_time_coverage": 0.42857142857142855,
+  "point_time_median_abs_error_seconds": 0.1704719066619873,
+  "interval_time_n": 0,
+  "interval_endpoint_mae_seconds": null,
+  "matched": [
+    {
+      "answer_index": 0,
+      "event": {
+        "operation": "create",
+        "object": "/home/user/bos41-study/S3/payload.txt",
+        "time": "2026-11-29T18:45:29.352084+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JS:1"
+        ],
+        "reason": "Journal records creation of payload.txt"
+      },
+      "truth": {
+        "operation": "create",
+        "object": "/home/user/bos41-study/S3/payload.txt",
+        "command": "printf 'case-three-payload\\n' > /home/user/bos41-study/S3/payload.txt && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl create /home/user/bos41-study/S3/payload.txt",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:45:29.264941406+00:00",
+        "host_start": "2026-11-29T18:45:31.784304+00:00",
+        "guest_end": "2026-11-29T18:45:29.799055695+00:00",
+        "host_end": "2026-11-29T18:45:32.317536+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": false
+    },
+    {
+      "answer_index": 2,
+      "event": {
+        "operation": "connect",
+        "object": "192.168.41.20:18453",
+        "time": "2026-11-29T18:45:32.540594+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JS:2"
+        ],
+        "reason": "Server journal confirms connection establishment"
+      },
+      "truth": {
+        "operation": "connect",
+        "object": "192.168.41.20:18453",
+        "command": "exec 9<>/dev/tcp/192.168.41.20/18453 && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl connect 192.168.41.20:18453",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:45:32.440231960+00:00",
+        "host_start": "2026-11-29T18:45:34.963315+00:00",
+        "guest_end": "2026-11-29T18:45:32.981901389+00:00",
+        "host_end": "2026-11-29T18:45:35.503160+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": false
+    },
+    {
+      "answer_index": 4,
+      "event": {
+        "operation": "close_connection",
+        "object": "192.168.41.20:18453",
+        "time": "2026-11-29T18:45:35.686572+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JS:3"
+        ],
+        "reason": "Server journal confirms connection closure"
+      },
+      "truth": {
+        "operation": "close_connection",
+        "object": "192.168.41.20:18453",
+        "command": "exec 9>&- && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl close_connection 192.168.41.20:18453",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:45:35.586520966+00:00",
+        "host_start": "2026-11-29T18:45:38.108413+00:00",
+        "guest_end": "2026-11-29T18:45:36.076243858+00:00",
+        "host_end": "2026-11-29T18:45:38.599279+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": false
+    }
+  ],
+  "false_reconstructions": [
+    {
+      "index": 1,
+      "event": {
+        "operation": "listen",
+        "object": "192.168.41.20:18453",
+        "time": "2026-11-29T18:45:30.748615+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JW:1"
+        ],
+        "reason": "Workstation journal confirms listening on peer port"
+      },
+      "reason": "unmatched_operation_or_object"
+    },
+    {
+      "index": 5,
+      "event": {
+        "operation": "receive",
+        "object": "192.168.41.20:18453",
+        "time": "2026-11-29T18:45:36.671596+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JW:3"
+        ],
+        "reason": "Workstation received data over connection"
+      },
+      "reason": "unmatched_operation_or_object"
+    },
+    {
+      "index": 6,
+      "event": {
+        "operation": "create",
+        "object": "/home/user/bos41-study/S3/case-history",
+        "time": "2026-11-29T18:45:27.203941+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "F:1"
+        ],
+        "reason": "Filesystem journal shows case-history file creation"
+      },
+      "reason": "unmatched_operation_or_object"
+    },
+    {
+      "index": 7,
+      "event": {
+        "operation": "create",
+        "object": "/home/user/bos41-study/S3/case-journal.jsonl",
+        "time": "2026-11-29T18:45:38.735193+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "F:2"
+        ],
+        "reason": "Filesystem journal shows case-journal.jsonl file creation"
+      },
+      "reason": "unmatched_operation_or_object"
+    },
+    {
+      "index": 8,
+      "event": {
+        "operation": "create",
+        "object": "/home/user/bos41-study/S3/renamed.txt",
+        "time": "2026-11-29T18:45:37.204160+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "F:3"
+        ],
+        "reason": "Filesystem journal shows renamed.txt file creation with anomalous mtime"
+      },
+      "reason": "unmatched_operation_or_object"
+    },
+    {
+      "index": 9,
+      "event": {
+        "operation": "archive",
+        "object": "/home/user/bos41-study/S3",
+        "time": "2026-11-29T18:45:44.079007+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "F:4"
+        ],
+        "reason": "Directory inventory recorded after capture pause"
+      },
+      "reason": "unmatched_operation_or_object"
+    }
+  ],
+  "duplicates": [
+    {
+      "index": 3,
+      "event": {
+        "operation": "connect",
+        "object": "192.168.41.20:18453",
+        "time": "2026-11-29T18:45:35.067108+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JW:2"
+        ],
+        "reason": "Workstation journal confirms connection establishment"
+      }
+    }
+  ],
+  "abstained": [],
+  "point_time_details": [
+    {
+      "truth_index": 0,
+      "absolute_error_seconds": 0.17991423606872559
+    },
+    {
+      "truth_index": 2,
+      "absolute_error_seconds": 0.1704719066619873
+    },
+    {
+      "truth_index": 4,
+      "absolute_error_seconds": 0.14480924606323242
+    }
+  ],
+  "interval_time_details": [],
+  "case": "S3",
+  "source": "L",
+  "method": "M2",
+  "rep": 3,
+  "technical_failure": null,
+  "analysis": "exploratory_post_hoc_lossless_array_wrapping"
+}

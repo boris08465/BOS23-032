@@ -1,0 +1,40 @@
+{
+  "prepared_utc": "2026-11-20T20:49:35.757743+00:00",
+  "status": "prepared_not_sent",
+  "model": "liquid/lfm-3-1.7b:free",
+  "canonical_slug": "liquid/lfm-3-1.7b-20261106",
+  "documented_model": "LiquidAI: LFM3-1.7B (free)",
+  "context_length": 262144,
+  "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+  "source_manifest_sha256": "c784c4fa0ed8ab55c3467a860d0918e961c46686df72e816c87281b7ebc6e4a2",
+  "settings": {
+    "temperature": 0,
+    "top_p": 1,
+    "seed": 41,
+    "max_tokens": 8192
+  },
+  "conditions": {
+    "logs_only": {
+      "request_sha256": "ddd6be396c99d8a6b34d27cd89aa75249d9d8754d495131e55a998c5eb80e726",
+      "input_characters": 406921,
+      "files": [
+        "logs/server-bash_history",
+        "logs/server-demo-journal.jsonl",
+        "logs/server-system-journal.jsonl"
+      ]
+    },
+    "logs_plus_memory": {
+      "request_sha256": "61e0d3f666646c056f10ede73ebaabbd60ca8e8bce98829558833d6c717e9746",
+      "input_characters": 634533,
+      "files": [
+        "logs/server-bash_history",
+        "logs/server-demo-journal.jsonl",
+        "logs/server-system-journal.jsonl",
+        "memory/linux-bash-window.json",
+        "memory/linux-pslist-PsList.json",
+        "memory/linux-pstree-PsTree.json",
+        "memory/linux-sockstat-Sockstat.json"
+      ]
+    }
+  }
+}

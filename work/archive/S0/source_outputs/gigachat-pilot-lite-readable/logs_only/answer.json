@@ -1,0 +1,396 @@
+{
+  "timeline": [
+    {
+      "time": "2026-11-20T23:00:40+03:00",
+      "host": "alt-server",
+      "action": "file_create",
+      "object": "/home/user/bos41-main/20261120T200042Z/note.txt",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 0
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "listener_start",
+      "object": "192.168.41.10:18441",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 1
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "connection_accept",
+      "object": "192.168.41.10:18441 -> 192.168.41.20:51844",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 2
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "ssh_auth",
+      "object": "(uid=0)",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 0
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "ssh_auth",
+      "object": "from 10.0.2.2 port 63276 ssh2",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 1
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "ssh_session_open",
+      "object": "(uid=0)",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 2
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "new_session",
+      "object": "39",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 3
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "start_session_scope",
+      "object": "session-39.scope",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 4
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "ssh_auth",
+      "object": "(uid=0)",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 5
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "ssh_auth",
+      "object": "from 10.0.2.2 port 50806 ssh2",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 6
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "ssh_session_open",
+      "object": "(uid=0)",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 7
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "new_session",
+      "object": "40",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 8
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "start_session_scope",
+      "object": "session-40.scope",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 9
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:42+03:00",
+      "host": "alt-server",
+      "action": "ssh_auth",
+      "object": "(uid=0)",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 10
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:42+03:00",
+      "host": "alt-server",
+      "action": "ssh_auth",
+      "object": "from 10.0.2.2 port 63276 ssh2",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 11
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:42+03:00",
+      "host": "alt-server",
+      "action": "ssh_session_open",
+      "object": "(uid=0)",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 12
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:42+03:00",
+      "host": "alt-server",
+      "action": "new_session",
+      "object": "41",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 13
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:42+03:00",
+      "host": "alt-server",
+      "action": "start_session_scope",
+      "object": "session-41.scope",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 14
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:42+03:00",
+      "host": "alt-server",
+      "action": "ssh_auth",
+      "object": "(uid=0)",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 15
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:42+03:00",
+      "host": "alt-server",
+      "action": "ssh_auth",
+      "object": "from 10.0.2.2 port 50806 ssh2",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 16
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:42+03:00",
+      "host": "alt-server",
+      "action": "ssh_session_open",
+      "object": "(uid=0)",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 17
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:42+03:00",
+      "host": "alt-server",
+      "action": "new_session",
+      "object": "42",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 18
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:42+03:00",
+      "host": "alt-server",
+      "action": "start_session_scope",
+      "object": "session-42.scope",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 19
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:42+03:00",
+      "host": "alt-server",
+      "action": "su_auth",
+      "object": "root from user(uid=1000)",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 14
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:42+03:00",
+      "host": "alt-server",
+      "action": "su_session_open",
+      "object": "root",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 15
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:42+03:00",
+      "host": "alt-server",
+      "action": "systemd_run",
+      "object": "/bin/tmux new-session -d -s bos41-main-20261120T200042Z 'bash --noprofile --rcfile /home/user/bos41-main/20261120T200042Z/bashrc -i'",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 14
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:42+03:00",
+      "host": "alt-server",
+      "action": "start_bash",
+      "object": "bos41-main-20261120T200042Z",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 14
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:44+03:00",
+      "host": "alt-server",
+      "action": "ssh_auth",
+      "object": "(uid=0)",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 19
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:44+03:00",
+      "host": "alt-server",
+      "action": "ssh_auth",
+      "object": "from 192.168.41.20 port 57012 ssh2",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 19
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:44+03:00",
+      "host": "alt-server",
+      "action": "ssh_session_open",
+      "object": "(uid=0)",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 20
+        }
+      ],
+      "confidence": 1
+    }
+  ],
+  "hypotheses": [],
+  "limitations": []
+}

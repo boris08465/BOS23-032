@@ -1,0 +1,52 @@
+[
+  {
+    "type": "file",
+    "path": "/home/user/bos41-study/S1/case-history",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mtime": "2026-11-29T18:37:41.999847+00:00",
+    "ctime": "2026-11-29T18:37:41.999847+00:00",
+    "time": "2026-11-29T18:38:46.158430+00:00"
+  },
+  {
+    "type": "file",
+    "path": "/home/user/bos41-study/S1/case-journal.jsonl",
+    "size": 389,
+    "sha256": "00714bd05cd2d32e2164a199f5df315c625fe46d45606fca2e7088038fd61a9c",
+    "mtime": "2026-11-29T18:37:40.475816+00:00",
+    "ctime": "2026-11-29T18:37:40.475816+00:00",
+    "time": "2026-11-29T18:38:46.158458+00:00"
+  },
+  {
+    "type": "file",
+    "path": "/home/user/bos41-study/S1/note.txt",
+    "size": 30,
+    "sha256": "fcbff2f93b037da6bd016e50bc05502e117edfa74f742d54934e9240f5928bbc",
+    "mtime": "2026-11-29T18:35:31.011697+00:00",
+    "ctime": "2026-11-29T18:35:31.011697+00:00",
+    "time": "2026-11-29T18:38:46.158483+00:00"
+  },
+  {
+    "type": "file",
+    "path": "/home/user/bos41-study/S1/staged.txt",
+    "size": 30,
+    "sha256": "fcbff2f93b037da6bd016e50bc05502e117edfa74f742d54934e9240f5928bbc",
+    "mtime": "2026-11-29T18:35:34.223733+00:00",
+    "ctime": "2026-11-29T18:35:34.223733+00:00",
+    "time": "2026-11-29T18:38:46.158510+00:00"
+  },
+  {
+    "type": "complete_directory_inventory",
+    "directory": "/home/user/bos41-study/S1",
+    "excluded_technical_names": [
+      "baseline.txt",
+      "bashrc",
+      "controller-input",
+      "event.py",
+      "peer.py",
+      "setup.txt"
+    ],
+    "time": "2026-11-29T18:38:46.158517+00:00",
+    "acquisition_relation": "after paused memory capture; read-only observation, no incident commands since capture"
+  }
+]

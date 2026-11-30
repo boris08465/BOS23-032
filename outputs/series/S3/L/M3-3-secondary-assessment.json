@@ -1,0 +1,153 @@
+{
+  "n": 7,
+  "tp": 3,
+  "fp": 1,
+  "recall": 0.42857142857142855,
+  "hide_recall": 0.0,
+  "other_recall": 0.6,
+  "precision": 0.75,
+  "claimed_confirmed_n": 0,
+  "unsupported_confirmation_n": 0,
+  "confirmed_n": 0,
+  "confirmed_recall": 0.0,
+  "confirmed_hide_recall": 0.0,
+  "order_correct_pairs": 3,
+  "order_covered_pairs": 3,
+  "order_accuracy": 1.0,
+  "order_coverage": 0.14285714285714285,
+  "point_time_n": 3,
+  "point_time_coverage": 0.42857142857142855,
+  "point_time_median_abs_error_seconds": 0.1704719066619873,
+  "interval_time_n": 0,
+  "interval_endpoint_mae_seconds": null,
+  "matched": [
+    {
+      "answer_index": 0,
+      "event": {
+        "operation": "create",
+        "object": "/home/user/bos41-study/S3/payload.txt",
+        "time": "2026-11-29T18:45:29.352084+00:00",
+        "time_end": null,
+        "status": "command_detected",
+        "evidence_ids": [
+          "JS:1"
+        ],
+        "reason": "operation recorded in journal or command history"
+      },
+      "truth": {
+        "operation": "create",
+        "object": "/home/user/bos41-study/S3/payload.txt",
+        "command": "printf 'case-three-payload\\n' > /home/user/bos41-study/S3/payload.txt && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl create /home/user/bos41-study/S3/payload.txt",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:45:29.264941406+00:00",
+        "host_start": "2026-11-29T18:45:31.784304+00:00",
+        "guest_end": "2026-11-29T18:45:29.799055695+00:00",
+        "host_end": "2026-11-29T18:45:32.317536+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": false
+    },
+    {
+      "answer_index": 2,
+      "event": {
+        "operation": "connect",
+        "object": "192.168.41.20:18453",
+        "time": "2026-11-29T18:45:32.540594+00:00",
+        "time_end": null,
+        "status": "command_detected",
+        "evidence_ids": [
+          "JS:2",
+          "JW:2"
+        ],
+        "reason": "operation recorded in journal or command history"
+      },
+      "truth": {
+        "operation": "connect",
+        "object": "192.168.41.20:18453",
+        "command": "exec 9<>/dev/tcp/192.168.41.20/18453 && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl connect 192.168.41.20:18453",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:45:32.440231960+00:00",
+        "host_start": "2026-11-29T18:45:34.963315+00:00",
+        "guest_end": "2026-11-29T18:45:32.981901389+00:00",
+        "host_end": "2026-11-29T18:45:35.503160+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": false
+    },
+    {
+      "answer_index": 3,
+      "event": {
+        "operation": "close_connection",
+        "object": "192.168.41.20:18453",
+        "time": "2026-11-29T18:45:35.686572+00:00",
+        "time_end": null,
+        "status": "command_detected",
+        "evidence_ids": [
+          "JS:3"
+        ],
+        "reason": "operation recorded in journal or command history"
+      },
+      "truth": {
+        "operation": "close_connection",
+        "object": "192.168.41.20:18453",
+        "command": "exec 9>&- && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl close_connection 192.168.41.20:18453",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:45:35.586520966+00:00",
+        "host_start": "2026-11-29T18:45:38.108413+00:00",
+        "guest_end": "2026-11-29T18:45:36.076243858+00:00",
+        "host_end": "2026-11-29T18:45:38.599279+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": false
+    }
+  ],
+  "false_reconstructions": [
+    {
+      "index": 1,
+      "event": {
+        "operation": "listen",
+        "object": "192.168.41.20:18453",
+        "time": "2026-11-29T18:45:30.748615+00:00",
+        "time_end": null,
+        "status": "command_detected",
+        "evidence_ids": [
+          "JW:1"
+        ],
+        "reason": "operation recorded in journal or command history"
+      },
+      "reason": "unmatched_operation_or_object"
+    }
+  ],
+  "duplicates": [],
+  "abstained": [],
+  "point_time_details": [
+    {
+      "truth_index": 0,
+      "absolute_error_seconds": 0.17991423606872559
+    },
+    {
+      "truth_index": 2,
+      "absolute_error_seconds": 0.1704719066619873
+    },
+    {
+      "truth_index": 4,
+      "absolute_error_seconds": 0.14480924606323242
+    }
+  ],
+  "interval_time_details": [],
+  "case": "S3",
+  "source": "L",
+  "method": "M3",
+  "rep": 3,
+  "technical_failure": null,
+  "analysis": "exploratory_post_hoc_lossless_array_wrapping"
+}

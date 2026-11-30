@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\Boris\Documents\Codex\2026-11-20\41-llm-bos23-032-23-18\work\run_case.py", line 67, in <module>
+    if a['operation'] in checks and not (name=='S2' and a['operation']=='connect'):check(c,checks[a['operation']])
+                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Boris\Documents\Codex\2026-11-20\41-llm-bos23-032-23-18\work\run_case.py", line 9, in check
+    if rc:raise RuntimeError(str(rc)+' '+out[-3000:])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: 1 

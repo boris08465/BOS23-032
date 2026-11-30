@@ -1,0 +1,320 @@
+[
+  {
+    "DOI": "10.1109/mnet.2025.3579925",
+    "title": [
+      "ForenSiX: Automated Network Forensics and Diagnostics for Beyond-5G and 6G Networks Using Large Language Models"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0006-3817-5756",
+        "authenticated-orcid": false,
+        "given": "Xuanbo",
+        "family": "Huang",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "School of Cyber Science and Technology, University of Science and Technology of China, Hefei, Anhui, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2095-7523",
+        "authenticated-orcid": false,
+        "given": "Kaiping",
+        "family": "Xue",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Cyber Science and Technology, University of Science and Technology of China, Hefei, Anhui, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lutong",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Cyber Science and Technology, University of Science and Technology of China, Hefei, Anhui, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1674-8884",
+        "authenticated-orcid": false,
+        "given": "Jiangping",
+        "family": "Han",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Cyber Science and Technology, University of Science and Technology of China, Hefei, Anhui, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6979-4510",
+        "authenticated-orcid": false,
+        "given": "Jian",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Cyber Science and Technology, University of Science and Technology of China, Hefei, Anhui, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3839-5576",
+        "authenticated-orcid": false,
+        "given": "David S. L.",
+        "family": "Wei",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Computer and Information Science, Fordham University, Bronx, NY, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          9
+        ]
+      ]
+    },
+    "container-title": [
+      "IEEE Network"
+    ],
+    "volume": "39",
+    "issue": "5",
+    "page": "74-80",
+    "article-number": null,
+    "URL": "https://doi.org/10.1109/mnet.2025.3579925"
+  },
+  {
+    "DOI": "10.1016/j.fsidi.2025.301982",
+    "title": [
+      "Towards a standardized methodology and dataset for evaluating LLM-based digital forensic timeline analysis"
+    ],
+    "author": [
+      {
+        "given": "Hudan",
+        "family": "Studiawan",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Frank",
+        "family": "Breitinger",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mark",
+        "family": "Scanlon",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          10
+        ]
+      ]
+    },
+    "container-title": [
+      "Forensic Science International: Digital Investigation"
+    ],
+    "volume": "54",
+    "issue": null,
+    "page": "301982",
+    "article-number": "301982",
+    "URL": "https://doi.org/10.1016/j.fsidi.2025.301982"
+  },
+  {
+    "DOI": "10.3390/computers14020067",
+    "title": [
+      "Advancing Cyber Incident Timeline Analysis Through Retrieval-Augmented Generation and Large Language Models"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0002-3545-7820",
+        "authenticated-orcid": false,
+        "given": "Fatma Yasmine",
+        "family": "Loumachi",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Cyber Security Research Centre, London Metropolitan University, London N7 8DB, UK"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7067-7848",
+        "authenticated-orcid": false,
+        "given": "Mohamed Chahine",
+        "family": "Ghanem",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Cyber Security Research Centre, London Metropolitan University, London N7 8DB, UK"
+          },
+          {
+            "name": "Cybersecurity Institute Liverpool, University of Liverpool, Liverpool L69 7ZX, UK"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0632-3172",
+        "authenticated-orcid": false,
+        "given": "Mohamed Amine",
+        "family": "Ferrag",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Computer Science, Guelma University, Guelma 24000, Algeria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          2,
+          13
+        ]
+      ]
+    },
+    "container-title": [
+      "Computers"
+    ],
+    "volume": "14",
+    "issue": "2",
+    "page": "67",
+    "article-number": null,
+    "URL": "https://doi.org/10.3390/computers14020067"
+  },
+  {
+    "DOI": "10.36724/2072-8735-2022-16-12-17-22",
+    "title": [
+      "AUTOMATIC MARKING OF BROWSER NETWORK TRAFFIC FOR ANALYSIS AND CLASSIFICATION USING THE EXAMPLE OF THE REMOTETOPOLOGY PLATFORM"
+    ],
+    "author": [
+      {
+        "name": "University of the Gubkin Russian State University of Oil and Gas (NRU)",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "A.G.",
+        "family": "Uymin",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": [
+      "T-Comm"
+    ],
+    "volume": "16",
+    "issue": "12",
+    "page": "17-22",
+    "article-number": null,
+    "URL": "https://doi.org/10.36724/2072-8735-2022-16-12-17-22"
+  }
+]

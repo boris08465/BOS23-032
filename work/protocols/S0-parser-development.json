@@ -1,0 +1,88 @@
+[
+  {
+    "command": "tmux capture-plan -p -J -S -200 -t bos41-main-20261120T200042Z",
+    "parsed": []
+  },
+  {
+    "command": "tmux capture-pane -p -J -S -200 -t bos41-main-20261120T200042Z",
+    "parsed": []
+  },
+  {
+    "command": "shopt -s histappend",
+    "parsed": []
+  },
+  {
+    "command": "PROMPT_COMMAND='history -a'",
+    "parsed": []
+  },
+  {
+    "command": "PS1='bos41:user@alt-server:\\w\\$ '",
+    "parsed": []
+  },
+  {
+    "command": "printf 'BOS41 dedicated teaching shell; UTC '; date -u --iso-8601=ns",
+    "parsed": []
+  },
+  {
+    "command": "cd \"$BOS41_DIR\"",
+    "parsed": []
+  },
+  {
+    "command": "printf \"BOS41 synthetic teaching note\\n\" > \"$BOS41_DIR/note.txt\" && python3 \"$BOS41_DIR/event.py\" \"$BOS41_DIR/demo-journal.jsonl\" file_create \"$BOS41_DIR/note.txt\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "parsed": [
+      [
+        "create",
+        "/home/user/bos41-main/20261120T200042Z/note.txt"
+      ]
+    ]
+  },
+  {
+    "command": "cat \"$BOS41_DIR/note.txt\" && python3 \"$BOS41_DIR/event.py\" \"$BOS41_DIR/demo-journal.jsonl\" file_read \"$BOS41_DIR/note.txt\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "parsed": [
+      [
+        "read",
+        "/home/user/bos41-main/20261120T200042Z/note.txt"
+      ]
+    ]
+  },
+  {
+    "command": "cp \"$BOS41_DIR/note.txt\" \"$BOS41_DIR/staged.txt\" && python3 \"$BOS41_DIR/event.py\" \"$BOS41_DIR/demo-journal.jsonl\" file_stage \"$BOS41_DIR/staged.txt\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "parsed": [
+      [
+        "copy",
+        "/home/user/bos41-main/20261120T200042Z/staged.txt"
+      ]
+    ]
+  },
+  {
+    "command": "python3 \"$BOS41_DIR/peer.py\" listen \"$BOS41_DIR/demo-journal.jsonl\" & BOS41_PID=$!; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "parsed": [
+      [
+        "listen",
+        "/home/user/bos41-main/20261120T200042Z/demo-journal.jsonl:&"
+      ]
+    ]
+  },
+  {
+    "command": "sed -i '/\"event\":\"file_read\"/d; /\"event\":\"file_stage\"/d' \"$BOS41_DIR/demo-journal.jsonl\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "parsed": [
+      [
+        "redact_log",
+        "/home/user/bos41-main/20261120T200042Z/demo-journal.jsonl;"
+      ]
+    ]
+  },
+  {
+    "command": ": > \"$HISTFILE\" && unset HISTFILE; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "parsed": [
+      [
+        "clear_history",
+        "/home/user/bos41-main/20261120T200042Z/bash_history"
+      ]
+    ]
+  },
+  {
+    "command": "printf \"\\nREADY FOR MEMORY CAPTURE\\n\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "parsed": []
+  }
+]

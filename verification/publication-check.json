@@ -1,0 +1,37 @@
+{
+  "packaged_utc": "2026-11-30T06:19:10.606312+00:00",
+  "text_files_and_decoded_symbols_scanned": 1008,
+  "secret_candidates": [],
+  "redacted_files": [
+    {
+      "path": "work/archive/S0/source_work/prepare_run.py",
+      "categories": {
+        "lab_user_password": 1
+      }
+    },
+    {
+      "path": "work/archive/S0/source_work/sshops.py",
+      "categories": {
+        "lab_root_password": 1,
+        "lab_user_password": 2
+      }
+    },
+    {
+      "path": "work/archive/S0/source_work/stabilize_sessions.py",
+      "categories": {
+        "lab_user_password": 1
+      }
+    },
+    {
+      "path": "historical_support/sshops.py",
+      "categories": {
+        "lab_root_password": 1,
+        "lab_user_password": 2
+      }
+    }
+  ],
+  "main_api_requests_edited": false,
+  "main_api_responses_edited": false,
+  "raw_memory_excluded": true,
+  "meaning": "Pattern scan of selected publication files, not a claim that raw memory is safe for public release. Course author names and group numbers intentionally retained."
+}

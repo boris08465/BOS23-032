@@ -1,0 +1,17 @@
+{
+  "resume_after_utc": "2026-11-29T18:45:45.3145859Z",
+  "sha256": "F93D4A50CEB6A906206B35D609907587C18C0DB0BB1004DCCA1A08A725DB8E42",
+  "command": [
+    "C:\\Program Files\\Oracle\\VirtualBox\\VBoxManage.exe",
+    "debugvm",
+    "alt-server",
+    "dumpvmcore",
+    "--filename",
+    "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\..\\outputs\\series\\S3\\raw\\memory.elf"
+  ],
+  "virtualbox": "7.1.12r169651",
+  "pause_before_utc": "2026-11-29T18:45:42.7941436Z",
+  "bytes": 2220759540,
+  "case": "S3",
+  "method": "paused VirtualBox ELF core; one image per incident"
+}

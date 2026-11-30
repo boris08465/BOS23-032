@@ -1,0 +1,9 @@
+{
+  "operation": "create",
+  "object": "/home/user/bos41-study/S2/ledger.txt",
+  "command": "printf 'row-one\\n' > /home/user/bos41-study/S2/ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl create /home/user/bos41-study/S2/ledger.txt",
+  "concealment": false,
+  "host": "server",
+  "guest_start": "2026-11-29T18:42:10.338748631+00:00",
+  "host_start": "2026-11-29T18:42:10.243386+00:00"
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "Command": "printf 'row-one\\n' > /home/user/bos41-study/S2/ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl create /home/user/bos41-study/S2/ledger.txt",
+    "CommandTime": "2026-11-29T18:42:10+00:00",
+    "PID": 3116,
+    "Process": "bash",
+    "_raw_index": 5
+  },
+  {
+    "Command": "printf 'row-two\\n' >> /home/user/bos41-study/S2/ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl append /home/user/bos41-study/S2/ledger.txt",
+    "CommandTime": "2026-11-29T18:42:11+00:00",
+    "PID": 3116,
+    "Process": "bash",
+    "_raw_index": 6
+  },
+  {
+    "Command": "tar -cf /home/user/bos41-study/S2/bundle.tar -C /home/user/bos41-study/S2 ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl archive /home/user/bos41-study/S2/bundle.tar",
+    "CommandTime": "2026-11-29T18:42:13+00:00",
+    "PID": 3116,
+    "Process": "bash",
+    "_raw_index": 7
+  },
+  {
+    "Command": "python3 /home/user/bos41-study/S2/peer.py once 192.168.41.20 18452 /home/user/bos41-study/S2/case-journal.jsonl",
+    "CommandTime": "2026-11-29T18:42:15+00:00",
+    "PID": 3116,
+    "Process": "bash",
+    "_raw_index": 8
+  },
+  {
+    "Command": "python3 /home/user/bos41-study/S2/peer.py hold /home/user/bos41-study/S2/bundle.tar /home/user/bos41-study/S2/case-journal.jsonl &",
+    "CommandTime": "2026-11-29T18:42:16+00:00",
+    "PID": 3116,
+    "Process": "bash",
+    "_raw_index": 9
+  },
+  {
+    "Command": "rm /home/user/bos41-study/S2/bundle.tar",
+    "CommandTime": "2026-11-29T18:42:18+00:00",
+    "PID": 3116,
+    "Process": "bash",
+    "_raw_index": 10
+  },
+  {
+    "Command": "sed -i '/^tar /d; /^rm /d' /home/user/bos41-study/S2/case-history",
+    "CommandTime": "2026-11-29T18:42:19+00:00",
+    "PID": 3116,
+    "Process": "bash",
+    "_raw_index": 11
+  }
+]

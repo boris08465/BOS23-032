@@ -1,0 +1,33 @@
+{
+  "runid": "20261120T200042Z",
+  "session": "bos41-main-20261120T200042Z",
+  "remote": "/home/user/bos41-main/20261120T200042Z",
+  "phase": "EXPERIMENT_COMPLETED_WITH_NO_OBSERVED_RECALL_GAIN",
+  "capture_vm": "alt-server",
+  "capture_count": 1,
+  "session_persistence": "transient systemd units as user; survives SSH control logout",
+  "ready_utc": "2026-11-20T23:01:12.483134+03:00",
+  "capture": {
+    "Vm": "alt-server",
+    "PauseUtc": "2026-11-20T20:38:54.4528619Z",
+    "ResumeUtc": "2026-11-20T20:38:57.5999133Z",
+    "Image": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\evidence\\alt-server-memory.elf",
+    "Bytes": 2220759540,
+    "SHA256": "CFD8C9CC72AB90643C47E63CE76922A725C9D34EB376902BDA01F846BA5BB07F",
+    "Method": "VirtualBox 7.1.12 ELF core; paused single capture"
+  },
+  "api_status": "completed_free_gigachat_pro",
+  "recall_status": "computed_zero_for_both_conditions_in_both_comparisons",
+  "model": "GigaChat-2-Pro:2.0.30.01",
+  "complete_comparisons": 2,
+  "generation_calls_total": 10,
+  "additional_codex_check": {
+    "Type": "Independent contexts; tool-assisted",
+    "LogsIdentificationRecall": "3/7",
+    "MemoryIdentificationRecall": "7/7",
+    "LogsConcealmentIdentificationRecall": "0/2",
+    "MemoryConcealmentIdentificationRecall": "2/2",
+    "Report": "blind-codex-results/BLIND-CHECK-RESULTS.txt",
+    "DoesNotReplaceGigaChatResults": true
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "operation": "filter_history",
+  "object": "/home/user/bos41-study/S2/case-history",
+  "command": "sed -i '/^tar /d; /^rm /d' /home/user/bos41-study/S2/case-history",
+  "concealment": true,
+  "host": "server",
+  "guest_start": "2026-11-29T18:42:19.771466950+00:00",
+  "host_start": "2026-11-29T18:42:19.677109+00:00"
+}

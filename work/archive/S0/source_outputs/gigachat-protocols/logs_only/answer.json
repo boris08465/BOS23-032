@@ -1,0 +1,257 @@
+{
+  "timeline": [
+    {
+      "time": "2026-11-20T23:00:41",
+      "host": "alt-server",
+      "action": "SSH authentication and session establishment",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 0
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 1
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:44",
+      "host": "alt-server",
+      "action": "SSH authentication and session establishment",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 19
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 20
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:46",
+      "host": "alt-server",
+      "action": "SSH authentication and session establishment",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 38
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 39
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:01:01",
+      "host": "alt-server",
+      "action": "System cron execution",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 48
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 70
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:01:11",
+      "host": "alt-server",
+      "action": "Session termination",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 73
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 74
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:02:23",
+      "host": "alt-server",
+      "action": "SSH authentication and session establishment",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 106
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 107
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:02:44",
+      "host": "alt-server",
+      "action": "SSH authentication and session establishment",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 122
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 123
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:02:45",
+      "host": "alt-server",
+      "action": "SSH authentication and session establishment",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 130
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 131
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:10:01",
+      "host": "alt-server",
+      "action": "SystemCron execution",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 147
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 170
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:17:47",
+      "host": "alt-server",
+      "action": "SSH authentication and session establishment",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 195
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 196
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:20:01",
+      "host": "alt-server",
+      "action": "SystemCron execution",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 203
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 226
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:30:01",
+      "host": "alt-server",
+      "action": "SystemCron execution",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 251
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 274
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:32:12",
+      "host": "alt-server",
+      "action": "Session termination",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 298
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:38:48",
+      "host": "alt-server",
+      "action": "SSH authentication and session establishment",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 299
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 300
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:38:48",
+      "host": "alt-server",
+      "action": "SessionTermination",
+      "object": "",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 304
+        }
+      ],
+      "confidence": 1
+    }
+  ],
+  "hypotheses": [],
+  "limitations": [
+    "Отсутствуют прямые доказательства манипуляций с файлами или изменениями конфигурации.",
+    "Нет информации о запущенных процессах, кроме стандартных служб и сессий.",
+    "Не зафиксировано необычных сетевых подключений в предоставленном временном окне."
+  ]
+}

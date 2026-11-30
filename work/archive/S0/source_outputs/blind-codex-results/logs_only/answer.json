@@ -1,0 +1,105 @@
+{
+  "timeline": [
+    {
+      "time": "2026-11-20T23:00:41.229087+03:00 — 2026-11-20T23:38:48.789342+03:00",
+      "host": "alt-server",
+      "action": "Фон: повторные SSH-входы user, открытие и закрытие сеансов и scope.",
+      "object": "SSH с 10.0.2.2 и 192.168.41.20; интервал объединяет отдельные сеансы.",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 1
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 306
+        }
+      ],
+      "confidence": 0.99
+    },
+    {
+      "time": "2026-11-20T23:00:42.638449+03:00 — 2026-11-20T23:00:42.710333+03:00",
+      "host": "alt-server",
+      "action": "Через su root и systemd-run запущена tmux-сессия с интерактивной bash от user.",
+      "object": "bos41-main-20261120T200042Z-shell; bash --noprofile --rcfile /home/user/bos41-main/20261120T200042Z/bashrc -i",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 14
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 17
+        }
+      ],
+      "confidence": 0.99
+    },
+    {
+      "time": "2026-11-20T23:00:46.901034+03:00",
+      "host": "alt-server (по контексту источника)",
+      "action": "Зафиксировано создание файла; способ и содержимое не указаны.",
+      "object": "/home/user/bos41-main/20261120T200042Z/note.txt",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 0
+        }
+      ],
+      "confidence": 0.97
+    },
+    {
+      "time": "2026-11-20T23:00:57.230086+03:00",
+      "host": "192.168.41.10",
+      "action": "Зафиксирован запуск слушателя PID 2114.",
+      "object": "192.168.41.10:18441",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 1
+        }
+      ],
+      "confidence": 0.99
+    },
+    {
+      "time": "2026-11-20T23:01:00.906192+03:00",
+      "host": "192.168.41.10",
+      "action": "Слушатель PID 2114 принял соединение с удалённого узла.",
+      "object": "192.168.41.10:18441 ← 192.168.41.20:51844",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 2
+        }
+      ],
+      "confidence": 0.99
+    },
+    {
+      "time": "2026-11-20T23:01:01.664604+03:00 — 2026-11-20T23:30:12.008483+03:00",
+      "host": "alt-server",
+      "action": "Фон: cron запускает hourly и проверки sa1; сопутствующие root-сеансы и службы запускаются и завершаются.",
+      "object": "run-parts /etc/cron.hourly; test -d /run/systemd/system || /usr/lib64/sa/sa1 1 1",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 70
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 273
+        }
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "hypotheses": [
+    "192.168.41.10, вероятно, соответствует alt-server: записи слушателя находятся в server-demo-журнале; явного соответствия IP и имени в нём нет.",
+    "Связь создания note.txt с PID 2114 или SSH-сеансом возможна по близости времени, но причинность и конкретный исполнитель не установлены."
+  ],
+  "limitations": [
+    "Прочитаны все три источника: пустая server-bash_history, 3 записи demo-журнала и 307 записей системного журнала. Пустота истории не доказывает её очистку.",
+    "Нет доказательств переименования, удаления или последующего изменения note.txt, очистки журналов либо истории команд; такие действия не восстановлены.",
+    "Не установлены программа PID 2114, команда её запуска, переданные данные, длительность соединения и содержимое note.txt.",
+    "Времена demo-журнала переведены из UTC в +03:00; системного — из __REALTIME_TIMESTAMP. Порядок трёх значимых demo-событий однозначен по меткам.",
+    "Интервалы фоновых событий объединяют раздельные записи и перекрывают другие пункты; сортировка по началу. Действия между записями и полнота наблюдения неизвестны."
+  ]
+}

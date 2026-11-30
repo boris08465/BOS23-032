@@ -1,0 +1,18 @@
+{
+  "start_utc": "2026-11-20T21:03:47.600823+00:00",
+  "condition": "logs_plus_memory",
+  "request_sha256": "8ab9484fe47c994659f61d1da44686e96aa20acebf2500686a35dbf438563ff8",
+  "model_requested": "GigaChat-2",
+  "status": "failed",
+  "end_utc": "2026-11-20T21:03:53.677067+00:00",
+  "model_returned": "GigaChat-2:2.0.30.01",
+  "finish_reason": "length",
+  "usage": {
+    "prompt_tokens": 41293,
+    "completion_tokens": 91,
+    "total_tokens": 41384,
+    "precached_prompt_tokens": 71533
+  },
+  "response_sha256": "cba5dc929c80f26549a125c78c53ef221752f0ca0cfb78651cef6092b0579618",
+  "error": "RuntimeError: Incomplete or filtered generation: length"
+}

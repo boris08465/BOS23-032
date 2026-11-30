@@ -1,0 +1,9 @@
+{
+  "operation": "connect",
+  "object": "192.168.41.20:18453",
+  "command": "exec 9<>/dev/tcp/192.168.41.20/18453 && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl connect 192.168.41.20:18453",
+  "concealment": false,
+  "host": "server",
+  "guest_start": "2026-11-29T18:45:32.440231960+00:00",
+  "host_start": "2026-11-29T18:45:34.963315+00:00"
+}

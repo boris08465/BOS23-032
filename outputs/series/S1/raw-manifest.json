@@ -1,0 +1,71 @@
+{
+  "case": "S1",
+  "exported_utc": "2026-11-29T18:38:46.643488+00:00",
+  "files": [
+    {
+      "file": "alt-server-parameters.txt",
+      "bytes": 4224,
+      "sha256": "6a01caa0fd2a4f35184bf4dd7f6a401e9c76b6f243b8c9a60c87bacf0e91d5ff"
+    },
+    {
+      "file": "alt-workstation-parameters.txt",
+      "bytes": 4219,
+      "sha256": "71d984f724972c48c8ab80e9e181b8882413463389e0943448fee1e9b1e35d55"
+    },
+    {
+      "file": "capture-manifest.json",
+      "bytes": 621,
+      "sha256": "8af00ef0a22c104ea581c5e13727e70f1d51ae4f2148a27588c074d0af169e7f"
+    },
+    {
+      "file": "filesystem-observation-journal.json",
+      "bytes": 1779,
+      "sha256": "39cb3c0d6943143d603969fc8cebc4579a271cf56b669e7432aeba318877b097"
+    },
+    {
+      "file": "memory.elf",
+      "bytes": 2220759540,
+      "sha256": "568d97df5e8dea3bbb77fa5eee825755a3b57d8e81d530c2d3e79dcff9cfe85f"
+    },
+    {
+      "file": "server-baseline.txt",
+      "bytes": 15819,
+      "sha256": "3dc817268d05c3575b46e23c141b746d669af188908b969fc671e6f9bf335ee4"
+    },
+    {
+      "file": "server-case-history",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "server-case-journal.jsonl",
+      "bytes": 389,
+      "sha256": "00714bd05cd2d32e2164a199f5df315c625fe46d45606fca2e7088038fd61a9c"
+    },
+    {
+      "file": "server-setup.txt",
+      "bytes": 912,
+      "sha256": "3e9799d866495631d3201d73a5cff94d0ba153b74edc0a816e507f8f58bcff49"
+    },
+    {
+      "file": "workstation-baseline.txt",
+      "bytes": 69514,
+      "sha256": "a4f809c76329dd25827a70dab43617dc2cc29535c449f46da3a2ca9200d133c3"
+    },
+    {
+      "file": "workstation-case-history",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "workstation-case-journal.jsonl",
+      "bytes": 115,
+      "sha256": "8a97f6ed7c416c5f793039bc37a9dd73faf84b2c9b5df0b2e401f07028d2ba88"
+    },
+    {
+      "file": "workstation-setup.txt",
+      "bytes": 922,
+      "sha256": "6e151868be291edb4fe6ee05d0c8b916492319002e31bc4266e108bf2312df00"
+    }
+  ]
+}

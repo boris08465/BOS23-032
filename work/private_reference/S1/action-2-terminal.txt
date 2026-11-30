@@ -1,0 +1,19 @@
+study> printf 'BOS41 synthetic teaching note\n' > /home/user/bos41-study/S1/note.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl create /home/user/bos41-study/S1/note.txt; printf "\n__DONE__1 rc=%s\n" "$?"
+
+__DONE__1 rc=0
+study> cat /home/user/bos41-study/S1/note.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl read /home/user/bos41-study/S1/note.txt; printf "\n__DONE__2 rc=%s\n" "$?"
+BOS41 synthetic teaching note
+
+__DONE__2 rc=0
+study> 
+
+
+
+
+
+
+
+
+
+
+

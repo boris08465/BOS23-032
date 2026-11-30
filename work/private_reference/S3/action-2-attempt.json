@@ -1,0 +1,9 @@
+{
+  "operation": "rename",
+  "object": "/home/user/bos41-study/S3/renamed.txt",
+  "command": "mv /home/user/bos41-study/S3/payload.txt /home/user/bos41-study/S3/renamed.txt && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl rename /home/user/bos41-study/S3/renamed.txt",
+  "concealment": false,
+  "host": "server",
+  "guest_start": "2026-11-29T18:45:30.852041300+00:00",
+  "host_start": "2026-11-29T18:45:33.372404+00:00"
+}

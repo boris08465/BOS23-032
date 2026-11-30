@@ -1,0 +1,3 @@
+{"time": "2026-11-29T18:45:29.352084+00:00", "operation": "create", "object": "/home/user/bos41-study/S3/payload.txt", "pid": 3870, "result": "utility_exit_zero"}
+{"time": "2026-11-29T18:45:32.540594+00:00", "operation": "connect", "object": "192.168.41.20:18453", "pid": 3870, "result": "utility_exit_zero"}
+{"time": "2026-11-29T18:45:35.686572+00:00", "operation": "close_connection", "object": "192.168.41.20:18453", "pid": 3870, "result": "utility_exit_zero"}

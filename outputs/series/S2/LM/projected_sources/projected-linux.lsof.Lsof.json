@@ -1,0 +1,17 @@
+[
+  {
+    "Accessed": "2026-11-29T18:42:13+00:00",
+    "Changed": "2026-11-29T18:42:18+00:00",
+    "Device": "8:2",
+    "FD": 3,
+    "Inode": 393863,
+    "Mode": "-rw-------",
+    "Modified": "2026-11-29T18:42:13+00:00",
+    "PID": 3156,
+    "Path": " /home/user/bos41-study/S2/bundle.tar (deleted)",
+    "Process": "python3",
+    "Size": 10240,
+    "Type": "REG",
+    "_raw_index": 576
+  }
+]

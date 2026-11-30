@@ -1,0 +1,293 @@
+{
+  "n": 7,
+  "tp": 7,
+  "fp": 2,
+  "recall": 1.0,
+  "hide_recall": 1.0,
+  "other_recall": 1.0,
+  "precision": 0.7777777777777778,
+  "claimed_confirmed_n": 7,
+  "unsupported_confirmation_n": 5,
+  "confirmed_n": 2,
+  "confirmed_recall": 0.2857142857142857,
+  "confirmed_hide_recall": 0.5,
+  "order_correct_pairs": 21,
+  "order_covered_pairs": 21,
+  "order_accuracy": 1.0,
+  "order_coverage": 1.0,
+  "point_time_n": 7,
+  "point_time_coverage": 1.0,
+  "point_time_median_abs_error_seconds": 0.2859330177307129,
+  "interval_time_n": 0,
+  "interval_endpoint_mae_seconds": null,
+  "matched": [
+    {
+      "answer_index": 0,
+      "event": {
+        "operation": "create",
+        "object": "/home/user/bos41-study/S3/payload.txt",
+        "time": "2026-11-29T18:45:29.352084+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JS:1",
+          "B:1"
+        ],
+        "reason": "Journal records file creation and Bash history confirms payload.txt creation via printf"
+      },
+      "truth": {
+        "operation": "create",
+        "object": "/home/user/bos41-study/S3/payload.txt",
+        "command": "printf 'case-three-payload\\n' > /home/user/bos41-study/S3/payload.txt && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl create /home/user/bos41-study/S3/payload.txt",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:45:29.264941406+00:00",
+        "host_start": "2026-11-29T18:45:31.784304+00:00",
+        "guest_end": "2026-11-29T18:45:29.799055695+00:00",
+        "host_end": "2026-11-29T18:45:32.317536+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": false
+    },
+    {
+      "answer_index": 2,
+      "event": {
+        "operation": "rename",
+        "object": "/home/user/bos41-study/S3/renamed.txt",
+        "time": "2026-11-29T18:45:30+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "B:2"
+        ],
+        "reason": "Bash history shows mv command renaming payload.txt to renamed.txt"
+      },
+      "truth": {
+        "operation": "rename",
+        "object": "/home/user/bos41-study/S3/renamed.txt",
+        "command": "mv /home/user/bos41-study/S3/payload.txt /home/user/bos41-study/S3/renamed.txt && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl rename /home/user/bos41-study/S3/renamed.txt",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:45:30.852041300+00:00",
+        "host_start": "2026-11-29T18:45:33.372404+00:00",
+        "guest_end": "2026-11-29T18:45:31.386789857+00:00",
+        "host_end": "2026-11-29T18:45:33.910030+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": true
+    },
+    {
+      "answer_index": 3,
+      "event": {
+        "operation": "connect",
+        "object": "192.168.41.20:18453",
+        "time": "2026-11-29T18:45:32.540594+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JS:2",
+          "B:3"
+        ],
+        "reason": "Server journal confirms connection and Bash history shows exec command establishing TCP connection"
+      },
+      "truth": {
+        "operation": "connect",
+        "object": "192.168.41.20:18453",
+        "command": "exec 9<>/dev/tcp/192.168.41.20/18453 && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl connect 192.168.41.20:18453",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:45:32.440231960+00:00",
+        "host_start": "2026-11-29T18:45:34.963315+00:00",
+        "guest_end": "2026-11-29T18:45:32.981901389+00:00",
+        "host_end": "2026-11-29T18:45:35.503160+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": false
+    },
+    {
+      "answer_index": 4,
+      "event": {
+        "operation": "send",
+        "object": "/home/user/bos41-study/S3/renamed.txt",
+        "time": "2026-11-29T18:45:34+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "B:4"
+        ],
+        "reason": "Bash history shows cat command sending renamed.txt contents over established connection"
+      },
+      "truth": {
+        "operation": "send",
+        "object": "/home/user/bos41-study/S3/renamed.txt",
+        "command": "cat /home/user/bos41-study/S3/renamed.txt >&9 && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl send /home/user/bos41-study/S3/renamed.txt",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:45:34.039193372+00:00",
+        "host_start": "2026-11-29T18:45:36.558879+00:00",
+        "guest_end": "2026-11-29T18:45:34.532673236+00:00",
+        "host_end": "2026-11-29T18:45:37.053868+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": false
+    },
+    {
+      "answer_index": 6,
+      "event": {
+        "operation": "close_connection",
+        "object": "192.168.41.20:18453",
+        "time": "2026-11-29T18:45:35.686572+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JS:3",
+          "B:5"
+        ],
+        "reason": "Server journal confirms connection closure and Bash history shows closing descriptor"
+      },
+      "truth": {
+        "operation": "close_connection",
+        "object": "192.168.41.20:18453",
+        "command": "exec 9>&- && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl close_connection 192.168.41.20:18453",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:45:35.586520966+00:00",
+        "host_start": "2026-11-29T18:45:38.108413+00:00",
+        "guest_end": "2026-11-29T18:45:36.076243858+00:00",
+        "host_end": "2026-11-29T18:45:38.599279+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": false
+    },
+    {
+      "answer_index": 7,
+      "event": {
+        "operation": "backdate",
+        "object": "/home/user/bos41-study/S3/renamed.txt",
+        "time": "2026-11-29T18:45:37+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "B:6"
+        ],
+        "reason": "Bash history shows touch command setting mtime to 2020-01-02T03:04:05Z"
+      },
+      "truth": {
+        "operation": "backdate",
+        "object": "/home/user/bos41-study/S3/renamed.txt",
+        "command": "touch -d 2020-01-02T03:04:05Z /home/user/bos41-study/S3/renamed.txt",
+        "concealment": true,
+        "host": "server",
+        "guest_start": "2026-11-29T18:45:37.134755693+00:00",
+        "host_start": "2026-11-29T18:45:39.654346+00:00",
+        "guest_end": "2026-11-29T18:45:37.605941930+00:00",
+        "host_end": "2026-11-29T18:45:40.129211+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": true
+    },
+    {
+      "answer_index": 8,
+      "event": {
+        "operation": "redact_log",
+        "object": "/home/user/bos41-study/S3/case-journal.jsonl",
+        "time": "2026-11-29T18:45:38+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "B:7"
+        ],
+        "reason": "Bash history shows sed command removing log entries for rename and send operations"
+      },
+      "truth": {
+        "operation": "redact_log",
+        "object": "/home/user/bos41-study/S3/case-journal.jsonl",
+        "command": "sed -i '/\"operation\": \"rename\"/d; /\"operation\": \"send\"/d' /home/user/bos41-study/S3/case-journal.jsonl",
+        "concealment": true,
+        "host": "server",
+        "guest_start": "2026-11-29T18:45:38.661093708+00:00",
+        "host_start": "2026-11-29T18:45:41.182889+00:00",
+        "guest_end": "2026-11-29T18:45:39.139150709+00:00",
+        "host_end": "2026-11-29T18:45:41.659506+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": false
+    }
+  ],
+  "false_reconstructions": [
+    {
+      "index": 1,
+      "event": {
+        "operation": "listen",
+        "object": "192.168.41.20:18453",
+        "time": "2026-11-29T18:45:30.748615+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JW:1"
+        ],
+        "reason": "Workstation journal confirms listening on peer port"
+      },
+      "reason": "unmatched_operation_or_object"
+    },
+    {
+      "index": 5,
+      "event": {
+        "operation": "receive",
+        "object": "192.168.41.20:18453",
+        "time": "2026-11-29T18:45:36.671596+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JW:3"
+        ],
+        "reason": "Workstation journal confirms receiving 19 bytes from peer"
+      },
+      "reason": "unmatched_operation_or_object"
+    }
+  ],
+  "duplicates": [],
+  "abstained": [],
+  "point_time_details": [
+    {
+      "truth_index": 0,
+      "absolute_error_seconds": 0.17991423606872559
+    },
+    {
+      "truth_index": 1,
+      "absolute_error_seconds": 1.119415044784546
+    },
+    {
+      "truth_index": 2,
+      "absolute_error_seconds": 0.1704719066619873
+    },
+    {
+      "truth_index": 3,
+      "absolute_error_seconds": 0.2859330177307129
+    },
+    {
+      "truth_index": 4,
+      "absolute_error_seconds": 0.14480924606323242
+    },
+    {
+      "truth_index": 5,
+      "absolute_error_seconds": 0.3703479766845703
+    },
+    {
+      "truth_index": 6,
+      "absolute_error_seconds": 0.9001214504241943
+    }
+  ],
+  "interval_time_details": [],
+  "case": "S3",
+  "source": "LM",
+  "method": "M2",
+  "rep": 3,
+  "technical_failure": null,
+  "analysis": "exploratory_post_hoc_lossless_array_wrapping"
+}

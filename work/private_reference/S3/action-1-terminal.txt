@@ -1,0 +1,21 @@
+study> printf 'case-three-payload\n' > /home/user/bos41-study/S3/payload.txt && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl create /home/user/bos41-study/S3/payload.txt; printf "\n__DONE__1 rc=%s\n" "$?"
+
+__DONE__1 rc=0
+study> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

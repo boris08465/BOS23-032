@@ -1,0 +1,17 @@
+{
+  "start_utc": "2026-11-20T21:05:22.256999+00:00",
+  "condition": "logs_only",
+  "request_sha256": "5a9be08eafab07de96238caf818249830ad8f7efb5f8feafdbdf3fdfd9012f71",
+  "model_requested": "GigaChat-2",
+  "status": "complete",
+  "end_utc": "2026-11-20T21:05:54.404606+00:00",
+  "model_returned": "GigaChat-2:2.0.30.01",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 52971,
+    "completion_tokens": 4101,
+    "total_tokens": 57072,
+    "precached_prompt_tokens": 0
+  },
+  "response_sha256": "fea7075428fda9f44c23385ca723bd688aa00eb862cf4f900f401dea4f69d52d"
+}

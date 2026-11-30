@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-29T18:39:47.974086+00:00",
+  "old_scores_preserved": true,
+  "old_codex_scores": {
+    "L": "3/7; concealment 0/2",
+    "LM": "7/7; concealment 2/2"
+  },
+  "old_gigachat_pro": "Both completed pairs L=LM=0/7; concealment 0/2",
+  "score_interpretation": "Recognition of operations only. 7/7 does not establish seven independently confirmed successful results. No numerical replacement of original recall.",
+  "tool_audit": [
+    {
+      "file": "work\\archive\\S0\\agent_call_audit\\rollout-2026-11-21T00-19-39-01a1fad4-4bba-7840-9cc6-59d9fe488642.jsonl.tool-calls.json",
+      "sha256": "f3a2f8fd4ef648da08119039355814b03724da9de1dd0a5ecf908b4d992704fd",
+      "calls": 5,
+      "contains_private_ground_truth_path": false,
+      "assessment": "Explicit recorded commands read intended input packets and write answers/audits. This is not a complete OS file-access audit; interpreter imports, indirect reads and accessible shared disk were not audited."
+    },
+    {
+      "file": "work\\archive\\S0\\agent_call_audit\\rollout-2026-11-21T00-19-50-01a1fad4-751d-78e1-996a-79c43246d0d4.jsonl.tool-calls.json",
+      "sha256": "3adaa7da4c9fe2ae642cfbaec33c7fa9aeab64c4f602275cc325fe097078628c",
+      "calls": 6,
+      "contains_private_ground_truth_path": false,
+      "assessment": "Explicit recorded commands read intended input packets and write answers/audits. This is not a complete OS file-access audit; interpreter imports, indirect reads and accessible shared disk were not audited."
+    }
+  ],
+  "isolation_limitation": "Old agents used fresh contexts but ran as Boris on shared unrestricted disk. Ground truth was technically accessible. No comprehensive file I/O audit exists. Equal packet hashes do not prove absence of other reads.",
+  "locality": "Codex client and tool processing ran on Windows; language model inference was remote. No local LLM loaded."
+}

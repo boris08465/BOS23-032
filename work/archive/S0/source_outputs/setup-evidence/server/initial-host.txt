@@ -1,0 +1,31 @@
+alt-server
+Linux alt-server 6.12.74-6.12-alt1 #1 SMP PREEMPT_DYNAMIC Fri Mar  6 13:49:54 UTC 2026 x86_64 GNU/Linux
+Linux version 6.12.74-6.12-alt1 (builder@localhost.localdomain) (gcc-13 (GCC) 13.2.1 20240128 (ALT Sisyphus 13.2.1-alt3), GNU ld (GNU Binutils) 2.41.0.20230826) #1 SMP PREEMPT_DYNAMIC Fri Mar  6 13:49:54 UTC 2026
+2026-11-20T22:48:15,025496160+03:00
+2026-11-20T19:48:15,027337574+00:00
+NAME="ALT Server"
+VERSION="11.1"
+ID=altlinux
+VERSION_ID=11.1
+PRETTY_NAME="ALT Server 11.1 (Mendelevium)"
+ANSI_COLOR="1;33"
+CPE_NAME="cpe:/o:alt:server:11.1"
+BUILD_ID="ALT Server 11.1"
+ALT_BRANCH_ID="p11"
+HOME_URL="https://basealt.ru/"
+BUG_REPORT_URL="https://bugs.altlinux.org/"
+DOCUMENTATION_URL="https://docs.altlinux.org/"
+SUPPORT_URL="https://support.basealt.ru/"
+VARIANT_ID=edition_server
+VARIANT="ALT Server"
+LOGO=alt-server-logo
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s3           UP             10.0.2.15/24 fd17:625c:f037:2:a00:27ff:fe72:277f/64 fe80::a00:27ff:fe72:277f/64 
+enp0s8           UP             192.168.41.10/24 fe80::a00:27ff:fe8c:7037/64 
+               Local time: Fri 2026-11-20 22:48:15 MSK
+           Universal time: Fri 2026-11-20 19:48:15 UTC
+                 RTC time: Fri 2026-11-20 19:42:27
+                Time zone: Europe/Moscow (MSK, +0300)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no

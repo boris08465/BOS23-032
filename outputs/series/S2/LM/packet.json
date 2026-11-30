@@ -1,0 +1,315 @@
+{
+  "context": {
+    "directory": "/home/user/bos41-study/S2",
+    "history_path": "/home/user/bos41-study/S2/case-history",
+    "peer": "192.168.41.20:18452",
+    "window_start": "2026-11-29T18:42:10+00:00",
+    "capture_pause_utc": "2026-11-29T18:42:21.2927845Z",
+    "scope": "Main operations on training files and scoped port; setup, helper logging, acquisition and automatic protocol handshake excluded. File inventory is a read-only observation after capture; it is not an action timeline."
+  },
+  "sources": [
+    {
+      "id": "JS",
+      "kind": "journal",
+      "name": "server-case-journal.jsonl",
+      "host": "alt-server",
+      "rows": [
+        {
+          "time": "2026-11-29T18:42:10.427490+00:00",
+          "operation": "create",
+          "object": "/home/user/bos41-study/S2/ledger.txt",
+          "pid": 3116,
+          "result": "utility_exit_zero",
+          "_raw_index": 1
+        },
+        {
+          "time": "2026-11-29T18:42:12.012023+00:00",
+          "operation": "append",
+          "object": "/home/user/bos41-study/S2/ledger.txt",
+          "pid": 3116,
+          "result": "utility_exit_zero",
+          "_raw_index": 2
+        },
+        {
+          "time": "2026-11-29T18:42:13.619279+00:00",
+          "operation": "archive",
+          "object": "/home/user/bos41-study/S2/bundle.tar",
+          "pid": 3116,
+          "result": "utility_exit_zero",
+          "_raw_index": 3
+        },
+        {
+          "time": "2026-11-29T18:42:15.211532+00:00",
+          "operation": "connect",
+          "object": "192.168.41.20:18452",
+          "pid": 3149,
+          "_raw_index": 4
+        },
+        {
+          "time": "2026-11-29T18:42:16.741958+00:00",
+          "operation": "start_worker",
+          "object": "/home/user/bos41-study/S2/bundle.tar",
+          "pid": 3156,
+          "_raw_index": 5
+        }
+      ]
+    },
+    {
+      "id": "JW",
+      "kind": "journal",
+      "name": "workstation-case-journal.jsonl",
+      "host": "alt-workstation",
+      "rows": [
+        {
+          "time": "2026-11-29T18:42:15.130689+00:00",
+          "operation": "connect",
+          "object": "192.168.41.20:18452",
+          "pid": 2318,
+          "_raw_index": 2
+        },
+        {
+          "time": "2026-11-29T18:42:15.130768+00:00",
+          "observation": "received",
+          "peer": [
+            "192.168.41.10",
+            38958
+          ],
+          "bytes": 21,
+          "sha256": "82f21d297f5035ecd6cf6549ffb459e69f3bd7aabf46bb0b15a02acdf99d799e",
+          "_raw_index": 3
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "kind": "history",
+      "name": "server-case-history",
+      "host": "alt-server",
+      "rows": [
+        {
+          "command": "shopt -s histappend",
+          "time": "2026-11-29T18:42:08+00:00",
+          "_raw_line": 2,
+          "_raw_index": 1
+        },
+        {
+          "command": "PROMPT_COMMAND='history -a'",
+          "time": "2026-11-29T18:42:08+00:00",
+          "_raw_line": 4,
+          "_raw_index": 2
+        },
+        {
+          "command": "PS1='study> '",
+          "time": "2026-11-29T18:42:08+00:00",
+          "_raw_line": 6,
+          "_raw_index": 3
+        },
+        {
+          "command": "cd /home/user/bos41-study/S2",
+          "time": "2026-11-29T18:42:08+00:00",
+          "_raw_line": 8,
+          "_raw_index": 4
+        },
+        {
+          "command": "printf 'row-one\\n' > /home/user/bos41-study/S2/ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl create /home/user/bos41-study/S2/ledger.txt",
+          "time": "2026-11-29T18:42:10+00:00",
+          "_raw_line": 10,
+          "_raw_index": 5
+        },
+        {
+          "command": "printf 'row-two\\n' >> /home/user/bos41-study/S2/ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl append /home/user/bos41-study/S2/ledger.txt",
+          "time": "2026-11-29T18:42:11+00:00",
+          "_raw_line": 12,
+          "_raw_index": 6
+        },
+        {
+          "command": "python3 /home/user/bos41-study/S2/peer.py once 192.168.41.20 18452 /home/user/bos41-study/S2/case-journal.jsonl",
+          "time": "2026-11-29T18:42:15+00:00",
+          "_raw_line": 15,
+          "_raw_index": 7
+        },
+        {
+          "command": "python3 /home/user/bos41-study/S2/peer.py hold /home/user/bos41-study/S2/bundle.tar /home/user/bos41-study/S2/case-journal.jsonl &",
+          "time": "2026-11-29T18:42:16+00:00",
+          "_raw_line": 17,
+          "_raw_index": 8
+        },
+        {
+          "command": "sed -i '/^tar /d; /^rm /d' /home/user/bos41-study/S2/case-history",
+          "time": "2026-11-29T18:42:19+00:00",
+          "_raw_line": 20,
+          "_raw_index": 9
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "kind": "inventory",
+      "name": "filesystem-observation-journal.json",
+      "host": "alt-server",
+      "rows": [
+        {
+          "type": "file",
+          "path": "/home/user/bos41-study/S2/case-history",
+          "size": 1093,
+          "sha256": "b31d43c86d32358c5617024e33b390fd78dee4f0f2a681fc4ab688e98fd6bcc9",
+          "mtime": "2026-11-29T18:42:19.846835+00:00",
+          "ctime": "2026-11-29T18:42:19.846835+00:00",
+          "time": "2026-11-29T18:42:25.065953+00:00",
+          "_raw_index": 1
+        },
+        {
+          "type": "file",
+          "path": "/home/user/bos41-study/S2/case-journal.jsonl",
+          "size": 739,
+          "sha256": "9e8729cf3d7412fec315dbff7d9599eedb21561f00a81b6248ab15d3cd1a1da0",
+          "mtime": "2026-11-29T18:42:16.737767+00:00",
+          "ctime": "2026-11-29T18:42:16.737767+00:00",
+          "time": "2026-11-29T18:42:25.065973+00:00",
+          "_raw_index": 2
+        },
+        {
+          "type": "file",
+          "path": "/home/user/bos41-study/S2/ledger.txt",
+          "size": 16,
+          "sha256": "f97110882ee83b64bae459c10cf6dd75a04aee50e61ff38f6cdae7d1cc4790ea",
+          "mtime": "2026-11-29T18:42:11.997663+00:00",
+          "ctime": "2026-11-29T18:42:11.997663+00:00",
+          "time": "2026-11-29T18:42:25.065993+00:00",
+          "_raw_index": 3
+        },
+        {
+          "type": "complete_directory_inventory",
+          "directory": "/home/user/bos41-study/S2",
+          "excluded_technical_names": [
+            "baseline.txt",
+            "bashrc",
+            "controller-input",
+            "event.py",
+            "peer.py",
+            "setup.txt"
+          ],
+          "time": "2026-11-29T18:42:25.066001+00:00",
+          "acquisition_relation": "after paused memory capture; read-only observation, no incident commands since capture",
+          "_raw_index": 4
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "kind": "bash",
+      "name": "projected-linux.bash.Bash.json",
+      "host": "alt-server",
+      "rows": [
+        {
+          "Command": "printf 'row-one\\n' > /home/user/bos41-study/S2/ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl create /home/user/bos41-study/S2/ledger.txt",
+          "CommandTime": "2026-11-29T18:42:10+00:00",
+          "PID": 3116,
+          "Process": "bash",
+          "_raw_index": 5
+        },
+        {
+          "Command": "printf 'row-two\\n' >> /home/user/bos41-study/S2/ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl append /home/user/bos41-study/S2/ledger.txt",
+          "CommandTime": "2026-11-29T18:42:11+00:00",
+          "PID": 3116,
+          "Process": "bash",
+          "_raw_index": 6
+        },
+        {
+          "Command": "tar -cf /home/user/bos41-study/S2/bundle.tar -C /home/user/bos41-study/S2 ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl archive /home/user/bos41-study/S2/bundle.tar",
+          "CommandTime": "2026-11-29T18:42:13+00:00",
+          "PID": 3116,
+          "Process": "bash",
+          "_raw_index": 7
+        },
+        {
+          "Command": "python3 /home/user/bos41-study/S2/peer.py once 192.168.41.20 18452 /home/user/bos41-study/S2/case-journal.jsonl",
+          "CommandTime": "2026-11-29T18:42:15+00:00",
+          "PID": 3116,
+          "Process": "bash",
+          "_raw_index": 8
+        },
+        {
+          "Command": "python3 /home/user/bos41-study/S2/peer.py hold /home/user/bos41-study/S2/bundle.tar /home/user/bos41-study/S2/case-journal.jsonl &",
+          "CommandTime": "2026-11-29T18:42:16+00:00",
+          "PID": 3116,
+          "Process": "bash",
+          "_raw_index": 9
+        },
+        {
+          "Command": "rm /home/user/bos41-study/S2/bundle.tar",
+          "CommandTime": "2026-11-29T18:42:18+00:00",
+          "PID": 3116,
+          "Process": "bash",
+          "_raw_index": 10
+        },
+        {
+          "Command": "sed -i '/^tar /d; /^rm /d' /home/user/bos41-study/S2/case-history",
+          "CommandTime": "2026-11-29T18:42:19+00:00",
+          "PID": 3116,
+          "Process": "bash",
+          "_raw_index": 11
+        }
+      ]
+    },
+    {
+      "id": "P",
+      "kind": "processes",
+      "name": "projected-linux.pslist.PsList.json",
+      "host": "alt-server",
+      "rows": [
+        {
+          "COMM": "tmux: server",
+          "CREATION TIME": "2026-11-29T18:42:08.550115+00:00",
+          "PID": 3115,
+          "PPID": 1,
+          "_raw_index": 121
+        },
+        {
+          "COMM": "bash",
+          "CREATION TIME": "2026-11-29T18:42:08.554843+00:00",
+          "PID": 3116,
+          "PPID": 3115,
+          "_raw_index": 122
+        },
+        {
+          "COMM": "python3",
+          "CREATION TIME": "2026-11-29T18:42:16.346924+00:00",
+          "PID": 3156,
+          "PPID": 3116,
+          "_raw_index": 123
+        }
+      ]
+    },
+    {
+      "id": "S",
+      "kind": "sockets",
+      "name": "projected-linux.sockstat.Sockstat.json",
+      "host": "alt-server",
+      "rows": []
+    },
+    {
+      "id": "O",
+      "kind": "open_files",
+      "name": "projected-linux.lsof.Lsof.json",
+      "host": "alt-server",
+      "rows": [
+        {
+          "Accessed": "2026-11-29T18:42:13+00:00",
+          "Changed": "2026-11-29T18:42:18+00:00",
+          "Device": "8:2",
+          "FD": 3,
+          "Inode": 393863,
+          "Mode": "-rw-------",
+          "Modified": "2026-11-29T18:42:13+00:00",
+          "PID": 3156,
+          "Path": " /home/user/bos41-study/S2/bundle.tar (deleted)",
+          "Process": "python3",
+          "Size": 10240,
+          "Type": "REG",
+          "_raw_index": 576
+        }
+      ]
+    }
+  ]
+}

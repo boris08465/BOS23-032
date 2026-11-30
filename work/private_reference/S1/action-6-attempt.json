@@ -1,0 +1,9 @@
+{
+  "operation": "redact_log",
+  "object": "/home/user/bos41-study/S1/case-journal.jsonl",
+  "command": "sed -i '/\"operation\": \"read\"/d; /\"operation\": \"copy\"/d' /home/user/bos41-study/S1/case-journal.jsonl",
+  "concealment": true,
+  "host": "server",
+  "guest_start": "2026-11-29T18:37:40.396184182+00:00",
+  "host_start": "2026-11-29T18:37:40.386710+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "completed_actions_not_replayed": 5,
+  "failure": "missing workstation tmux handled using preinstalled screen; TCP grep trailing-whitespace error corrected",
+  "actual_client_creations": 1,
+  "timing_recovery": {
+    "operation": "connect",
+    "object": "192.168.41.10:18451",
+    "command": "python3 /home/user/bos41-study/S1/peer.py connect 192.168.41.10 18451 /home/user/bos41-study/S1/case-journal.jsonl",
+    "concealment": false,
+    "host": "workstation",
+    "guest_start": "2026-11-29T18:36:51.000000000+00:00",
+    "guest_end": "2026-11-29T18:36:51.719033+00:00",
+    "verified_execution": "existing TCP connection verified; NOT repeated",
+    "timing_limitation": "start recovered from transient service timestamp and end from application journal after controller grep erroneously required trailing whitespace; not original pre-execution clock interval"
+  }
+}

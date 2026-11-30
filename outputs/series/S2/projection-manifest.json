@@ -1,0 +1,121 @@
+{
+  "projection_version": 2,
+  "controller_suffix_redactions": [
+    {
+      "source": "server-case-history",
+      "raw_index": 5,
+      "before_sha256": "051d12a47938ac384dea97f4a0773861c21b51cc06a3b0ff352f9cc87bcec48d",
+      "after_sha256": "ffb716448c12341dde687246a551568ec8bf4d411f681f63f7d013f691b9bb83",
+      "rule": "remove controller-only completion printf suffix including ordinal and return code; preserve incident command"
+    },
+    {
+      "source": "server-case-history",
+      "raw_index": 6,
+      "before_sha256": "3f674bdb8a776057353589891c9418149e74a8221cecd1d302888715bf3e8485",
+      "after_sha256": "c762a337ecb2e29b119f287cf5ddec0e573229ed8f8c58cfda12213cf41a7cb3",
+      "rule": "remove controller-only completion printf suffix including ordinal and return code; preserve incident command"
+    },
+    {
+      "source": "server-case-history",
+      "raw_index": 7,
+      "before_sha256": "e0402ba59bca3abf41e15fb069880dadf1151dde6d9a1a1e3bedabd27613bcf5",
+      "after_sha256": "3fc64d2882f8ee67fde12a1c336b1d9ea25e5b0093b38888318056dc9588935e",
+      "rule": "remove controller-only completion printf suffix including ordinal and return code; preserve incident command"
+    },
+    {
+      "source": "server-case-history",
+      "raw_index": 8,
+      "before_sha256": "87c88d3d3a54ed214f840d329dccc47b18b05304eeb440050c3e2675246baf44",
+      "after_sha256": "b6c8d8da13224449e50fe1ee64abbd1caf0feac3eacdbbf02065539fa9f284fd",
+      "rule": "remove controller-only completion printf suffix including ordinal and return code; preserve incident command"
+    },
+    {
+      "source": "server-case-history",
+      "raw_index": 9,
+      "before_sha256": "80d1a61b5440f67adaa3c5dbf5c002ae221a289e7aa64278ed0f4c11be35318f",
+      "after_sha256": "843491a0e2b789dde7b22f6ea4bda8946b5b71c9052384a1485512184ad47f72",
+      "rule": "remove controller-only completion printf suffix including ordinal and return code; preserve incident command"
+    },
+    {
+      "source": "projected-linux.bash.Bash.json",
+      "raw_index": 5,
+      "before_sha256": "051d12a47938ac384dea97f4a0773861c21b51cc06a3b0ff352f9cc87bcec48d",
+      "after_sha256": "ffb716448c12341dde687246a551568ec8bf4d411f681f63f7d013f691b9bb83",
+      "rule": "remove controller-only completion printf suffix including ordinal and return code; preserve incident command"
+    },
+    {
+      "source": "projected-linux.bash.Bash.json",
+      "raw_index": 6,
+      "before_sha256": "3f674bdb8a776057353589891c9418149e74a8221cecd1d302888715bf3e8485",
+      "after_sha256": "c762a337ecb2e29b119f287cf5ddec0e573229ed8f8c58cfda12213cf41a7cb3",
+      "rule": "remove controller-only completion printf suffix including ordinal and return code; preserve incident command"
+    },
+    {
+      "source": "projected-linux.bash.Bash.json",
+      "raw_index": 7,
+      "before_sha256": "c0d154841920198e471ce79b4d6da4eb587c4b3f533f3cd19527f5ced7e97cf4",
+      "after_sha256": "07026fc2175171d6ab16e4d6cdd0a2ef08bf8ef3d2aa2c639f14d4c2210567aa",
+      "rule": "remove controller-only completion printf suffix including ordinal and return code; preserve incident command"
+    },
+    {
+      "source": "projected-linux.bash.Bash.json",
+      "raw_index": 8,
+      "before_sha256": "e0402ba59bca3abf41e15fb069880dadf1151dde6d9a1a1e3bedabd27613bcf5",
+      "after_sha256": "3fc64d2882f8ee67fde12a1c336b1d9ea25e5b0093b38888318056dc9588935e",
+      "rule": "remove controller-only completion printf suffix including ordinal and return code; preserve incident command"
+    },
+    {
+      "source": "projected-linux.bash.Bash.json",
+      "raw_index": 9,
+      "before_sha256": "87c88d3d3a54ed214f840d329dccc47b18b05304eeb440050c3e2675246baf44",
+      "after_sha256": "b6c8d8da13224449e50fe1ee64abbd1caf0feac3eacdbbf02065539fa9f284fd",
+      "rule": "remove controller-only completion printf suffix including ordinal and return code; preserve incident command"
+    },
+    {
+      "source": "projected-linux.bash.Bash.json",
+      "raw_index": 10,
+      "before_sha256": "a2275e58d626f46140ed1253e895c8fd3db6618d8de5757e386a4b288d5348af",
+      "after_sha256": "df2f1482a460b9e5ee6f10069fa72c55305b816be8514477da752cc15c312d2a",
+      "rule": "remove controller-only completion printf suffix including ordinal and return code; preserve incident command"
+    },
+    {
+      "source": "projected-linux.bash.Bash.json",
+      "raw_index": 11,
+      "before_sha256": "80d1a61b5440f67adaa3c5dbf5c002ae221a289e7aa64278ed0f4c11be35318f",
+      "after_sha256": "843491a0e2b789dde7b22f6ea4bda8946b5b71c9052384a1485512184ad47f72",
+      "rule": "remove controller-only completion printf suffix including ordinal and return code; preserve incident command"
+    }
+  ],
+  "window_seconds": [
+    1795977730,
+    1795977742
+  ],
+  "window_rounding": "include intervals overlapping 1-second Bash timestamp precision",
+  "memory_capture_sha256": "621556B04EB1E3AF143B1B43FA1BE69311247C11C6BF5122346D404C707006A9",
+  "selection": "Bash by time; sockets by scoped port; open files by scoped directory; processes by selected PIDs plus their immediate parents",
+  "excluded_fields": [
+    "__children",
+    "File output",
+    "OFFSET (V)",
+    "Sock Offset",
+    "Filter",
+    "NetNS",
+    "TID",
+    "GID",
+    "EGID",
+    "EUID",
+    "UID"
+  ],
+  "files": [
+    {
+      "path": "L\\packet.json",
+      "sha256": "f0bb83a23ac0121f955da4667fb2948b8b095ca45028fdde03dbc805545cbff8",
+      "bytes": 6913
+    },
+    {
+      "path": "LM\\packet.json",
+      "sha256": "d4c311350c445a5bc67dc654679edbd485a4974300582683ebc8ab854515beaa",
+      "bytes": 10896
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "timeline": [
+    {
+      "time": "2026-11-20T23:00:41+03:00 — 2026-11-20T23:00:46+03:00",
+      "host": "alt-server",
+      "action": "Фон: входы user по SSH с 10.0.2.2 и 192.168.41.20; открытие сеансов и scope.",
+      "object": "SSH, включая 192.168.41.20:57012 → сервер:22",
+      "evidence": [
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 1
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 20
+        }
+      ],
+      "confidence": 0.99
+    },
+    {
+      "time": "2026-11-20T23:00:41.808971+03:00 — 2026-11-20T23:00:42.710333+03:00",
+      "host": "alt-server",
+      "action": "Созданы tmux PID 2062 и bash PID 2063; systemd-run запускает учебную оболочку; настроена запись history -a.",
+      "object": "bos41-main-20261120T200042Z; /home/user/bos41-main/20261120T200042Z/bashrc",
+      "evidence": [
+        {
+          "source": "memory/linux-pslist-PsList.json",
+          "source_index": 106
+        },
+        {
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 17
+        }
+      ],
+      "confidence": 0.98
+    },
+    {
+      "time": "2026-11-20T23:00:46+03:00 — 2026-11-20T23:00:46.901034+03:00",
+      "host": "alt-server",
+      "action": "printf записывает учебную заметку; file_create подтверждён журналом.",
+      "object": "/home/user/bos41-main/20261120T200042Z/note.txt",
+      "evidence": [
+        {
+          "source": "memory/linux-bash-window.json",
+          "source_index": 7
+        },
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 0
+        }
+      ],
+      "confidence": 0.99
+    },
+    {
+      "time": "2026-11-20T23:00:50+03:00",
+      "host": "alt-server",
+      "action": "В истории памяти bash обнаружена команда cat для чтения заметки, затем условный вызов регистрации file_read.",
+      "object": "/home/user/bos41-main/20261120T200042Z/note.txt",
+      "evidence": [
+        {
+          "source": "memory/linux-bash-window.json",
+          "source_index": 8
+        }
+      ],
+      "confidence": 0.91
+    },
+    {
+      "time": "2026-11-20T23:00:53+03:00",
+      "host": "alt-server",
+      "action": "Команда cp копирует note.txt в staged.txt; затем условно регистрирует file_stage; результат отдельно не сохранён.",
+      "object": "/home/user/bos41-main/20261120T200042Z/note.txt → staged.txt",
+      "evidence": [
+        {
+          "source": "memory/linux-bash-window.json",
+          "source_index": 9
+        }
+      ],
+      "confidence": 0.9
+    },
+    {
+      "time": "2026-11-20T23:00:56.308901+03:00 — 2026-11-20T23:00:57.230086+03:00",
+      "host": "alt-server",
+      "action": "Запущен фоновый python3 peer.py listen, PID 2114, потомок bash 2063; зарегистрировано начало прослушивания.",
+      "object": "192.168.41.10:18441; /home/user/bos41-main/20261120T200042Z/peer.py",
+      "evidence": [
+        {
+          "source": "memory/linux-pslist-PsList.json",
+          "source_index": 110
+        },
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 1
+        }
+      ],
+      "confidence": 0.99
+    },
+    {
+      "time": "2026-11-20T23:01:00.906192+03:00",
+      "host": "alt-server",
+      "action": "python3 PID 2114 принимает TCP-соединение; сокет ESTABLISHED также найден в памяти.",
+      "object": "192.168.41.20:51844 → 192.168.41.10:18441",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 2
+        },
+        {
+          "source": "memory/linux-sockstat-Sockstat.json",
+          "source_index": 286
+        }
+      ],
+      "confidence": 0.99
+    },
+    {
+      "time": "2026-11-20T23:01:04+03:00",
+      "host": "alt-server",
+      "action": "Команда sed -i удаляет строки file_read и file_stage из demo-journal; обеих записей в предоставленной версии нет.",
+      "object": "/home/user/bos41-main/20261120T200042Z/demo-journal.jsonl",
+      "evidence": [
+        {
+          "source": "memory/linux-bash-window.json",
+          "source_index": 11
+        }
+      ],
+      "confidence": 0.96
+    },
+    {
+      "time": "2026-11-20T23:01:07+03:00",
+      "host": "alt-server",
+      "action": "Команда : > \"$HISTFILE\" обнуляет файл истории и при успехе снимает переменную HISTFILE.",
+      "object": "Файл по переменной HISTFILE; точный путь неизвестен",
+      "evidence": [
+        {
+          "source": "memory/linux-bash-window.json",
+          "source_index": 12
+        }
+      ],
+      "confidence": 0.94
+    },
+    {
+      "time": "2026-11-20T23:01:11+03:00 — 2026-11-20T23:32:55+03:00",
+      "host": "alt-server",
+      "action": "Фон проверок: печать READY FOR MEMORY CAPTURE; позднее команды tmux capture-plan и capture-pane из bash PID 1301.",
+      "object": "Учебный tmux-сеанс bos41-main-20261120T200042Z",
+      "evidence": [
+        {
+          "source": "memory/linux-bash-window.json",
+          "source_index": 13
+        },
+        {
+          "source": "memory/linux-bash-window.json",
+          "source_index": 1
+        }
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "hypotheses": [
+    "Удаление file_read/file_stage и обнуление истории согласуются с сокращением следов учебных действий; мотив не устанавливается.",
+    "Чтение note.txt и копирование в staged.txt вероятны по командам памяти; их успешное завершение не подтверждено выводом или метаданными файлов.",
+    "Пустой logs/server-bash_history согласуется с командой обнуления, но сам по себе не доказывает её успех или тождество файла HISTFILE."
+  ],
+  "limitations": [
+    "Время приведено к +03:00. Создание процессов в PsList примерно на секунду раньше связанных команд/журнала; точный взаимный порядок внутри диапазонов неоднозначен.",
+    "Нет кодов возврата или вывода команд. Вызовы event.py после && зависели от успеха cat/cp; отсутствующие записи нельзя восстановить дословно.",
+    "Сокеты и дерево процессов — снимок без времени захвата: подтверждают состояние, но не длительность соединения и не передачу содержимого файлов.",
+    "Полные источники сопоставлены: пустая дисковая история, demo/system journal, bash в памяти, PsList, PsTree и Sockstat. Поздние SSH/cron — служебный фон.",
+    "Время фактического снятия памяти неизвестно; READY — только команда печати. Нет доказательств удаления note.txt/staged.txt или иных действий с ними."
+  ]
+}

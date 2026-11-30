@@ -1,0 +1,190 @@
+{
+  "original_unchanged": true,
+  "tables_unchanged": 15,
+  "formulas_unchanged": 5,
+  "embedded_images_unchanged": {
+    "word/media/image1.png": "d375fb9b0f9babe7f99e2be8fcdeaa38bc2cc0174d9187fc957ee45cca6b6e37",
+    "word/media/image2.png": "7b302af9d784c8bc7ae4c2340e54ab3e7477546e1c804b58664182b3285dc2f6",
+    "word/media/image3.png": "6821fa33786264239cbcbc89902d8cbcadbf6dd25da738c4c3b2798ebae066a8",
+    "word/media/image4.png": "761555b29098f55f04775b3898b546dfa12f55db34f03ef1415091aff8da5543"
+  },
+  "headings_unchanged": true,
+  "pages": 28,
+  "metric_files_unchanged": {
+    "outputs/results/metrics.json": true,
+    "outputs/results/aggregate.json": true,
+    "outputs/results/secondary-metrics.json": true,
+    "outputs/results/secondary-aggregate.json": true
+  },
+  "table_pages": [
+    {
+      "start_page": 6,
+      "rows": 6,
+      "end_page": 6
+    },
+    {
+      "start_page": 8,
+      "rows": 6,
+      "end_page": 8
+    },
+    {
+      "start_page": 9,
+      "rows": 6,
+      "end_page": 9
+    },
+    {
+      "start_page": 15,
+      "rows": 6,
+      "end_page": 15
+    },
+    {
+      "start_page": 15,
+      "rows": 4,
+      "end_page": 15
+    },
+    {
+      "start_page": 16,
+      "rows": 8,
+      "end_page": 16
+    },
+    {
+      "start_page": 17,
+      "rows": 8,
+      "end_page": 17
+    },
+    {
+      "start_page": 17,
+      "rows": 8,
+      "end_page": 17
+    },
+    {
+      "start_page": 19,
+      "rows": 10,
+      "end_page": 19
+    },
+    {
+      "start_page": 20,
+      "rows": 10,
+      "end_page": 20
+    },
+    {
+      "start_page": 21,
+      "rows": 7,
+      "end_page": 21
+    },
+    {
+      "start_page": 22,
+      "rows": 7,
+      "end_page": 22
+    },
+    {
+      "start_page": 23,
+      "rows": 4,
+      "end_page": 23
+    },
+    {
+      "start_page": 27,
+      "rows": 7,
+      "end_page": 27
+    },
+    {
+      "start_page": 28,
+      "rows": 4,
+      "end_page": 28
+    }
+  ],
+  "metadata": {
+    "dc:title": "LLM для восстановления хронологии по артефактам памяти",
+    "dc:subject": "Курсовая работа № 41. Безопасность операционных систем. Команда BOS23-032",
+    "dc:creator": "Ясевич Борис Олегович; Сеидов Мирсамед Сеид-Азямович",
+    "dc:description": "Пояснительная записка к курсовой работе. Сравнение восстановления хронологии по дисковым источникам и артефактам памяти.",
+    "cp:lastModifiedBy": "Борис Ясевич",
+    "cp:revision": "4",
+    "dt:created": null,
+    "dt:modified": "2026-11-29T20:51:00Z"
+  },
+  "markup_audit": {
+    "ins": 0,
+    "del": 0,
+    "moveFrom": 0,
+    "moveTo": 0,
+    "vanish": 0,
+    "webHidden": 0,
+    "commentRangeStart": 0,
+    "commentReference": 0,
+    "placeholder": 0,
+    "altChunk": 0
+  },
+  "suspicious_text": [],
+  "missing_relationship_targets": [],
+  "font_colors": {
+    "000000": 316
+  },
+  "internal_hyperlink_targets_valid": true,
+  "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "figure_sequence": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "table_sequence": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "А.1",
+    "Б.1"
+  ],
+  "no_first_person_singular": true,
+  "blank_pages": [],
+  "pdf_fill_colors": [
+    {
+      "op": "g",
+      "values": [
+        0.0
+      ],
+      "count": 1480
+    }
+  ],
+  "font_names": [
+    "/TimesNewRomanPS-BoldMT",
+    "/TimesNewRomanPSMT"
+  ],
+  "paper_mm": [
+    210.00861111111112,
+    297.0036111111111
+  ],
+  "margins_mm": {
+    "top_margin": 20.0025,
+    "bottom_margin": 20.0025,
+    "left_margin": 30.00375,
+    "right_margin": 14.993055555555555
+  },
+  "checksum_blocks_unchanged": true,
+  "final_sha256": "d6cfdf9df554b35cbd341737d476e7771a7ad9919352f9a9259c4df60370f8fc",
+  "final_bytes": 225923,
+  "visual_review": "All pages inspected; final typography corrections rechecked on updated page images."
+}

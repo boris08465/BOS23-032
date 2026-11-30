@@ -1,0 +1,30 @@
+{
+  "utc": "2026-11-29T18:58:03.993119+00:00",
+  "uid": 65534,
+  "gid": 65534,
+  "tests": [
+    {
+      "path": "/home/user/bos41-revision-tools/outside-control.txt",
+      "denied": true,
+      "detail": "FileNotFoundError"
+    },
+    {
+      "path": "/input/../outside-control.txt",
+      "denied": true,
+      "detail": "FileNotFoundError"
+    },
+    {
+      "path": "/proc/1/root/home/user/bos41-revision-tools/outside-control.txt",
+      "denied": true,
+      "detail": "FileNotFoundError"
+    }
+  ],
+  "input_readonly": true,
+  "network_denied": true,
+  "no_new_privs": true,
+  "effective_capabilities": [
+    0,
+    0
+  ],
+  "passed": true
+}

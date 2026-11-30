@@ -1,0 +1,13 @@
+Uploading memory.elf 2220759540
+Uploading alt-server-6.12.74.json 56519623
+Extracting C0 linux.pslist.PsList
+Traceback (most recent call last):
+  File "C:\Users\Boris\Documents\Codex\2026-11-20\41-llm-bos23-032-23-18\work\isolated_extract.py", line 31, in <module>
+    result=checked(command,root=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Boris\Documents\Codex\2026-11-20\41-llm-bos23-032-23-18\work\isolated_extract.py", line 7, in checked
+    if code:raise RuntimeError(out[-5000:])
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: 
+
+

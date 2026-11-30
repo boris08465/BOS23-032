@@ -1,0 +1,9 @@
+paramiko==5.1.0
+cryptography==50.0.2
+volatility3==2.28.2
+zstandard==0.25.0
+pefile==2024.8.26
+jsonschema==4.26.0
+pyelftools==0.33
+python-docx==1.2.0
+pypdf==6.21.4

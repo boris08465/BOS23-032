@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-29T18:46:17.476641+00:00",
+  "phase": "before first held-out API request",
+  "changes_since_initial_freeze": [
+    "Added common controller completion-suffix removal after leak audit; source dumps retained; first S1 deterministic technical attempt archived",
+    "Unified result-support scoring clarification before model answers"
+  ],
+  "files": [
+    {
+      "path": "work/build_packets.py",
+      "sha256": "5376b9bae300e67e9b72d63608b285a34038fcbbee56a975624274d28a49414b"
+    },
+    {
+      "path": "work/run_isolated.py",
+      "sha256": "6ab5066681acb93ce9f44786652ab97d477a3abc7ea0aa28cf0e516335fcf111"
+    },
+    {
+      "path": "work/build_requests.py",
+      "sha256": "af8670c1b1954209926a416cf4f5d86edfeeacc6dc2978e6dae94ad7725443d2"
+    },
+    {
+      "path": "work/run_models.py",
+      "sha256": "c4b6b1bedc0ddacfb9678e0b412f1010b3a7321f3d4433dd70c69d51388aaeb5"
+    }
+  ]
+}

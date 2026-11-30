@@ -1,0 +1,9 @@
+{
+  "Vm": "alt-server",
+  "PauseUtc": "2026-11-20T20:38:54.4528619Z",
+  "ResumeUtc": "2026-11-20T20:38:57.5999133Z",
+  "Image": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\evidence\\alt-server-memory.elf",
+  "Bytes": 2220759540,
+  "SHA256": "CFD8C9CC72AB90643C47E63CE76922A725C9D34EB376902BDA01F846BA5BB07F",
+  "Method": "VirtualBox 7.1.12 ELF core; paused single capture"
+}

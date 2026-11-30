@@ -1,0 +1,30 @@
+[
+  {
+    "logical_source": "server-case-journal.jsonl",
+    "file": "L\\projected_sources\\server-case-journal.jsonl",
+    "encoding": "UTF-8 JSON array; even when logical source retains original .jsonl/history name",
+    "sha256": "db95050e5adeff750f5aaed3c994c9c9ae3360c6c87894a8ed1af72acfffea37",
+    "original_raw_row": "_raw_index field (history also has _raw_line)"
+  },
+  {
+    "logical_source": "workstation-case-journal.jsonl",
+    "file": "L\\projected_sources\\workstation-case-journal.jsonl",
+    "encoding": "UTF-8 JSON array; even when logical source retains original .jsonl/history name",
+    "sha256": "dc617df181d57726fe9b72c04796ac6c64532eb3084221e2ad894218c1505879",
+    "original_raw_row": "_raw_index field (history also has _raw_line)"
+  },
+  {
+    "logical_source": "server-case-history",
+    "file": "L\\projected_sources\\server-case-history",
+    "encoding": "UTF-8 JSON array; even when logical source retains original .jsonl/history name",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "original_raw_row": "_raw_index field (history also has _raw_line)"
+  },
+  {
+    "logical_source": "filesystem-observation-journal.json",
+    "file": "L\\projected_sources\\filesystem-observation-journal.json",
+    "encoding": "UTF-8 JSON array; even when logical source retains original .jsonl/history name",
+    "sha256": "955eea5d3c8a370fbcb019521f9d7563e95329da877c9c67c008e3a4d513669f",
+    "original_raw_row": "_raw_index field (history also has _raw_line)"
+  }
+]

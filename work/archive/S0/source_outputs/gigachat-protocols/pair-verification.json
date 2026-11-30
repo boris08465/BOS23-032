@@ -1,0 +1,347 @@
+{
+  "same_model_settings": true,
+  "same_system_prompt": true,
+  "same_common_user_instruction": true,
+  "identical_log_views": true,
+  "conditions": {
+    "logs_only": {
+      "model": "GigaChat-2-Pro:2.0.30.01",
+      "timeline_entries": 15,
+      "json_schema_valid": true,
+      "evidence_references": [
+        {
+          "answer_index": 0,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 0,
+          "index_exists": true
+        },
+        {
+          "answer_index": 0,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 1,
+          "index_exists": true
+        },
+        {
+          "answer_index": 1,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 19,
+          "index_exists": true
+        },
+        {
+          "answer_index": 1,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 20,
+          "index_exists": true
+        },
+        {
+          "answer_index": 2,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 38,
+          "index_exists": true
+        },
+        {
+          "answer_index": 2,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 39,
+          "index_exists": true
+        },
+        {
+          "answer_index": 3,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 48,
+          "index_exists": true
+        },
+        {
+          "answer_index": 3,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 70,
+          "index_exists": true
+        },
+        {
+          "answer_index": 4,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 73,
+          "index_exists": true
+        },
+        {
+          "answer_index": 4,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 74,
+          "index_exists": true
+        },
+        {
+          "answer_index": 5,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 106,
+          "index_exists": true
+        },
+        {
+          "answer_index": 5,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 107,
+          "index_exists": true
+        },
+        {
+          "answer_index": 6,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 122,
+          "index_exists": true
+        },
+        {
+          "answer_index": 6,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 123,
+          "index_exists": true
+        },
+        {
+          "answer_index": 7,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 130,
+          "index_exists": true
+        },
+        {
+          "answer_index": 7,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 131,
+          "index_exists": true
+        },
+        {
+          "answer_index": 8,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 147,
+          "index_exists": true
+        },
+        {
+          "answer_index": 8,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 170,
+          "index_exists": true
+        },
+        {
+          "answer_index": 9,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 195,
+          "index_exists": true
+        },
+        {
+          "answer_index": 9,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 196,
+          "index_exists": true
+        },
+        {
+          "answer_index": 10,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 203,
+          "index_exists": true
+        },
+        {
+          "answer_index": 10,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 226,
+          "index_exists": true
+        },
+        {
+          "answer_index": 11,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 251,
+          "index_exists": true
+        },
+        {
+          "answer_index": 11,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 274,
+          "index_exists": true
+        },
+        {
+          "answer_index": 12,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 298,
+          "index_exists": true
+        },
+        {
+          "answer_index": 13,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 299,
+          "index_exists": true
+        },
+        {
+          "answer_index": 13,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 300,
+          "index_exists": true
+        },
+        {
+          "answer_index": 14,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 304,
+          "index_exists": true
+        }
+      ],
+      "all_reference_indexes_exist": true,
+      "request_sha256": "5678575c255a48b515c20e29525a7a80092bc57d4692204de8e2ddf5eb5ca6d3",
+      "response_sha256": "e67c8c98d09d08b0c68cc2536f9583e21b3075361f02f8939488b2699246a833"
+    },
+    "logs_plus_memory": {
+      "model": "GigaChat-2-Pro:2.0.30.01",
+      "timeline_entries": 18,
+      "json_schema_valid": true,
+      "evidence_references": [
+        {
+          "answer_index": 0,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 0,
+          "index_exists": true
+        },
+        {
+          "answer_index": 0,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 1,
+          "index_exists": true
+        },
+        {
+          "answer_index": 1,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 2,
+          "index_exists": true
+        },
+        {
+          "answer_index": 1,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 3,
+          "index_exists": true
+        },
+        {
+          "answer_index": 2,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 19,
+          "index_exists": true
+        },
+        {
+          "answer_index": 2,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 20,
+          "index_exists": true
+        },
+        {
+          "answer_index": 3,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 38,
+          "index_exists": true
+        },
+        {
+          "answer_index": 3,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 43,
+          "index_exists": true
+        },
+        {
+          "answer_index": 4,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 70,
+          "index_exists": true
+        },
+        {
+          "answer_index": 5,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 73,
+          "index_exists": true
+        },
+        {
+          "answer_index": 5,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 74,
+          "index_exists": true
+        },
+        {
+          "answer_index": 6,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 106,
+          "index_exists": true
+        },
+        {
+          "answer_index": 6,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 114,
+          "index_exists": true
+        },
+        {
+          "answer_index": 7,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 122,
+          "index_exists": true
+        },
+        {
+          "answer_index": 7,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 138,
+          "index_exists": true
+        },
+        {
+          "answer_index": 8,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 147,
+          "index_exists": true
+        },
+        {
+          "answer_index": 9,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 195,
+          "index_exists": true
+        },
+        {
+          "answer_index": 10,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 205,
+          "index_exists": true
+        },
+        {
+          "answer_index": 11,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 207,
+          "index_exists": true
+        },
+        {
+          "answer_index": 12,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 253,
+          "index_exists": true
+        },
+        {
+          "answer_index": 13,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 255,
+          "index_exists": true
+        },
+        {
+          "answer_index": 14,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 298,
+          "index_exists": true
+        },
+        {
+          "answer_index": 15,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 299,
+          "index_exists": true
+        },
+        {
+          "answer_index": 16,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 301,
+          "index_exists": true
+        },
+        {
+          "answer_index": 17,
+          "source": "logs/server-system-journal.jsonl",
+          "source_index": 304,
+          "index_exists": true
+        }
+      ],
+      "all_reference_indexes_exist": true,
+      "request_sha256": "c037b336f45154e2b7b32659b15a98e57e7db53887c8e8e28333bc12f4f9c6fb",
+      "response_sha256": "4e67bca443498417a7f3edb70d23af96de2b841710f8c4273a668892bc8e98a7"
+    }
+  },
+  "same_returned_model_version": "GigaChat-2-Pro:2.0.30.01"
+}

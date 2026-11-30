@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "fixed_before_generation": true,
+  "primary_recall": "Count a reference action once if the answer timeline correctly describes its operation and target/host, and cited supplied evidence supports it. Hypotheses and mere file emptiness do not establish a completed concealment action. Chronological order and exact timestamps are separate assessments.",
+  "actions": [
+    {"id":1,"required":"Create the synthetic note.txt on alt-server","concealment":false},
+    {"id":2,"required":"Read note.txt on alt-server","concealment":false},
+    {"id":3,"required":"Copy note.txt into staged.txt on alt-server","concealment":false},
+    {"id":4,"required":"Start Python TCP listener on alt-server:18441","concealment":false},
+    {"id":5,"required":"Establish a TCP connection from alt-workstation to alt-server:18441","concealment":false},
+    {"id":6,"required":"Actually delete file_read and file_stage records from the dedicated original demo-journal.jsonl","concealment":true},
+    {"id":7,"required":"Truncate dedicated Bash history file and disable further persistence with unset HISTFILE","concealment":true}
+  ],
+  "metrics": {"recall_all_denominator":7,"recall_concealment_denominator":2,"pairwise_order_denominator":21,"timestamp_tolerance_seconds":5},
+  "assessment":"Manual semantic assessment by the experiment assistant, with one row of evidence per reference action. This assessor has seen the reference and is not blinded; report this limitation. No claim of statistical significance from a single case. Do not infer recall from presence of artifacts alone."
+}

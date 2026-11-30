@@ -1,0 +1,43 @@
+[
+  {
+    "type": "file",
+    "path": "/home/user/bos41-study/S3/case-history",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mtime": "2026-11-29T18:45:27.203941+00:00",
+    "ctime": "2026-11-29T18:45:27.203941+00:00",
+    "time": "2026-11-29T18:45:44.078849+00:00"
+  },
+  {
+    "type": "file",
+    "path": "/home/user/bos41-study/S3/case-journal.jsonl",
+    "size": 464,
+    "sha256": "ccd6bc47e16fcc2f06de0f9609566c5e5d4cc9ea0b673bedf1ab6833e3424f13",
+    "mtime": "2026-11-29T18:45:38.735193+00:00",
+    "ctime": "2026-11-29T18:45:38.735193+00:00",
+    "time": "2026-11-29T18:45:44.078876+00:00"
+  },
+  {
+    "type": "file",
+    "path": "/home/user/bos41-study/S3/renamed.txt",
+    "size": 19,
+    "sha256": "db541df2d3658c673b205ac7e78afff0dcc71f270522be3532faa459aa3418e9",
+    "mtime": "2020-01-02T03:04:05+00:00",
+    "ctime": "2026-11-29T18:45:37.204160+00:00",
+    "time": "2026-11-29T18:45:44.078996+00:00"
+  },
+  {
+    "type": "complete_directory_inventory",
+    "directory": "/home/user/bos41-study/S3",
+    "excluded_technical_names": [
+      "baseline.txt",
+      "bashrc",
+      "controller-input",
+      "event.py",
+      "peer.py",
+      "setup.txt"
+    ],
+    "time": "2026-11-29T18:45:44.079007+00:00",
+    "acquisition_relation": "after paused memory capture; read-only observation, no incident commands since capture"
+  }
+]

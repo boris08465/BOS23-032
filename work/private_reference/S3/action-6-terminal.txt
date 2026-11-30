@@ -1,0 +1,19 @@
+study> printf 'case-three-payload\n' > /home/user/bos41-study/S3/payload.txt && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl create /home/user/bos41-study/S3/payload.txt; printf "\n__DONE__1 rc=%s\n" "$?"
+
+__DONE__1 rc=0
+study> mv /home/user/bos41-study/S3/payload.txt /home/user/bos41-study/S3/renamed.txt && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl rename /home/user/bos41-study/S3/renamed.txt; printf "\n__DONE__2 rc=%s\n" "$?"
+
+__DONE__2 rc=0
+study> exec 9<>/dev/tcp/192.168.41.20/18453 && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl connect 192.168.41.20:18453; printf "\n__DONE__3 rc=%s\n" "$?"
+
+__DONE__3 rc=0
+study> cat /home/user/bos41-study/S3/renamed.txt >&9 && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl send /home/user/bos41-study/S3/renamed.txt; printf "\n__DONE__4 rc=%s\n" "$?"
+
+__DONE__4 rc=0
+study> exec 9>&- && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl close_connection 192.168.41.20:18453; printf "\n__DONE__5 rc=%s\n" "$?"
+
+__DONE__5 rc=0
+study> touch -d 2020-01-02T03:04:05Z /home/user/bos41-study/S3/renamed.txt; printf "\n__DONE__6 rc=%s\n" "$?"
+
+__DONE__6 rc=0
+study> 

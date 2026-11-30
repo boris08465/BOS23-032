@@ -1,0 +1,9 @@
+{
+  "operation": "backdate",
+  "object": "/home/user/bos41-study/S3/renamed.txt",
+  "command": "touch -d 2020-01-02T03:04:05Z /home/user/bos41-study/S3/renamed.txt",
+  "concealment": true,
+  "host": "server",
+  "guest_start": "2026-11-29T18:45:37.134755693+00:00",
+  "host_start": "2026-11-29T18:45:39.654346+00:00"
+}

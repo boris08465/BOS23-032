@@ -1,0 +1,10 @@
+{
+  "runid": "20261120T200042Z",
+  "session": "bos41-main-20261120T200042Z",
+  "remote": "/home/user/bos41-main/20261120T200042Z",
+  "phase": "READY FOR MEMORY CAPTURE",
+  "capture_vm": "alt-server",
+  "capture_count": 0,
+  "session_persistence": "transient systemd units as user; survives SSH control logout",
+  "ready_utc": "2026-11-20T20:01:12.483134+00:00"
+}

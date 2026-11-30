@@ -1,0 +1,15 @@
+study> printf 'BOS41 synthetic teaching note\n' > /home/user/bos41-study/S1/note.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl create /home/user/bos41-study/S1/note.txt; printf "\n__DONE__1 rc=%s\n" "$?"
+
+__DONE__1 rc=0
+study> cat /home/user/bos41-study/S1/note.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl read /home/user/bos41-study/S1/note.txt; printf "\n__DONE__2 rc=%s\n" "$?"
+BOS41 synthetic teaching note
+
+__DONE__2 rc=0
+study> cp /home/user/bos41-study/S1/note.txt /home/user/bos41-study/S1/staged.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl copy /home/user/bos41-study/S1/staged.txt; printf "\n__DONE__3 rc=%s\n" "$?"
+
+__DONE__3 rc=0
+study> python3 /home/user/bos41-study/S1/peer.py listen 192.168.41.10 18451 /home/user/bos41-study/S1/case-journal.jsonl & printf "\n__DONE__4 rc=%s\n" "$?"
+[1] 2325
+
+__DONE__4 rc=0
+study> 

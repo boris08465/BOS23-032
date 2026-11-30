@@ -1,0 +1,73 @@
+
+[
+  {
+    "Command": "PS1='study> '",
+    "CommandTime": "2026-11-29T18:35:29+00:00",
+    "PID": 2292,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "cd /home/user/bos41-study/S1",
+    "CommandTime": "2026-11-29T18:35:29+00:00",
+    "PID": 2292,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "shopt -s histappend",
+    "CommandTime": "2026-11-29T18:35:29+00:00",
+    "PID": 2292,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "PROMPT_COMMAND='history -a'",
+    "CommandTime": "2026-11-29T18:35:29+00:00",
+    "PID": 2292,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "printf 'BOS41 synthetic teaching note\\n' > /home/user/bos41-study/S1/note.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl create /home/user/bos41-study/S1/note.txt; printf \"\\n__DONE__1 rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-29T18:35:31+00:00",
+    "PID": 2292,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "cat /home/user/bos41-study/S1/note.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl read /home/user/bos41-study/S1/note.txt; printf \"\\n__DONE__2 rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-29T18:35:32+00:00",
+    "PID": 2292,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "cp /home/user/bos41-study/S1/note.txt /home/user/bos41-study/S1/staged.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl copy /home/user/bos41-study/S1/staged.txt; printf \"\\n__DONE__3 rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-29T18:35:34+00:00",
+    "PID": 2292,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "python3 /home/user/bos41-study/S1/peer.py listen 192.168.41.10 18451 /home/user/bos41-study/S1/case-journal.jsonl & printf \"\\n__DONE__4 rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-29T18:35:35+00:00",
+    "PID": 2292,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "sed -i '/\"operation\": \"read\"/d; /\"operation\": \"copy\"/d' /home/user/bos41-study/S1/case-journal.jsonl; printf \"\\n__DONE__6 rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-29T18:37:40+00:00",
+    "PID": 2292,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": ": > /home/user/bos41-study/S1/case-history && unset HISTFILE; printf \"\\n__DONE__7 rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-29T18:37:41+00:00",
+    "PID": 2292,
+    "Process": "bash",
+    "__children": []
+  }
+]

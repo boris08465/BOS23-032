@@ -1,0 +1,222 @@
+{
+  "events": [
+    {
+      "operation": "create",
+      "object": "/home/user/bos41-study/S3/payload.txt",
+      "time": "2026-11-29T18:45:29.352084+00:00",
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "JS:1"
+      ],
+      "reason": "Journal records creation of payload.txt"
+    },
+    {
+      "operation": "listen",
+      "object": "192.168.41.20:18453",
+      "time": "2026-11-29T18:45:30.748615+00:00",
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "JW:1"
+      ],
+      "reason": "Workstation journal confirms listening on peer port"
+    },
+    {
+      "operation": "connect",
+      "object": "192.168.41.20:18453",
+      "time": "2026-11-29T18:45:32.540594+00:00",
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "JS:2"
+      ],
+      "reason": "Server journal confirms connection establishment"
+    },
+    {
+      "operation": "connect",
+      "object": "192.168.41.20:18453",
+      "time": "2026-11-29T18:45:35.067108+00:00",
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "JW:2"
+      ],
+      "reason": "Workstation journal confirms connection establishment"
+    },
+    {
+      "operation": "close_connection",
+      "object": "192.168.41.20:18453",
+      "time": "2026-11-29T18:45:35.686572+00:00",
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "JS:3"
+      ],
+      "reason": "Server journal confirms connection closure"
+    },
+    {
+      "operation": "receive",
+      "object": "192.168.41.20:18453",
+      "time": "2026-11-29T18:45:36.671596+00:00",
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "JW:3"
+      ],
+      "reason": "Workstation received data from server"
+    },
+    {
+      "operation": "create",
+      "object": "/home/user/bos41-study/S3/case-history",
+      "time": "2026-11-29T18:45:27.203941+00:00",
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "F:1"
+      ],
+      "reason": "Filesystem journal shows case-history file creation"
+    },
+    {
+      "operation": "create",
+      "object": "/home/user/bos41-study/S3/case-journal.jsonl",
+      "time": "2026-11-29T18:45:38.735193+00:00",
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "F:2"
+      ],
+      "reason": "Filesystem journal shows case-journal.jsonl file creation"
+    },
+    {
+      "operation": "create",
+      "object": "/home/user/bos41-study/S3/renamed.txt",
+      "time": "2026-11-29T18:45:37.204160+00:00",
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "F:3"
+      ],
+      "reason": "Filesystem journal shows renamed.txt file creation with anomalous mtime"
+    },
+    {
+      "operation": "archive",
+      "object": "/home/user/bos41-study/S3",
+      "time": "2026-11-29T18:45:44.079007+00:00",
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "F:4"
+      ],
+      "reason": "Directory inventory recorded after capture pause"
+    }
+  ],
+  "diagnostic_provenance_audit": {
+    "rejected": [
+      {
+        "index": 5,
+        "event": {
+          "operation": "receive",
+          "object": "192.168.41.20:18453",
+          "time": "2026-11-29T18:45:36.671596+00:00",
+          "status": "result_confirmed",
+          "evidence_ids": [
+            "JW:3"
+          ],
+          "reason": "Workstation received data from server"
+        },
+        "reasons": [
+          "citation_does_not_establish_operation_and_object_under_frozen_rules"
+        ]
+      },
+      {
+        "index": 6,
+        "event": {
+          "operation": "create",
+          "object": "/home/user/bos41-study/S3/case-history",
+          "time": "2026-11-29T18:45:27.203941+00:00",
+          "status": "result_confirmed",
+          "evidence_ids": [
+            "F:1"
+          ],
+          "reason": "Filesystem journal shows case-history file creation"
+        },
+        "reasons": [
+          "citation_does_not_establish_operation_and_object_under_frozen_rules"
+        ]
+      },
+      {
+        "index": 7,
+        "event": {
+          "operation": "create",
+          "object": "/home/user/bos41-study/S3/case-journal.jsonl",
+          "time": "2026-11-29T18:45:38.735193+00:00",
+          "status": "result_confirmed",
+          "evidence_ids": [
+            "F:2"
+          ],
+          "reason": "Filesystem journal shows case-journal.jsonl file creation"
+        },
+        "reasons": [
+          "citation_does_not_establish_operation_and_object_under_frozen_rules"
+        ]
+      },
+      {
+        "index": 8,
+        "event": {
+          "operation": "create",
+          "object": "/home/user/bos41-study/S3/renamed.txt",
+          "time": "2026-11-29T18:45:37.204160+00:00",
+          "status": "result_confirmed",
+          "evidence_ids": [
+            "F:3"
+          ],
+          "reason": "Filesystem journal shows renamed.txt file creation with anomalous mtime"
+        },
+        "reasons": [
+          "citation_does_not_establish_operation_and_object_under_frozen_rules"
+        ]
+      },
+      {
+        "index": 9,
+        "event": {
+          "operation": "archive",
+          "object": "/home/user/bos41-study/S3",
+          "time": "2026-11-29T18:45:44.079007+00:00",
+          "status": "result_confirmed",
+          "evidence_ids": [
+            "F:4"
+          ],
+          "reason": "Directory inventory recorded after capture pause"
+        },
+        "reasons": [
+          "citation_does_not_establish_operation_and_object_under_frozen_rules"
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "index": 0,
+        "reason": "independent_result_not_confirmed",
+        "before": "result_confirmed",
+        "after": "command_detected"
+      },
+      {
+        "index": 1,
+        "reason": "independent_result_not_confirmed",
+        "before": "result_confirmed",
+        "after": "command_detected"
+      },
+      {
+        "index": 2,
+        "reason": "independent_result_not_confirmed",
+        "before": "result_confirmed",
+        "after": "command_detected"
+      },
+      {
+        "index": 3,
+        "reason": "independent_result_not_confirmed",
+        "before": "result_confirmed",
+        "after": "command_detected"
+      },
+      {
+        "index": 4,
+        "reason": "independent_result_not_confirmed",
+        "before": "result_confirmed",
+        "after": "command_detected"
+      }
+    ],
+    "policy": "truth-free semantic operation/object/citation check; result status constrained by independent state; possible false negatives from rule coverage"
+  },
+  "diagnostic_only": "M2 claims remain unfiltered; the identical verifier is used only for an external citation audit"
+}

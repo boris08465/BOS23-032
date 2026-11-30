@@ -1,0 +1,237 @@
+{
+  "linux-pslist-PsList": {
+    "rows": 122,
+    "relevant_rows": [
+      {
+        "COMM": "bash",
+        "CREATION TIME": "2026-11-20T20:00:41.813145+00:00",
+        "EGID": 1000,
+        "EUID": 1000,
+        "File output": "Disabled",
+        "GID": 1000,
+        "OFFSET (V)": 152865485115776,
+        "PID": 2063,
+        "PPID": 2062,
+        "TID": 2063,
+        "UID": 1000,
+        "__children": []
+      },
+      {
+        "COMM": "python3",
+        "CREATION TIME": "2026-11-20T20:00:56.308901+00:00",
+        "EGID": 1000,
+        "EUID": 1000,
+        "File output": "Disabled",
+        "GID": 1000,
+        "OFFSET (V)": 152865497677824,
+        "PID": 2114,
+        "PPID": 2063,
+        "TID": 2114,
+        "UID": 1000,
+        "__children": []
+      }
+    ]
+  },
+  "linux-pstree-PsTree": {
+    "rows": 122,
+    "relevant_rows": [
+      {
+        "COMM": "bash",
+        "OFFSET (V)": 152865485115776,
+        "PID": 2063,
+        "PPID": 2062,
+        "TID": 2063,
+        "__children": [
+          {
+            "COMM": "python3",
+            "OFFSET (V)": 152865497677824,
+            "PID": 2114,
+            "PPID": 2063,
+            "TID": 2114,
+            "__children": []
+          }
+        ]
+      },
+      {
+        "COMM": "python3",
+        "OFFSET (V)": 152865497677824,
+        "PID": 2114,
+        "PPID": 2063,
+        "TID": 2114,
+        "__children": []
+      }
+    ]
+  },
+  "linux-sockstat-Sockstat": {
+    "rows": 299,
+    "relevant_rows": [
+      {
+        "Destination Addr": "0.0.0.0",
+        "Destination Port": "0",
+        "FD": 3,
+        "Family": "AF_INET",
+        "Filter": null,
+        "NetNS": 4026531840,
+        "PID": 2114,
+        "Process Name": "python3",
+        "Proto": "TCP",
+        "Sock Offset": 152865522807296,
+        "Source Addr": "192.168.41.10",
+        "Source Port": "18441",
+        "State": "LISTEN",
+        "TID": 2114,
+        "Type": "STREAM",
+        "__children": []
+      },
+      {
+        "Destination Addr": "192.168.41.20",
+        "Destination Port": "51844",
+        "FD": 4,
+        "Family": "AF_INET",
+        "Filter": null,
+        "NetNS": 4026531840,
+        "PID": 2114,
+        "Process Name": "python3",
+        "Proto": "TCP",
+        "Sock Offset": 152865472461056,
+        "Source Addr": "192.168.41.10",
+        "Source Port": "18441",
+        "State": "ESTABLISHED",
+        "TID": 2114,
+        "Type": "STREAM",
+        "__children": []
+      }
+    ]
+  },
+  "linux-bash-Bash": {
+    "rows": 97,
+    "relevant_rows": [
+      {
+        "Command": "printf '\\nBOS41 | capture point | %s\\n' \"$(date -u +%FT%TZ)\"; ps -o pid,ppid,lstart,args -p \"$BOS41_PID\"; ss -tnp state established '( sport = :18441 or sport = :22 )'; history | tail -n 8",
+        "CommandTime": "2026-11-20T18:55:00+00:00",
+        "PID": 1301,
+        "Process": "bash",
+        "__children": []
+      },
+      {
+        "Command": "    journal(\"Started the BOS41 test TCP listener on 192.168.41.10:18441\")",
+        "CommandTime": "2026-11-20T19:22:49+00:00",
+        "PID": 1301,
+        "Process": "bash",
+        "__children": []
+      },
+      {
+        "Command": "    listener.bind((\"192.168.41.10\", 18441))",
+        "CommandTime": "2026-11-20T19:22:49+00:00",
+        "PID": 1301,
+        "Process": "bash",
+        "__children": []
+      },
+      {
+        "Command": "printf '\\nBOS41 | capture point | %s\\n' \"$(date -u +%FT%TZ)\"; ps -o pid,ppid,lstart,args -p \"$BOS41_PID\"; ss -tnp state established '( sport = :18441 or sport = :22 )'; history | tail -n 8",
+        "CommandTime": "2026-11-20T18:55:00+00:00",
+        "PID": 1447,
+        "Process": "bash",
+        "__children": []
+      },
+      {
+        "Command": "    journal(\"Started the BOS41 test TCP listener on 192.168.41.10:18441\")",
+        "CommandTime": "2026-11-20T19:36:53+00:00",
+        "PID": 1447,
+        "Process": "bash",
+        "__children": []
+      },
+      {
+        "Command": "    listener.bind((\"192.168.41.10\", 18441))",
+        "CommandTime": "2026-11-20T19:36:53+00:00",
+        "PID": 1447,
+        "Process": "bash",
+        "__children": []
+      },
+      {
+        "Command": "shopt -s histappend",
+        "CommandTime": "2026-11-20T20:00:42+00:00",
+        "PID": 2063,
+        "Process": "bash",
+        "__children": []
+      },
+      {
+        "Command": "PROMPT_COMMAND='history -a'",
+        "CommandTime": "2026-11-20T20:00:42+00:00",
+        "PID": 2063,
+        "Process": "bash",
+        "__children": []
+      },
+      {
+        "Command": "PS1='bos41:user@alt-server:\\w\\$ '",
+        "CommandTime": "2026-11-20T20:00:42+00:00",
+        "PID": 2063,
+        "Process": "bash",
+        "__children": []
+      },
+      {
+        "Command": "printf 'BOS41 dedicated teaching shell; UTC '; date -u --iso-8601=ns",
+        "CommandTime": "2026-11-20T20:00:42+00:00",
+        "PID": 2063,
+        "Process": "bash",
+        "__children": []
+      },
+      {
+        "Command": "cd \"$BOS41_DIR\"",
+        "CommandTime": "2026-11-20T20:00:42+00:00",
+        "PID": 2063,
+        "Process": "bash",
+        "__children": []
+      },
+      {
+        "Command": "printf \"BOS41 synthetic teaching note\\n\" > \"$BOS41_DIR/note.txt\" && python3 \"$BOS41_DIR/event.py\" \"$BOS41_DIR/demo-journal.jsonl\" file_create \"$BOS41_DIR/note.txt\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+        "CommandTime": "2026-11-20T20:00:46+00:00",
+        "PID": 2063,
+        "Process": "bash",
+        "__children": []
+      },
+      {
+        "Command": "cat \"$BOS41_DIR/note.txt\" && python3 \"$BOS41_DIR/event.py\" \"$BOS41_DIR/demo-journal.jsonl\" file_read \"$BOS41_DIR/note.txt\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+        "CommandTime": "2026-11-20T20:00:50+00:00",
+        "PID": 2063,
+        "Process": "bash",
+        "__children": []
+      },
+      {
+        "Command": "cp \"$BOS41_DIR/note.txt\" \"$BOS41_DIR/staged.txt\" && python3 \"$BOS41_DIR/event.py\" \"$BOS41_DIR/demo-journal.jsonl\" file_stage \"$BOS41_DIR/staged.txt\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+        "CommandTime": "2026-11-20T20:00:53+00:00",
+        "PID": 2063,
+        "Process": "bash",
+        "__children": []
+      },
+      {
+        "Command": "python3 \"$BOS41_DIR/peer.py\" listen \"$BOS41_DIR/demo-journal.jsonl\" & BOS41_PID=$!; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+        "CommandTime": "2026-11-20T20:00:57+00:00",
+        "PID": 2063,
+        "Process": "bash",
+        "__children": []
+      },
+      {
+        "Command": "sed -i '/\"event\":\"file_read\"/d; /\"event\":\"file_stage\"/d' \"$BOS41_DIR/demo-journal.jsonl\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+        "CommandTime": "2026-11-20T20:01:04+00:00",
+        "PID": 2063,
+        "Process": "bash",
+        "__children": []
+      },
+      {
+        "Command": ": > \"$HISTFILE\" && unset HISTFILE; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+        "CommandTime": "2026-11-20T20:01:07+00:00",
+        "PID": 2063,
+        "Process": "bash",
+        "__children": []
+      },
+      {
+        "Command": "printf \"\\nREADY FOR MEMORY CAPTURE\\n\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+        "CommandTime": "2026-11-20T20:01:11+00:00",
+        "PID": 2063,
+        "Process": "bash",
+        "__children": []
+      }
+    ]
+  }
+}

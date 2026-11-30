@@ -1,0 +1,47 @@
+{
+  "frozen_utc": "2026-11-20T23:41:10.87101+03:00",
+  "capture_sha256": "CFD8C9CC72AB90643C47E63CE76922A725C9D34EB376902BDA01F846BA5BB07F",
+  "window_start": "2026-11-20T23:00:40+03:00",
+  "window_end": "2026-11-20T23:38:54.452861+03:00",
+  "bash_rows_raw": 97,
+  "bash_rows_window": 14,
+  "rules": "Same files under logs for both conditions. The memory condition adds the files under memory. Bash filtered solely by this common time window; no ground truth used for selection. Full raw plugin outputs retained outside model inputs.",
+  "files": [
+    {
+      "path": "logs/server-bash_history",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/server-demo-journal.jsonl",
+      "bytes": 383,
+      "sha256": "d4ac0e85f83bd44361af75852020027ce3e647ab669fe5319f59cee484f960fd"
+    },
+    {
+      "path": "logs/server-system-journal.jsonl",
+      "bytes": 362060,
+      "sha256": "f43497c3113fbde22ab7ef1804aa252fc4445ee9db57c6e78d6d8ff6a6ea3220"
+    },
+    {
+      "path": "memory/linux-bash-window.json",
+      "bytes": 3381,
+      "sha256": "cbee4a4e7f9e9386d7938951f6c0ca9d19a1d8230eb1956276b2162020bbfccd"
+    },
+    {
+      "path": "memory/linux-pslist-PsList.json",
+      "bytes": 36663,
+      "sha256": "194e866096b11028bed95872ee605fdfd8ddb74d08b731159a5c32212c30c0ba"
+    },
+    {
+      "path": "memory/linux-pstree-PsTree.json",
+      "bytes": 22828,
+      "sha256": "c5066d23a3ee9601e2424f57892c9afbbbe041ea6775b122b11e1234d93162cd"
+    },
+    {
+      "path": "memory/linux-sockstat-Sockstat.json",
+      "bytes": 128758,
+      "sha256": "453c7a2b8ec962328ab035de3919d60c37e180660c6600c1c00f1a3588066c7c"
+    }
+  ],
+  "workstation_log_policy": "Retained as reference outside model inputs; primary comparison uses server logs per predefined plan."
+}

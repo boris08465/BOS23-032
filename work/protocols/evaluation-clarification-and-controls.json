@@ -1,0 +1,60 @@
+{
+  "utc": "2026-11-29T18:41:56.701828+00:00",
+  "synthetic_controls_passed": true,
+  "verifier_control": {
+    "events": [
+      {
+        "operation": "read",
+        "object": "/case/a",
+        "status": "command_detected",
+        "evidence_ids": [
+          "X:1"
+        ]
+      }
+    ],
+    "verification": {
+      "rejected": [
+        {
+          "index": 0,
+          "event": {
+            "operation": "delete",
+            "object": "/case/a",
+            "status": "result_confirmed",
+            "evidence_ids": [
+              "X:1"
+            ]
+          },
+          "reasons": [
+            "citation_does_not_establish_operation_and_object_under_frozen_rules"
+          ]
+        },
+        {
+          "index": 1,
+          "event": {
+            "operation": "read",
+            "object": "/case/a",
+            "status": "result_confirmed",
+            "evidence_ids": [
+              "X:999"
+            ]
+          },
+          "reasons": [
+            "missing_or_invalid_citation",
+            "citation_does_not_establish_operation_and_object_under_frozen_rules"
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "index": 2,
+          "reason": "independent_result_not_confirmed",
+          "before": "result_confirmed",
+          "after": "command_detected"
+        }
+      ],
+      "policy": "truth-free semantic operation/object/citation check; result status constrained by independent state; possible false negatives from rule coverage"
+    }
+  },
+  "outcome_evaluation_clarification": "All methods use the same frozen independent-state rule support when scoring claimed result confirmation. Raw M2 assertions are preserved; unsupported result claims counted separately. Clarification made after S1 execution but before any new model answers or held-out metrics were inspected. Original freeze retained.",
+  "evaluator_sha256": "0baa785f8f7089c1ae096b5adf26712111e2a988f568045f2f0ab9d27569fe13"
+}

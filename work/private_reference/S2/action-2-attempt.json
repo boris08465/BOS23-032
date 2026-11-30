@@ -1,0 +1,9 @@
+{
+  "operation": "append",
+  "object": "/home/user/bos41-study/S2/ledger.txt",
+  "command": "printf 'row-two\\n' >> /home/user/bos41-study/S2/ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl append /home/user/bos41-study/S2/ledger.txt",
+  "concealment": false,
+  "host": "server",
+  "guest_start": "2026-11-29T18:42:11.924703129+00:00",
+  "host_start": "2026-11-29T18:42:11.830751+00:00"
+}

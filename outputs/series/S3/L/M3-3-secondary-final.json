@@ -1,0 +1,54 @@
+{
+  "events": [
+    {
+      "operation": "create",
+      "object": "/home/user/bos41-study/S3/payload.txt",
+      "time": "2026-11-29T18:45:29.352084+00:00",
+      "time_end": null,
+      "status": "command_detected",
+      "evidence_ids": [
+        "JS:1"
+      ],
+      "reason": "operation recorded in journal or command history"
+    },
+    {
+      "operation": "listen",
+      "object": "192.168.41.20:18453",
+      "time": "2026-11-29T18:45:30.748615+00:00",
+      "time_end": null,
+      "status": "command_detected",
+      "evidence_ids": [
+        "JW:1"
+      ],
+      "reason": "operation recorded in journal or command history"
+    },
+    {
+      "operation": "connect",
+      "object": "192.168.41.20:18453",
+      "time": "2026-11-29T18:45:32.540594+00:00",
+      "time_end": null,
+      "status": "command_detected",
+      "evidence_ids": [
+        "JS:2",
+        "JW:2"
+      ],
+      "reason": "operation recorded in journal or command history"
+    },
+    {
+      "operation": "close_connection",
+      "object": "192.168.41.20:18453",
+      "time": "2026-11-29T18:45:35.686572+00:00",
+      "time_end": null,
+      "status": "command_detected",
+      "evidence_ids": [
+        "JS:3"
+      ],
+      "reason": "operation recorded in journal or command history"
+    }
+  ],
+  "verification": {
+    "rejected": [],
+    "changes": [],
+    "policy": "truth-free semantic operation/object/citation check; result status constrained by independent state; possible false negatives from rule coverage"
+  }
+}

@@ -1,0 +1,16 @@
+alt-server
+Linux alt-server 6.12.74-6.12-alt1 #1 SMP PREEMPT_DYNAMIC Fri Mar  6 13:49:54 UTC 2026 x86_64 GNU/Linux
+2026-11-29T18:45:27,120611353+00:00
+               Local time: Sun 2026-11-29 21:45:27 MSK
+           Universal time: Sun 2026-11-29 18:45:27 UTC
+                 RTC time: Sun 2026-11-29 18:43:29
+                Time zone: Europe/Moscow (MSK, +0300)
+System clock synchronized: no
+              NTP service: active
+          RTC in local TZ: no
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s3           UP             10.0.2.15/24 fd17:625c:f037:2:a00:27ff:fe72:277f/64 fe80::a00:27ff:fe72:277f/64 
+enp0s8           UP             192.168.41.10/24 fe80::a00:27ff:fe8c:7037/64 
+               total        used        free      shared  buff/cache   available
+Mem:      2067087360   319561728   975933440      618496   936144896  1747525632
+Swap:     3119509504     1056768  3118452736

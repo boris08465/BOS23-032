@@ -1,0 +1,30 @@
+[
+  {
+    "pair": "gigachat-protocols",
+    "condition": "logs_only",
+    "timeline_entries": 15,
+    "incident_operation_target_mentions": [],
+    "interpretation": "Original answer timelines contain background authentication/session/service activity; no recognition of seven scoped operations. Original 0/7 and 0/2 preserved."
+  },
+  {
+    "pair": "gigachat-protocols",
+    "condition": "logs_plus_memory",
+    "timeline_entries": 18,
+    "incident_operation_target_mentions": [],
+    "interpretation": "Original answer timelines contain background authentication/session/service activity; no recognition of seven scoped operations. Original 0/7 and 0/2 preserved."
+  },
+  {
+    "pair": "gigachat-pro-comparison-broad-prompt",
+    "condition": "logs_only",
+    "timeline_entries": 30,
+    "incident_operation_target_mentions": [],
+    "interpretation": "Original answer timelines contain background authentication/session/service activity; no recognition of seven scoped operations. Original 0/7 and 0/2 preserved."
+  },
+  {
+    "pair": "gigachat-pro-comparison-broad-prompt",
+    "condition": "logs_plus_memory",
+    "timeline_entries": 30,
+    "incident_operation_target_mentions": [],
+    "interpretation": "Original answer timelines contain background authentication/session/service activity; no recognition of seven scoped operations. Original 0/7 and 0/2 preserved."
+  }
+]

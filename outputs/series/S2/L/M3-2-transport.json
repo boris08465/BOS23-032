@@ -1,0 +1,27 @@
+{
+  "request_sha256": "3b03ba0d406ab88f811c400d21d0e7192c528161dfe2e3284e6dd3e2c3e66b08",
+  "started_utc": "2026-11-29T18:54:05.387478+00:00",
+  "ended_utc": "2026-11-29T18:54:14.644942+00:00",
+  "headers": {
+    "Server": "nginx",
+    "Date": "Sun, 29 Nov 2026 18:54:14 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Vary": "Accept-Encoding",
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "Origin, X-Requested-With, Content-Type, Accept, Authorization",
+    "access-control-allow-methods": "GET, POST, DELETE, OPTIONS",
+    "access-control-allow-origin": "https://gigachat.sberdevices.ru",
+    "x-request-id": "32fdf242-79c8-42e9-b4ee-d37b297ea13a",
+    "x-session-id": "99d134d1-8f37-4bf0-935c-2a827bc93cd2",
+    "strict-transport-security": "max-age=15768000; includeSubdomains; preload",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "1; mode=block",
+    "x-frame-options": "SAMEORIGIN",
+    "x-backend": "itsme",
+    "X-SP-CRID": "3405387903:1"
+  },
+  "attempt": 1,
+  "exact_wire_body_serialization": "gigachat_client.request json.dumps ensure_ascii=False; saved body byte-identical"
+}

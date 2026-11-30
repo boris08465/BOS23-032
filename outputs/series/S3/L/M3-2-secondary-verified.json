@@ -1,0 +1,82 @@
+{
+  "events": [
+    {
+      "operation": "create",
+      "object": "/home/user/bos41-study/S3/payload.txt",
+      "time": "2026-11-29T18:45:29.352084+00:00",
+      "status": "command_detected",
+      "evidence_ids": [
+        "JS:1"
+      ],
+      "reason": "operation recorded in journal or command history"
+    },
+    {
+      "operation": "listen",
+      "object": "192.168.41.20:18453",
+      "time": "2026-11-29T18:45:30.748615+00:00",
+      "status": "command_detected",
+      "evidence_ids": [
+        "JW:1"
+      ],
+      "reason": "operation recorded in journal or command history"
+    },
+    {
+      "operation": "connect",
+      "object": "192.168.41.20:18453",
+      "time": "2026-11-29T18:45:32.540594+00:00",
+      "status": "command_detected",
+      "evidence_ids": [
+        "JS:2",
+        "JW:2"
+      ],
+      "reason": "operation recorded in journal or command history"
+    },
+    {
+      "operation": "close_connection",
+      "object": "192.168.41.20:18453",
+      "time": "2026-11-29T18:45:35.686572+00:00",
+      "status": "command_detected",
+      "evidence_ids": [
+        "JS:3"
+      ],
+      "reason": "operation recorded in journal or command history"
+    }
+  ],
+  "verification": {
+    "rejected": [
+      {
+        "index": 4,
+        "event": {
+          "operation": "rename",
+          "object": "/home/user/bos41-study/S3/payload.txt",
+          "time": "2026-11-29T18:45:37.204160+00:00",
+          "status": "insufficient_evidence",
+          "evidence_ids": [],
+          "reason": "inferred from mtime of renamed.txt and sequence; needs confirmation"
+        },
+        "reasons": [
+          "missing_or_invalid_citation",
+          "citation_does_not_establish_operation_and_object_under_frozen_rules"
+        ]
+      },
+      {
+        "index": 5,
+        "event": {
+          "operation": "read",
+          "object": "/home/user/bos41-study/S3/renamed.txt",
+          "time": "2026-11-29T18:45:36.671596+00:00",
+          "status": "command_detected",
+          "evidence_ids": [
+            "JW:3"
+          ],
+          "reason": "recorded reception of file content with matching sha256 hash"
+        },
+        "reasons": [
+          "citation_does_not_establish_operation_and_object_under_frozen_rules"
+        ]
+      }
+    ],
+    "changes": [],
+    "policy": "truth-free semantic operation/object/citation check; result status constrained by independent state; possible false negatives from rule coverage"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "independent_incidents": 3,
+  "captures_per_incident": 1,
+  "calibration_capture_excluded": "C0",
+  "sources": [
+    "L",
+    "LM"
+  ],
+  "methods": [
+    "M0",
+    "M1",
+    "M2",
+    "M3"
+  ],
+  "replications": 3,
+  "model": "GigaChat-2-Pro",
+  "expected_version": "GigaChat-2-Pro:2.0.30.01",
+  "temperature": 0.2,
+  "repetition_penalty": 1.1,
+  "max_tokens": 4096,
+  "requests": 36,
+  "budget_ceiling_tokens": 2000000,
+  "available_pro_tokens": 39732277,
+  "context_limit_documented": 128000,
+  "retry": "At most two transport retries for HTTP 429/5xx/timeouts, exact body retained. Completed length-truncated/refusal/invalid-JSON generations remain failed with no answer-content retuning; no replacement. Abort on model-version drift.",
+  "selection": "Only case-scoped app journals, dedicated on-disk Bash history, complete case file-state observation journal. LM adds actual core-derived Bash within common capture window plus PID process table, sockets and open files projected by observed case PIDs/ports/paths. No live ps/ss/history in inputs. Same L bytes in L and LM.",
+  "metrics": {
+    "match": "exact canonical operation + exact target object; synonyms frozen in evaluator; partials count FP; one-to-one; duplicate operation/object collapsed, retain duplicate ledger; scope preparation/helper logging not targeted; additional incident claims count FP; insufficient evidence not asserted and excluded from TP/FP",
+    "recall": "command detection TP/7, hide TP/Nhide and other TP/Nother; result confirmed TP/7 separately; M3 status checked without truth",
+    "precision": "TP/(TP+FP), undefined denominator -> null",
+    "order": "array order after dedup; concordant matched pairs / covered GT-ordered matched pairs; coverage /21, zero denominator null",
+    "time": "point absolute error to midpoint of measured guest start/end; median + n/7 coverage. Intervals endpoint mean absolute error against measured start/end and overlap flag reported separately; missing times null, never zero error",
+    "aggregation": "mean within case across 3 generations then macro across 3 cases; repetition spread separate, no statistical significance; evaluator unblinded deterministic outside sandbox"
+  }
+}

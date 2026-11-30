@@ -1,0 +1,107 @@
+{
+  "frozen_utc": "2026-11-20T21:03:12.046259+00:00",
+  "status": "prepared_not_generated",
+  "model": "GigaChat-2",
+  "endpoint": "https://api.giga.chat/v1/chat/completions",
+  "scope": "GIGACHAT_API_PERS",
+  "context": 128000,
+  "source_manifest_sha256": "c784c4fa0ed8ab55c3467a860d0918e961c46686df72e816c87281b7ebc6e4a2",
+  "settings": {
+    "temperature": 0.2,
+    "max_tokens": 8192,
+    "repetition_penalty": 1.1,
+    "stream": false,
+    "response_format": "bounded JSON schema, strict"
+  },
+  "conditions": {
+    "logs_only": {
+      "sha256": "cda89e5cf92276d70a80775a46b0ad582e635da14469cf491235889756e54480",
+      "files": [
+        "logs/server-bash_history",
+        "logs/server-demo-journal.jsonl",
+        "logs/server-system-journal.jsonl"
+      ],
+      "input_tokens": 71643
+    },
+    "logs_plus_memory": {
+      "sha256": "8ab9484fe47c994659f61d1da44686e96aa20acebf2500686a35dbf438563ff8",
+      "files": [
+        "logs/server-bash_history",
+        "logs/server-demo-journal.jsonl",
+        "logs/server-system-journal.jsonl",
+        "memory/linux-bash-window.json",
+        "memory/linux-pslist-PsList.json",
+        "memory/linux-pstree-PsTree.json",
+        "memory/linux-sockstat-Sockstat.json"
+      ],
+      "input_tokens": 112804
+    }
+  },
+  "normalization": [
+    {
+      "source": "logs/server-bash_history",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_bytes": 0,
+      "normalized_bytes": 121,
+      "normalized_sha256": "85b885f6f8d35cdc128ae9211be6990ffd42b732258ffd7e6935525141bea942",
+      "records": 0,
+      "roundtrip": "verified identical parsed JSON records; original raw bytes retained"
+    },
+    {
+      "source": "logs/server-demo-journal.jsonl",
+      "raw_sha256": "d4ac0e85f83bd44361af75852020027ce3e647ab669fe5319f59cee484f960fd",
+      "raw_bytes": 383,
+      "normalized_bytes": 999,
+      "normalized_sha256": "7b23a8ae818cd5e04200cd6b952b8dcd6dbe2663f41de22d0cdb5fc7b4805027",
+      "records": 3,
+      "roundtrip": "verified identical parsed JSON records; original raw bytes retained"
+    },
+    {
+      "source": "logs/server-system-journal.jsonl",
+      "raw_sha256": "f43497c3113fbde22ab7ef1804aa252fc4445ee9db57c6e78d6d8ff6a6ea3220",
+      "raw_bytes": 362060,
+      "normalized_bytes": 134445,
+      "normalized_sha256": "86e88ce5ccb0a4f177fc851b0371f1ac90c4558ea7fff8e269d50c1e70713135",
+      "records": 307,
+      "roundtrip": "verified identical parsed JSON records; original raw bytes retained"
+    },
+    {
+      "source": "memory/linux-bash-window.json",
+      "raw_sha256": "cbee4a4e7f9e9386d7938951f6c0ca9d19a1d8230eb1956276b2162020bbfccd",
+      "raw_bytes": 3381,
+      "normalized_bytes": 2312,
+      "normalized_sha256": "143e474add4b7c524b88402ed0ac9e538b52e0d60b7c482bac4fbf6914342829",
+      "records": 14,
+      "roundtrip": "verified identical parsed JSON records; original raw bytes retained"
+    },
+    {
+      "source": "memory/linux-pslist-PsList.json",
+      "raw_sha256": "194e866096b11028bed95872ee605fdfd8ddb74d08b731159a5c32212c30c0ba",
+      "raw_bytes": 36663,
+      "normalized_bytes": 29932,
+      "normalized_sha256": "a00e53674bc8d666f598697597ba3cd41e2819f016ef814c674df5daf689a9f0",
+      "records": 122,
+      "roundtrip": "verified identical parsed JSON records; original raw bytes retained"
+    },
+    {
+      "source": "memory/linux-pstree-PsTree.json",
+      "raw_sha256": "c5066d23a3ee9601e2424f57892c9afbbbe041ea6775b122b11e1234d93162cd",
+      "raw_bytes": 22828,
+      "normalized_bytes": 12159,
+      "normalized_sha256": "6ea9da9acfdec45124df8cbc520c6e257c410b30d329584753197263f4fcb0f4",
+      "records": 2,
+      "roundtrip": "verified identical parsed JSON records; original raw bytes retained"
+    },
+    {
+      "source": "memory/linux-sockstat-Sockstat.json",
+      "raw_sha256": "453c7a2b8ec962328ab035de3919d60c37e180660c6600c1c00f1a3588066c7c",
+      "raw_bytes": 128758,
+      "normalized_bytes": 37764,
+      "normalized_sha256": "f973cd15f79973584bd738f2a224a3f993cc463de16379d6a11a4ac88f84768b",
+      "records": 299,
+      "roundtrip": "verified identical parsed JSON records; original raw bytes retained"
+    }
+  ],
+  "methodology_note": "Representation change before either generation: factor repeated JSON fields without filtering records. Both conditions use byte-identical normalized logs. Source inventory unchanged. Private reference and operational checks are excluded. Token-count preflight calls are not chronology-generation calls.",
+  "technical_pilot_note": "Two earlier logs-only generations reached the output cap with repetitive text (finish_reason=length). Both incomplete responses are archived separately (gigachat-pilot-output-limit, gigachat-pilot-repetition) and are not scored. Before either final generation, a bounded strict JSON schema, temperature 0.2 and repetition_penalty 1.1 were fixed identically for both conditions. Pilot-driven decoding/prompt changes limit the methodological strength of the final comparison and must be reported. No incident replay or second memory capture."
+}

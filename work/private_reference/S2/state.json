@@ -1,0 +1,8 @@
+{
+  "phase": "captured_exported_dedicated_services_stopped",
+  "case": "S2",
+  "window_start": "2026-11-29T18:42:10.289256075+00:00",
+  "window_end": "2026-11-29T18:42:21.308085266+00:00",
+  "session": "bos41-study-S2",
+  "base": "/home/user/bos41-study/S2"
+}

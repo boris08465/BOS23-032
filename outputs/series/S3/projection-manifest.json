@@ -1,0 +1,86 @@
+{
+  "projection_version": 2,
+  "controller_suffix_redactions": [
+    {
+      "source": "projected-linux.bash.Bash.json",
+      "raw_index": 6,
+      "before_sha256": "cad1f6e33f006c5f67752474fa13cada4e8ecbb88fae66d4a6786720a712e704",
+      "after_sha256": "f01069eac6fb53ff3ae228dd61bf139c41fa5730aa6d74d4ea84d9f2062fe99c",
+      "rule": "remove controller-only completion printf suffix including ordinal and return code; preserve incident command"
+    },
+    {
+      "source": "projected-linux.bash.Bash.json",
+      "raw_index": 7,
+      "before_sha256": "4317b63dc4211f12d7fb93f2789142a5d6eedd35c92440c71820f4f5f84b6efb",
+      "after_sha256": "1a2a9b7038f09baa46cc47b432a386b55c9977a19962980bfd88932c7192712b",
+      "rule": "remove controller-only completion printf suffix including ordinal and return code; preserve incident command"
+    },
+    {
+      "source": "projected-linux.bash.Bash.json",
+      "raw_index": 8,
+      "before_sha256": "6272ac4e0786525f6d44c71e70ea45ef941c627027e226bdd0e31a0c3bcb496e",
+      "after_sha256": "91ee47618b0765d7be22b484fa97dcf7865fb3507eea6db28dc921c0bd62f6f6",
+      "rule": "remove controller-only completion printf suffix including ordinal and return code; preserve incident command"
+    },
+    {
+      "source": "projected-linux.bash.Bash.json",
+      "raw_index": 9,
+      "before_sha256": "2f9b8e9bfe25c76243e1ceba7534ad07e91db385ba0be25dcabc13b421271084",
+      "after_sha256": "434517aa2c5438550acf8b5f9abb8f5f8ca510b439fc1f9084ca993adbf5f359",
+      "rule": "remove controller-only completion printf suffix including ordinal and return code; preserve incident command"
+    },
+    {
+      "source": "projected-linux.bash.Bash.json",
+      "raw_index": 10,
+      "before_sha256": "a615c73db9f8709d11cad14da5a3083e2583556e5a5e1cf8f41860a69a18d261",
+      "after_sha256": "e57c96efdf28f7e6e9037abd06ff436beeef93702cf1190bc4a872b65d2ebeda",
+      "rule": "remove controller-only completion printf suffix including ordinal and return code; preserve incident command"
+    },
+    {
+      "source": "projected-linux.bash.Bash.json",
+      "raw_index": 11,
+      "before_sha256": "ceb2a9962f0aa99ecca26e694b26288e4d22005a39978d4d33465968ab0d1b3e",
+      "after_sha256": "0cbe0546f9f834e4547b1c11bd24a86323048767ef5034b49782781ff627e679",
+      "rule": "remove controller-only completion printf suffix including ordinal and return code; preserve incident command"
+    },
+    {
+      "source": "projected-linux.bash.Bash.json",
+      "raw_index": 12,
+      "before_sha256": "db81e759fb3e0cd985840c11efa2b181d9fe5c71f0975c46b9ce8bd1aee63a70",
+      "after_sha256": "2d4aa6e758c95ee03b1a497b606f23a682382037b2d070e6d031b5d3bcaf314d",
+      "rule": "remove controller-only completion printf suffix including ordinal and return code; preserve incident command"
+    }
+  ],
+  "window_seconds": [
+    1795977929,
+    1795977943
+  ],
+  "window_rounding": "include intervals overlapping 1-second Bash timestamp precision",
+  "memory_capture_sha256": "F93D4A50CEB6A906206B35D609907587C18C0DB0BB1004DCCA1A08A725DB8E42",
+  "selection": "Bash by time; sockets by scoped port; open files by scoped directory; processes by selected PIDs plus their immediate parents",
+  "excluded_fields": [
+    "__children",
+    "File output",
+    "OFFSET (V)",
+    "Sock Offset",
+    "Filter",
+    "NetNS",
+    "TID",
+    "GID",
+    "EGID",
+    "EUID",
+    "UID"
+  ],
+  "files": [
+    {
+      "path": "L\\packet.json",
+      "sha256": "89b2d767ce1297229639924d27ee9cece06261cc633a56652f7b5c7809aa2c31",
+      "bytes": 4499
+    },
+    {
+      "path": "LM\\packet.json",
+      "sha256": "738b326f3409e70334da2100565ff712a83e86dc63c9b17dc36c150cd353996d",
+      "bytes": 7902
+    }
+  ]
+}

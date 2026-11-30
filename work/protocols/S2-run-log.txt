@@ -1,0 +1,8 @@
+S2 action 1 create complete
+S2 action 2 append complete
+S2 action 3 archive complete
+S2 action 4 connect complete
+S2 action 5 start_worker complete
+S2 action 6 delete complete
+S2 action 7 filter_history complete
+S2 READY FOR CAPTURE

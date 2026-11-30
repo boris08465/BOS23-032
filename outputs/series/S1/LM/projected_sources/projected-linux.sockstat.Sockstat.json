@@ -1,0 +1,30 @@
+[
+  {
+    "Destination Addr": "0.0.0.0",
+    "Destination Port": "0",
+    "FD": 3,
+    "Family": "AF_INET",
+    "PID": 2325,
+    "Process Name": "python3",
+    "Proto": "TCP",
+    "Source Addr": "192.168.41.10",
+    "Source Port": "18451",
+    "State": "LISTEN",
+    "Type": "STREAM",
+    "_raw_index": 266
+  },
+  {
+    "Destination Addr": "192.168.41.20",
+    "Destination Port": "41408",
+    "FD": 4,
+    "Family": "AF_INET",
+    "PID": 2325,
+    "Process Name": "python3",
+    "Proto": "TCP",
+    "Source Addr": "192.168.41.10",
+    "Source Port": "18451",
+    "State": "ESTABLISHED",
+    "Type": "STREAM",
+    "_raw_index": 267
+  }
+]

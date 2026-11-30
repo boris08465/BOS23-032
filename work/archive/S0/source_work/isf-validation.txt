@@ -1,0 +1,5 @@
+Volatility 3 Framework 2.28.2
+
+URI	Valid	Number of base_types	Number of types	Number of symbols	Number of enums	Identifying information
+
+file:///C:/Users/Boris/Documents/Codex/2026-11-20/41-llm-23-02-bos23-032/work/symbols/linux/alt-server-6.12.74.json	True	19	12657	257486	2258	b'Linux version 6.12.74-6.12-alt1 (builder@localhost.localdomain) (gcc-13 (GCC) 13.2.1 20240128 (ALT Sisyphus 13.2.1-alt3), GNU ld (GNU Binutils) 2.41.0.20230826) #1 SMP PREEMPT_DYNAMIC Fri Mar  6 13:49:54 UTC 2026\n\x00'

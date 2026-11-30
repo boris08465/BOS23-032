@@ -1,0 +1,18 @@
+{
+  "prepared_utc": "2026-11-20T21:19:28.575051+00:00",
+  "isolation": "fresh subagent contexts with fork_turns=none; shared filesystem, instruction-level file restriction",
+  "packages": {
+    "a": {
+      "condition": "logs_only",
+      "directory": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\blind-evaluation\\packet-dc74c4e95112",
+      "input_sha256": "773f56ee9de138ab640947a222d0adfc707e861a6bc8d15fe608290d9d08f213",
+      "same_system_and_user_content_as_api": true
+    },
+    "b": {
+      "condition": "logs_plus_memory",
+      "directory": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\blind-evaluation\\packet-589a0818a421",
+      "input_sha256": "4b0a25efafb1bc851b3ed0757143bd237f028ccbc9986c974df502fbd5e76562",
+      "same_system_and_user_content_as_api": true
+    }
+  }
+}

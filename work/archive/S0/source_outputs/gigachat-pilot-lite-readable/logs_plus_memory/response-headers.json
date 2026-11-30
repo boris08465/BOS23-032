@@ -1,0 +1,20 @@
+{
+  "Server": "nginx",
+  "Date": "Fri, 20 Nov 2026 21:06:09 GMT",
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "1398",
+  "Connection": "close",
+  "Vary": "Accept-Encoding",
+  "access-control-allow-credentials": "true",
+  "access-control-allow-headers": "Origin, X-Requested-With, Content-Type, Accept, Authorization",
+  "access-control-allow-methods": "GET, POST, DELETE, OPTIONS",
+  "access-control-allow-origin": "https://gigachat.sberdevices.ru",
+  "x-request-id": "bab63ebb-34dc-464e-b9f5-f4776e2c0d70",
+  "x-session-id": "fb4cab4f-d53b-4e9a-9ba8-739f66c7f499",
+  "strict-transport-security": "max-age=15768000; includeSubdomains; preload",
+  "x-content-type-options": "nosniff",
+  "x-xss-protection": "1; mode=block",
+  "x-frame-options": "SAMEORIGIN",
+  "x-backend": "itsme",
+  "X-SP-CRID": "1068399368:1"
+}

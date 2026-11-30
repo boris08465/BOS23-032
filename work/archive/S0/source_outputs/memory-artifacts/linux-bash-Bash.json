@@ -1,0 +1,682 @@
+
+[
+  {
+    "Command": "BOS41_DIR=\"$HOME/bos41/$BOS41_RUN\"",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "BOS41_RUN=20261120T185428",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "umask 077",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "printf '%s\\n' 'cat note.txt' 'date' 'pwd' > \"$BOS41_DIR/demo-history.txt\"",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "P",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "mkdir -p \"$BOS41_DIR\" && rpm -qa > \"$BOS41_DIR/baseline.txt\"",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "printf '%s\\n' 'demo initialization' 'temporary demo record' 'demo file opened' > \"$BOS41_DIR/demo-journal.txt\"",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "cat > \"$BOS41_DIR/bos41_peer.py\" <<'PY'",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "set -o history",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "P",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "command -v python3 || { printf 'Python 3 is required on ALT Server.\\n' >&2; exit 1; }",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "export HISTTIMEFORMAT='%F %T %z '",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "python3 \"$BOS41_DIR/bos41_peer.py\" &",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "cat \"$BOS41_DIR/note.txt\" && logger -t bos41 -- 'Read the synthetic note.txt'",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "printf 'Server %s | kernel %s | UTC %s\\n' \"$(hostname)\" \"$(uname -r)\" \"$(date -u +%FT%TZ)\"",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "BOS41_PID=$!",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "printf 'BOS41 synthetic note\\n' > \"$BOS41_DIR/note.txt\" && logger -t bos41 -- 'Created the synthetic note.txt'",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "grep -Fx -e 'date' -e 'pwd' \"$BOS41_DIR/demo-history.txt\" > \"$BOS41_DIR/demo-history.view\" && date -u '+History-view fixture written at %FT%TZ'",
+    "CommandTime": "2026-11-20T18:55:00+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "grep -Fx -e 'demo initialization' -e 'demo file opened' \"$BOS41_DIR/demo-journal.txt\" > \"$BOS41_DIR/demo-journal.view\" && date -u '+Journal-view fixture written at %FT%TZ'",
+    "CommandTime": "2026-11-20T18:55:00+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "printf '\\nBOS41 | capture point | %s\\n' \"$(date -u +%FT%TZ)\"; ps -o pid,ppid,lstart,args -p \"$BOS41_PID\"; ss -tnp state established '( sport = :18441 or sport = :22 )'; history | tail -n 8",
+    "CommandTime": "2026-11-20T18:55:00+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "    listener.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "    subprocess.run([\"logger\", \"-t\", \"bos41\", \"--\", message], check=True)",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "    listener.listen(2)",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "    journal(\"Started the BOS41 test TCP listener on 192.168.41.10:18441\")",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "import subprocess",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "vX|2",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "        connection.sendall(b\"BOS41-READY\\n\")",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "    listener.bind((\"192.168.41.10\", 18441))",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "    connection, peer = listener.accept()",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "with socket.socket() as listener:",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "simple-command",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "        if peer[0] != \"192.168.41.20\":",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "import socket",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "        journal(f\"Accepted BOS41 test TCP connection from {peer[0]}:{peer[1]}\")",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "    with connection:",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "def journal(message):",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "        while connection.recv(4096):",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "            raise SystemExit(\"Unexpected TCP peer\")",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "            pass",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "PY",
+    "CommandTime": "2026-11-20T19:22:49+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "su-",
+    "CommandTime": "2026-11-20T19:22:51+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "su-",
+    "CommandTime": "2026-11-20T19:23:01+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "tmux capture-plan -p -J -S -200 -t bos41-main-20261120T200042Z",
+    "CommandTime": "2026-11-20T20:32:47+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "tmux capture-pane -p -J -S -200 -t bos41-main-20261120T200042Z",
+    "CommandTime": "2026-11-20T20:32:55+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "BOS41_DIR=\"$HOME/bos41/$BOS41_RUN\"",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "mkdir -p \"$BOS41_DIR\" && rpm -qa > \"$BOS41_DIR/baseline.txt\"",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "BOS41_RUN=20261120T185428",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "cat > \"$BOS41_DIR/bos41_peer.py\" <<'PY'",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "umask 077",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": " ",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "printf '%s\\n' 'demo initialization' 'temporary demo record' 'demo file opened' > \"$BOS41_DIR/demo-journal.txt\"",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "set -o history",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "printf '%s\\n' 'cat note.txt' 'date' 'pwd' > \"$BOS41_DIR/demo-history.txt\"",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "cat \"$BOS41_DIR/note.txt\" && logger -t bos41 -- 'Read the synthetic note.txt'",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "#",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "export HISTTIMEFORMAT='%F %T %z '",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "python3 \"$BOS41_DIR/bos41_peer.py\" &",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "printf 'Server %s | kernel %s | UTC %s\\n' \"$(hostname)\" \"$(uname -r)\" \"$(date -u +%FT%TZ)\"",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "printf 'BOS41 synthetic note\\n' > \"$BOS41_DIR/note.txt\" && logger -t bos41 -- 'Created the synthetic note.txt'",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "BOS41_PID=$!",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "command -v python3 || { printf 'Python 3 is required on ALT Server.\\n' >&2; exit 1; }",
+    "CommandTime": "2026-11-20T18:54:59+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "printf '\\nBOS41 | capture point | %s\\n' \"$(date -u +%FT%TZ)\"; ps -o pid,ppid,lstart,args -p \"$BOS41_PID\"; ss -tnp state established '( sport = :18441 or sport = :22 )'; history | tail -n 8",
+    "CommandTime": "2026-11-20T18:55:00+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "grep -Fx -e 'demo initialization' -e 'demo file opened' \"$BOS41_DIR/demo-journal.txt\" > \"$BOS41_DIR/demo-journal.view\" && date -u '+Journal-view fixture written at %FT%TZ'",
+    "CommandTime": "2026-11-20T18:55:00+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "grep -Fx -e 'date' -e 'pwd' \"$BOS41_DIR/demo-history.txt\" > \"$BOS41_DIR/demo-history.view\" && date -u '+History-view fixture written at %FT%TZ'",
+    "CommandTime": "2026-11-20T18:55:00+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "import subprocess",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "    listener.listen(2)",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "    subprocess.run([\"logger\", \"-t\", \"bos41\", \"--\", message], check=True)",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "    with connection:",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "    connection, peer = listener.accept()",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "    journal(\"Started the BOS41 test TCP listener on 192.168.41.10:18441\")",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "with socket.socket() as listener:",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "    listener.bind((\"192.168.41.10\", 18441))",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "rs",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "    listener.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "def journal(message):",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "        connection.sendall(b\"BOS41-READY\\n\")",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "simple-command",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "AW",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "            raise SystemExit(\"Unexpected TCP peer\")",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "        if peer[0] != \"192.168.41.20\":",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "import socket",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "            pass",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "        journal(f\"Accepted BOS41 test TCP connection from {peer[0]}:{peer[1]}\")",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "PY",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "        while connection.recv(4096):",
+    "CommandTime": "2026-11-20T19:36:53+00:00",
+    "PID": 1447,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "shopt -s histappend",
+    "CommandTime": "2026-11-20T20:00:42+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "PROMPT_COMMAND='history -a'",
+    "CommandTime": "2026-11-20T20:00:42+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "PS1='bos41:user@alt-server:\\w\\$ '",
+    "CommandTime": "2026-11-20T20:00:42+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "printf 'BOS41 dedicated teaching shell; UTC '; date -u --iso-8601=ns",
+    "CommandTime": "2026-11-20T20:00:42+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "cd \"$BOS41_DIR\"",
+    "CommandTime": "2026-11-20T20:00:42+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "printf \"BOS41 synthetic teaching note\\n\" > \"$BOS41_DIR/note.txt\" && python3 \"$BOS41_DIR/event.py\" \"$BOS41_DIR/demo-journal.jsonl\" file_create \"$BOS41_DIR/note.txt\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-20T20:00:46+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "cat \"$BOS41_DIR/note.txt\" && python3 \"$BOS41_DIR/event.py\" \"$BOS41_DIR/demo-journal.jsonl\" file_read \"$BOS41_DIR/note.txt\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-20T20:00:50+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "cp \"$BOS41_DIR/note.txt\" \"$BOS41_DIR/staged.txt\" && python3 \"$BOS41_DIR/event.py\" \"$BOS41_DIR/demo-journal.jsonl\" file_stage \"$BOS41_DIR/staged.txt\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-20T20:00:53+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "python3 \"$BOS41_DIR/peer.py\" listen \"$BOS41_DIR/demo-journal.jsonl\" & BOS41_PID=$!; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-20T20:00:57+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "sed -i '/\"event\":\"file_read\"/d; /\"event\":\"file_stage\"/d' \"$BOS41_DIR/demo-journal.jsonl\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-20T20:01:04+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": ": > \"$HISTFILE\" && unset HISTFILE; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-20T20:01:07+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "printf \"\\nREADY FOR MEMORY CAPTURE\\n\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-20T20:01:11+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  }
+]

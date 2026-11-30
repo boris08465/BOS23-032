@@ -1,0 +1,55 @@
+{
+  "verified_utc": "2026-11-30T06:17:38.839802+00:00",
+  "images": [
+    {
+      "case": "S1",
+      "role": "independent_incident",
+      "bytes": 2220759540,
+      "sha256": "568d97df5e8dea3bbb77fa5eee825755a3b57d8e81d530c2d3e79dcff9cfe85f",
+      "source_manifest": "outputs/series/S1/raw/capture-manifest.json",
+      "source_image": "outputs/series/S1/raw/memory.elf",
+      "included": false,
+      "current_local_hash_verified": true
+    },
+    {
+      "case": "S2",
+      "role": "independent_incident",
+      "bytes": 2220759540,
+      "sha256": "621556b04eb1e3af143b1b43fa1be69311247c11c6bf5122346d404c707006a9",
+      "source_manifest": "outputs/series/S2/raw/capture-manifest.json",
+      "source_image": "outputs/series/S2/raw/memory.elf",
+      "included": false,
+      "current_local_hash_verified": true
+    },
+    {
+      "case": "S3",
+      "role": "independent_incident",
+      "bytes": 2220759540,
+      "sha256": "f93d4a50ceb6a906206b35d609907587c18c0db0bb1004dcca1a08a725db8e42",
+      "source_manifest": "outputs/series/S3/raw/capture-manifest.json",
+      "source_image": "outputs/series/S3/raw/memory.elf",
+      "included": false,
+      "current_local_hash_verified": true
+    },
+    {
+      "case": "C0",
+      "role": "calibration",
+      "bytes": 2220759540,
+      "sha256": "4d7d4bd79fbabadba6704113445bd70169ccefe1e7db7cf2f86bf927b6a1f666",
+      "source_manifest": "outputs/series/C0/raw/capture-manifest.json",
+      "source_image": "outputs/series/C0/raw/memory.elf",
+      "included": false,
+      "current_local_hash_verified": true
+    },
+    {
+      "case": "S0",
+      "role": "preserved_original_incident",
+      "bytes": 2220759540,
+      "sha256": "cfd8c9cc72ab90643c47e63ce76922a725c9d34eb376902bda01f846ba5bb07f",
+      "source_manifest": "work/archive/S0/source_outputs/evidence/capture-manifest.json",
+      "source_image": "work/archive/S0/source_outputs/evidence/alt-server-memory.elf",
+      "included": false,
+      "current_local_hash_verified": true
+    }
+  ]
+}

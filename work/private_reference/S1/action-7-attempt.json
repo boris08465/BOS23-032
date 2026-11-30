@@ -1,0 +1,9 @@
+{
+  "operation": "clear_history",
+  "object": "/home/user/bos41-study/S1/case-history",
+  "command": ": > /home/user/bos41-study/S1/case-history && unset HISTFILE",
+  "concealment": true,
+  "host": "server",
+  "guest_start": "2026-11-29T18:37:41.932629278+00:00",
+  "host_start": "2026-11-29T18:37:41.921460+00:00"
+}

@@ -1,0 +1,396 @@
+{
+  "timeline": [
+    {
+      "time": "2026-11-20T23:00:40+03:00",
+      "host": "alt-server",
+      "action": "File created",
+      "object": "/home/user/bos41-main/20261120T200042Z/note.txt",
+      "evidence": [
+        {
+          "source": "logs/server-bash_history",
+          "source_index": 0
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:46+03:00",
+      "host": "alt-server",
+      "action": "SSH login accepted",
+      "object": "from 10.0.2.2 port 63276",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 1
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:46+03:00",
+      "host": "alt-server",
+      "action": "SSH session started",
+      "object": "for user",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 2
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Authentication successful",
+      "object": "for user from 10.0.2.2",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 0
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Session opened",
+      "object": "for user",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 2
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 39",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 931
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 40",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 936
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 41",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 944
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 42",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 948
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 43",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 957
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 44",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 952
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 45",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 963
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 46",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 973
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 47",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 998
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 48",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 993
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 49",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 997
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 50",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 1001
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 51",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 1005
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 52",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 959
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 53",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 964
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 54",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 994
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 55",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 996
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 56",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 999
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 57",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 1007
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 58",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 1011
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 59",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 1013
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 60",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 1015
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 61",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 1017
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 62",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 1019
+        }
+      ],
+      "confidence": 1
+    },
+    {
+      "time": "2026-11-20T23:00:41+03:00",
+      "host": "alt-server",
+      "action": "Systemd logind session started",
+      "object": "session 63",
+      "evidence": [
+        {
+          "source": "logs/server-demo-journal.jsonl",
+          "source_index": 1021
+        }
+      ],
+      "confidence": 1
+    }
+  ],
+  "hypotheses": [],
+  "limitations": []
+}

@@ -1,0 +1,88 @@
+{
+  "utc": "2026-11-29T18:58:28.500731+00:00",
+  "checks": [
+    {
+      "test": "initial_freeze_hash",
+      "file": "work\\scripts\\analyzer.py",
+      "equal": true,
+      "exception": null
+    },
+    {
+      "test": "initial_freeze_hash",
+      "file": "work\\scripts\\entry.py",
+      "equal": true,
+      "exception": null
+    },
+    {
+      "test": "initial_freeze_hash",
+      "file": "work\\scripts\\isolation_probe.py",
+      "equal": true,
+      "exception": null
+    },
+    {
+      "test": "initial_freeze_hash",
+      "file": "work\\protocols\\protocol.json",
+      "equal": true,
+      "exception": null
+    },
+    {
+      "test": "initial_freeze_hash",
+      "file": "work\\protocols\\M2-system.txt",
+      "equal": true,
+      "exception": null
+    },
+    {
+      "test": "initial_freeze_hash",
+      "file": "work\\protocols\\M3-system.txt",
+      "equal": true,
+      "exception": null
+    },
+    {
+      "test": "initial_freeze_hash",
+      "file": "work\\evaluate.py",
+      "equal": false,
+      "exception": "evaluator outcome-support clarification is documented before new model responses"
+    },
+    {
+      "test": "case_integrity",
+      "case": "S1",
+      "actions": 7,
+      "concealments": 2,
+      "capture_sha256": "568d97df5e8dea3bbb77fa5eee825755a3b57d8e81d530c2d3e79dcff9cfe85f",
+      "same_disk_sources": true,
+      "recomputed_primary_and_secondary_metrics": true
+    },
+    {
+      "test": "case_integrity",
+      "case": "S2",
+      "actions": 7,
+      "concealments": 2,
+      "capture_sha256": "621556b04eb1e3af143b1b43fa1be69311247c11c6bf5122346d404c707006a9",
+      "same_disk_sources": true,
+      "recomputed_primary_and_secondary_metrics": true
+    },
+    {
+      "test": "case_integrity",
+      "case": "S3",
+      "actions": 7,
+      "concealments": 2,
+      "capture_sha256": "f93d4a50ceb6a906206b35d609907587c18c0db0bb1004dcca1a08a725db8e42",
+      "same_disk_sources": true,
+      "recomputed_primary_and_secondary_metrics": true
+    },
+    {
+      "test": "all_36_exact_requests_and_model_versions",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "qualification": "One initial-freeze evaluator hash changed under documented pre-response clarification; no M1 rules or system prompts changed. Input projection suffix stripping documented separately.",
+  "primary_schema_failures": 36,
+  "secondary_post_hoc": true,
+  "model_calls": 36,
+  "model_versions": [
+    "GigaChat-2-Pro:2.0.30.01"
+  ],
+  "usage_total": 100509,
+  "no_paid_topup": true
+}

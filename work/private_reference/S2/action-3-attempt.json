@@ -1,0 +1,9 @@
+{
+  "operation": "archive",
+  "object": "/home/user/bos41-study/S2/bundle.tar",
+  "command": "tar -cf /home/user/bos41-study/S2/bundle.tar -C /home/user/bos41-study/S2 ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl archive /home/user/bos41-study/S2/bundle.tar",
+  "concealment": false,
+  "host": "server",
+  "guest_start": "2026-11-29T18:42:13.517149200+00:00",
+  "host_start": "2026-11-29T18:42:13.420441+00:00"
+}

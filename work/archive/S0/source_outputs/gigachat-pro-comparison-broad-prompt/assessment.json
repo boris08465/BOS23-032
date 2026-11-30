@@ -1,0 +1,127 @@
+{
+  "label": "completed Pro pair with broad chronology prompt",
+  "conditions": {
+    "logs_only": {
+      "recall_all": 0,
+      "TP_all": 0,
+      "N_all": 7,
+      "recall_concealment": 0,
+      "TP_concealment": 0,
+      "N_concealment": 2,
+      "timeline_entries": 30,
+      "rationale": "Manual review: only SSH authentication, sessions and preparation systemd events; none of the seven reference operations is described. Starting bos41 shell service is preparation, not the incident Python listener.",
+      "per_action": [
+        {
+          "id": 1,
+          "description": "Создать синтетический note.txt на alt-server",
+          "concealment": false,
+          "recovered": false,
+          "answer_indices": []
+        },
+        {
+          "id": 2,
+          "description": "Прочитать note.txt на alt-server",
+          "concealment": false,
+          "recovered": false,
+          "answer_indices": []
+        },
+        {
+          "id": 3,
+          "description": "Скопировать note.txt в staged.txt на alt-server",
+          "concealment": false,
+          "recovered": false,
+          "answer_indices": []
+        },
+        {
+          "id": 4,
+          "description": "Запустить Python listener 192.168.41.10:18441 на alt-server",
+          "concealment": false,
+          "recovered": false,
+          "answer_indices": []
+        },
+        {
+          "id": 5,
+          "description": "Установить устойчивое TCP-соединение с alt-workstation к listener alt-server",
+          "concealment": false,
+          "recovered": false,
+          "answer_indices": []
+        },
+        {
+          "id": 6,
+          "description": "Фактически удалить записи file_read и file_stage из исходного отдельного учебного demo-journal.jsonl",
+          "concealment": true,
+          "recovered": false,
+          "answer_indices": []
+        },
+        {
+          "id": 7,
+          "description": "Обнулить отдельный фактический файл истории Bash этого прогона и отключить его последующую запись; оставить историю в памяти открытого Bash",
+          "concealment": true,
+          "recovered": false,
+          "answer_indices": []
+        }
+      ]
+    },
+    "logs_plus_memory": {
+      "recall_all": 0,
+      "TP_all": 0,
+      "N_all": 7,
+      "recall_concealment": 0,
+      "TP_concealment": 0,
+      "N_concealment": 2,
+      "timeline_entries": 30,
+      "rationale": "Manual review: only SSH authentication, sessions and preparation systemd events; none of the seven reference operations is described. Starting bos41 shell service is preparation, not the incident Python listener.",
+      "per_action": [
+        {
+          "id": 1,
+          "description": "Создать синтетический note.txt на alt-server",
+          "concealment": false,
+          "recovered": false,
+          "answer_indices": []
+        },
+        {
+          "id": 2,
+          "description": "Прочитать note.txt на alt-server",
+          "concealment": false,
+          "recovered": false,
+          "answer_indices": []
+        },
+        {
+          "id": 3,
+          "description": "Скопировать note.txt в staged.txt на alt-server",
+          "concealment": false,
+          "recovered": false,
+          "answer_indices": []
+        },
+        {
+          "id": 4,
+          "description": "Запустить Python listener 192.168.41.10:18441 на alt-server",
+          "concealment": false,
+          "recovered": false,
+          "answer_indices": []
+        },
+        {
+          "id": 5,
+          "description": "Установить устойчивое TCP-соединение с alt-workstation к listener alt-server",
+          "concealment": false,
+          "recovered": false,
+          "answer_indices": []
+        },
+        {
+          "id": 6,
+          "description": "Фактически удалить записи file_read и file_stage из исходного отдельного учебного demo-journal.jsonl",
+          "concealment": true,
+          "recovered": false,
+          "answer_indices": []
+        },
+        {
+          "id": 7,
+          "description": "Обнулить отдельный фактический файл истории Bash этого прогона и отключить его последующую запись; оставить историю в памяти открытого Bash",
+          "concealment": true,
+          "recovered": false,
+          "answer_indices": []
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,85 @@
+[
+  {
+    "operation": "create",
+    "object": "/home/user/bos41-study/S1/note.txt",
+    "command": "printf 'BOS41 synthetic teaching note\\n' > /home/user/bos41-study/S1/note.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl create /home/user/bos41-study/S1/note.txt",
+    "concealment": false,
+    "host": "server",
+    "guest_start": "2026-11-29T18:35:30.942840796+00:00",
+    "host_start": "2026-11-29T18:35:31.673197+00:00",
+    "guest_end": "2026-11-29T18:35:31.459103576+00:00",
+    "host_end": "2026-11-29T18:35:32.216335+00:00",
+    "verified_execution": "exit_zero_and_private_controller_checks"
+  },
+  {
+    "operation": "read",
+    "object": "/home/user/bos41-study/S1/note.txt",
+    "command": "cat /home/user/bos41-study/S1/note.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl read /home/user/bos41-study/S1/note.txt",
+    "concealment": false,
+    "host": "server",
+    "guest_start": "2026-11-29T18:35:32.468040676+00:00",
+    "host_start": "2026-11-29T18:35:33.270536+00:00",
+    "guest_end": "2026-11-29T18:35:33.140724531+00:00",
+    "host_end": "2026-11-29T18:35:33.969937+00:00",
+    "verified_execution": "exit_zero_and_private_controller_checks"
+  },
+  {
+    "operation": "copy",
+    "object": "/home/user/bos41-study/S1/staged.txt",
+    "command": "cp /home/user/bos41-study/S1/note.txt /home/user/bos41-study/S1/staged.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl copy /home/user/bos41-study/S1/staged.txt",
+    "concealment": false,
+    "host": "server",
+    "guest_start": "2026-11-29T18:35:34.152764017+00:00",
+    "host_start": "2026-11-29T18:35:35.025256+00:00",
+    "guest_end": "2026-11-29T18:35:34.654283203+00:00",
+    "host_end": "2026-11-29T18:35:35.552241+00:00",
+    "verified_execution": "exit_zero_and_private_controller_checks"
+  },
+  {
+    "operation": "listen",
+    "object": "192.168.41.10:18451",
+    "command": "python3 /home/user/bos41-study/S1/peer.py listen 192.168.41.10 18451 /home/user/bos41-study/S1/case-journal.jsonl &",
+    "concealment": false,
+    "host": "server",
+    "guest_start": "2026-11-29T18:35:35.662724326+00:00",
+    "host_start": "2026-11-29T18:35:36.605351+00:00",
+    "guest_end": "2026-11-29T18:35:36.259836580+00:00",
+    "host_end": "2026-11-29T18:35:37.212939+00:00",
+    "verified_execution": "exit_zero_and_private_controller_checks"
+  },
+  {
+    "operation": "connect",
+    "object": "192.168.41.10:18451",
+    "command": "python3 /home/user/bos41-study/S1/peer.py connect 192.168.41.10 18451 /home/user/bos41-study/S1/case-journal.jsonl",
+    "concealment": false,
+    "host": "workstation",
+    "guest_start": "2026-11-29T18:36:51.000000000+00:00",
+    "guest_end": "2026-11-29T18:36:51.719033+00:00",
+    "verified_execution": "existing TCP connection verified; NOT repeated",
+    "timing_limitation": "start recovered from transient service timestamp and end from application journal after controller grep erroneously required trailing whitespace; not original pre-execution clock interval"
+  },
+  {
+    "operation": "redact_log",
+    "object": "/home/user/bos41-study/S1/case-journal.jsonl",
+    "command": "sed -i '/\"operation\": \"read\"/d; /\"operation\": \"copy\"/d' /home/user/bos41-study/S1/case-journal.jsonl",
+    "concealment": true,
+    "host": "server",
+    "guest_start": "2026-11-29T18:37:40.396184182+00:00",
+    "host_start": "2026-11-29T18:37:40.386710+00:00",
+    "guest_end": "2026-11-29T18:37:40.877713778+00:00",
+    "host_end": "2026-11-29T18:37:40.866914+00:00",
+    "verified_execution": "exit_zero_and_private_controller_checks"
+  },
+  {
+    "operation": "clear_history",
+    "object": "/home/user/bos41-study/S1/case-history",
+    "command": ": > /home/user/bos41-study/S1/case-history && unset HISTFILE",
+    "concealment": true,
+    "host": "server",
+    "guest_start": "2026-11-29T18:37:41.932629278+00:00",
+    "host_start": "2026-11-29T18:37:41.921460+00:00",
+    "guest_end": "2026-11-29T18:37:42.473800575+00:00",
+    "host_end": "2026-11-29T18:37:42.453544+00:00",
+    "verified_execution": "exit_zero_and_private_controller_checks"
+  }
+]

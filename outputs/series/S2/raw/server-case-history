@@ -1,0 +1,20 @@
+#1795977728
+shopt -s histappend
+#1795977728
+PROMPT_COMMAND='history -a'
+#1795977728
+PS1='study> '
+#1795977728
+cd /home/user/bos41-study/S2
+#1795977730
+printf 'row-one\n' > /home/user/bos41-study/S2/ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl create /home/user/bos41-study/S2/ledger.txt; printf "\n__DONE__1 rc=%s\n" "$?"
+#1795977731
+printf 'row-two\n' >> /home/user/bos41-study/S2/ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl append /home/user/bos41-study/S2/ledger.txt; printf "\n__DONE__2 rc=%s\n" "$?"
+#1795977733
+#1795977735
+python3 /home/user/bos41-study/S2/peer.py once 192.168.41.20 18452 /home/user/bos41-study/S2/case-journal.jsonl; printf "\n__DONE__4 rc=%s\n" "$?"
+#1795977736
+python3 /home/user/bos41-study/S2/peer.py hold /home/user/bos41-study/S2/bundle.tar /home/user/bos41-study/S2/case-journal.jsonl & printf "\n__DONE__5 rc=%s\n" "$?"
+#1795977738
+#1795977739
+sed -i '/^tar /d; /^rm /d' /home/user/bos41-study/S2/case-history; printf "\n__DONE__7 rc=%s\n" "$?"

@@ -1,0 +1,9 @@
+{
+  "operation": "create",
+  "object": "/home/user/bos41-study/S3/payload.txt",
+  "command": "printf 'case-three-payload\\n' > /home/user/bos41-study/S3/payload.txt && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl create /home/user/bos41-study/S3/payload.txt",
+  "concealment": false,
+  "host": "server",
+  "guest_start": "2026-11-29T18:45:29.264941406+00:00",
+  "host_start": "2026-11-29T18:45:31.784304+00:00"
+}

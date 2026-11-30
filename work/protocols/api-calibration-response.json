@@ -1,0 +1,1 @@
+{"choices":[{"message":{"content":"```json\n{\"ready\": true}\n```","role":"assistant"},"index":0,"finish_reason":"stop"}],"created":1795976956,"model":"GigaChat-2-Pro:2.0.30.01","object":"chat.completions","usage":{"prompt_tokens":29,"completion_tokens":11,"total_tokens":40,"precached_prompt_tokens":0}}

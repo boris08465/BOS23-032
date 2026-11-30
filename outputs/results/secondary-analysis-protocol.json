@@ -1,0 +1,297 @@
+{
+  "utc": "2026-11-29T18:58:13.722995+00:00",
+  "status": "EXPLORATORY; NOT pre-registered primary evaluation",
+  "reason": "Primary responses were valid top-level JSON arrays, violating the requested events-object schema. After completion of all primary generations, only lossless array -> {events: array} wrapping is allowed here; no changed event fields, prompts, retries or event-match criteria. Strict primary outcomes remain unchanged.",
+  "normalizations": [
+    {
+      "case": "S1",
+      "source": "L",
+      "method": "M2",
+      "rep": 1,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S1",
+      "source": "L",
+      "method": "M2",
+      "rep": 2,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S1",
+      "source": "L",
+      "method": "M2",
+      "rep": 3,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S1",
+      "source": "L",
+      "method": "M3",
+      "rep": 1,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S1",
+      "source": "L",
+      "method": "M3",
+      "rep": 2,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S1",
+      "source": "L",
+      "method": "M3",
+      "rep": 3,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S1",
+      "source": "LM",
+      "method": "M2",
+      "rep": 1,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S1",
+      "source": "LM",
+      "method": "M2",
+      "rep": 2,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S1",
+      "source": "LM",
+      "method": "M2",
+      "rep": 3,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S1",
+      "source": "LM",
+      "method": "M3",
+      "rep": 1,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S1",
+      "source": "LM",
+      "method": "M3",
+      "rep": 2,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S1",
+      "source": "LM",
+      "method": "M3",
+      "rep": 3,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S2",
+      "source": "L",
+      "method": "M2",
+      "rep": 1,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S2",
+      "source": "L",
+      "method": "M2",
+      "rep": 2,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S2",
+      "source": "L",
+      "method": "M2",
+      "rep": 3,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S2",
+      "source": "L",
+      "method": "M3",
+      "rep": 1,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S2",
+      "source": "L",
+      "method": "M3",
+      "rep": 2,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S2",
+      "source": "L",
+      "method": "M3",
+      "rep": 3,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S2",
+      "source": "LM",
+      "method": "M2",
+      "rep": 1,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S2",
+      "source": "LM",
+      "method": "M2",
+      "rep": 2,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S2",
+      "source": "LM",
+      "method": "M2",
+      "rep": 3,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S2",
+      "source": "LM",
+      "method": "M3",
+      "rep": 1,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S2",
+      "source": "LM",
+      "method": "M3",
+      "rep": 2,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S2",
+      "source": "LM",
+      "method": "M3",
+      "rep": 3,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S3",
+      "source": "L",
+      "method": "M2",
+      "rep": 1,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S3",
+      "source": "L",
+      "method": "M2",
+      "rep": 2,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S3",
+      "source": "L",
+      "method": "M2",
+      "rep": 3,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S3",
+      "source": "L",
+      "method": "M3",
+      "rep": 1,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S3",
+      "source": "L",
+      "method": "M3",
+      "rep": 2,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S3",
+      "source": "L",
+      "method": "M3",
+      "rep": 3,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S3",
+      "source": "LM",
+      "method": "M2",
+      "rep": 1,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S3",
+      "source": "LM",
+      "method": "M2",
+      "rep": 2,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S3",
+      "source": "LM",
+      "method": "M2",
+      "rep": 3,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S3",
+      "source": "LM",
+      "method": "M3",
+      "rep": 1,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S3",
+      "source": "LM",
+      "method": "M3",
+      "rep": 2,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    },
+    {
+      "case": "S3",
+      "source": "LM",
+      "method": "M3",
+      "rep": 3,
+      "top_level_array_wrapped": true,
+      "event_fields_changed": false
+    }
+  ],
+  "new_model_calls": 0,
+  "scoring": "same frozen operation/object matching and same independent-state support rules as primary evaluator; unblinded"
+}

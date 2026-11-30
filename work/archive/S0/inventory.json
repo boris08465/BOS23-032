@@ -1,0 +1,1735 @@
+{
+  "created_utc": "2026-11-29T18:17:01.167286+00:00",
+  "files": [
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\alt-server-vbox-before.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\alt-server-vbox-before.txt",
+      "relative": "source_outputs\\alt-server-vbox-before.txt",
+      "bytes": 3862,
+      "sha256": "99f065a540384f505db1739011cac50eb2e832eedd90b342bed46a41f3499da5"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\alt-workstation-vbox-before.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\alt-workstation-vbox-before.txt",
+      "relative": "source_outputs\\alt-workstation-vbox-before.txt",
+      "bytes": 3862,
+      "sha256": "bc31775bc6a773134addd49643f80652676b913673e8d9684a7c66cf1beedd90"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\analysis-tools-readiness.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\analysis-tools-readiness.json",
+      "relative": "source_outputs\\analysis-tools-readiness.json",
+      "bytes": 962,
+      "sha256": "a0b1ce4dca87b63295d6b499ab7540a9374f586f4cf0fccc9caffe9d094e13cc"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\Analyze-AfterCapture.ps1",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\Analyze-AfterCapture.ps1",
+      "relative": "source_outputs\\Analyze-AfterCapture.ps1",
+      "bytes": 1536,
+      "sha256": "e66c654b08dd744d5bd1191bf474854f49ce0555ecd52851617e51d0dce544b5"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\API-protocols-and-results.zip",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\API-protocols-and-results.zip",
+      "relative": "source_outputs\\API-protocols-and-results.zip",
+      "bytes": 565919,
+      "sha256": "9697bb2eeb573a089ef9e47d22bebe6c29bf22800477bbcf9227ca499288c289"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\Blind-Codex-check.zip",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\Blind-Codex-check.zip",
+      "relative": "source_outputs\\Blind-Codex-check.zip",
+      "bytes": 49288,
+      "sha256": "9075a6b497932d4b0375be70798a9743ee3055b4caf13e91a61effabb5a2cf31"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\blind-codex-manifest.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\blind-codex-manifest.json",
+      "relative": "source_outputs\\blind-codex-manifest.json",
+      "bytes": 874,
+      "sha256": "d66a9f9d56a561bb57c423a459a03c1187ff4c2129e9aa4f07497db3d0f1154f"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\bos41-run-v2.sh",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\bos41-run-v2.sh",
+      "relative": "source_outputs\\bos41-run-v2.sh",
+      "bytes": 209,
+      "sha256": "d39d2334d72bc8e92a8550bd9650c299b77189a950ef93e4f5b3abd14daa1a5f"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\Capture-AfterApproval.ps1",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\Capture-AfterApproval.ps1",
+      "relative": "source_outputs\\Capture-AfterApproval.ps1",
+      "bytes": 1922,
+      "sha256": "01abab0f889ea606ca0feff8b7e9652d49d938afda3cdd6e8cd88d7d71283065"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\Configure-Free-API.ps1",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\Configure-Free-API.ps1",
+      "relative": "source_outputs\\Configure-Free-API.ps1",
+      "bytes": 852,
+      "sha256": "07f189c7d3d933401496fa10c2bcbd20ead080dc12faaf04106db75da8d5fb1d"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\Configure-GigaChat.ps1",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\Configure-GigaChat.ps1",
+      "relative": "source_outputs\\Configure-GigaChat.ps1",
+      "bytes": 1106,
+      "sha256": "45d5aedb5bf40becb3a68acd95ecebad563fa3a9397e832820dadfe44d5ac67d"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\continuation-state.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\continuation-state.json",
+      "relative": "source_outputs\\continuation-state.json",
+      "bytes": 1458,
+      "sha256": "8bcad6d56dc0df864b8d21674a85c3d35bdb0770a8e826a9f74189a057a325b8"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\experiment-deliverables-sha256.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\experiment-deliverables-sha256.json",
+      "relative": "source_outputs\\experiment-deliverables-sha256.json",
+      "bytes": 9665,
+      "sha256": "ca2cee8c781515bab2009ad44498ebc88c9b6a50b0b547a26c1c52cb9c9fc29b"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\EXPERIMENT-RESULTS.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\EXPERIMENT-RESULTS.txt",
+      "relative": "source_outputs\\EXPERIMENT-RESULTS.txt",
+      "bytes": 11203,
+      "sha256": "e92ab080f51e520913e702ce244f73ebbd27a30807001d5e98eea6ee3219a0ea"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\isf-validation.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\isf-validation.txt",
+      "relative": "source_outputs\\isf-validation.txt",
+      "bytes": 506,
+      "sha256": "c0b9decb73be35466cfee79736d6c0f2bc788d946ac5f21011be77dff2f7df19"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\memory-artifacts-verification.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\memory-artifacts-verification.json",
+      "relative": "source_outputs\\memory-artifacts-verification.json",
+      "bytes": 7612,
+      "sha256": "f26259a4eb74fb7d2f44ea11a59e9f7b56366dece4c350717d45fc08b39a7a6b"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\model-prompt.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\model-prompt.txt",
+      "relative": "source_outputs\\model-prompt.txt",
+      "bytes": 1840,
+      "sha256": "eb3d6e0808332969c71ae3828311deb71a84ad67d6f5b028fad4db65722313e3"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\Prepare-Free-API.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\Prepare-Free-API.py",
+      "relative": "source_outputs\\Prepare-Free-API.py",
+      "bytes": 3828,
+      "sha256": "9f39bb51e5abad47d26871959b2fd78f10b1352a5a16b37202f3fab9dc36497f"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\recall-template.csv",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\recall-template.csv",
+      "relative": "source_outputs\\recall-template.csv",
+      "bytes": 200,
+      "sha256": "eba9ad2e7f88198b689b0ca5594a97beee2aece0d48eb1bf1422704f4de91809"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\Run-Free-API.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\Run-Free-API.py",
+      "relative": "source_outputs\\Run-Free-API.py",
+      "bytes": 3668,
+      "sha256": "b310a247db2999079816e2f56d3848c60deb0f7ab050b89d09d0872735dfaf98"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\STATUS-BOS41.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\STATUS-BOS41.txt",
+      "relative": "source_outputs\\STATUS-BOS41.txt",
+      "bytes": 13923,
+      "sha256": "87845a97337d3eccab8097c35e06007936dfb0d1cea0b5c30091bb6c502cf307"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\api-protocols\\model-catalog-before-calls.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\api-protocols\\model-catalog-before-calls.json",
+      "relative": "source_outputs\\api-protocols\\model-catalog-before-calls.json",
+      "bytes": 2285,
+      "sha256": "8f1d89c5cb95579de0c06bba547797bee94a7f8d0566d3318c83950858f64cc1"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\api-protocols\\preflight.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\api-protocols\\preflight.json",
+      "relative": "source_outputs\\api-protocols\\preflight.json",
+      "bytes": 1351,
+      "sha256": "b0ad77e963ebdcb7cc76d423ab58d8d1a8121c033146ae990c5b46c6bd22302c"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\api-protocols\\token-estimate.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\api-protocols\\token-estimate.json",
+      "relative": "source_outputs\\api-protocols\\token-estimate.json",
+      "bytes": 199,
+      "sha256": "fe87c75d00338ca04fd16af375d600b0ff00d9bb2f244ee200dc305472a02c90"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\blind-codex-results\\assessment.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\blind-codex-results\\assessment.json",
+      "relative": "source_outputs\\blind-codex-results\\assessment.json",
+      "bytes": 15711,
+      "sha256": "4d23514a718105a8870bcf222be5d7c701701b1ec7a3c68c0c9471fc58125081"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\blind-codex-results\\BLIND-CHECK-RESULTS.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\blind-codex-results\\BLIND-CHECK-RESULTS.txt",
+      "relative": "source_outputs\\blind-codex-results\\BLIND-CHECK-RESULTS.txt",
+      "bytes": 5567,
+      "sha256": "aa6e79f73fdf5505f12de6a24bf8bad751c6a48ede2c76e7c54a34d218d4a4e2"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\blind-codex-results\\input-manifest.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\blind-codex-results\\input-manifest.json",
+      "relative": "source_outputs\\blind-codex-results\\input-manifest.json",
+      "bytes": 874,
+      "sha256": "d66a9f9d56a561bb57c423a459a03c1187ff4c2129e9aa4f07497db3d0f1154f"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\evidence\\alt-server-memory.elf",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\evidence\\alt-server-memory.elf",
+      "relative": "source_outputs\\evidence\\alt-server-memory.elf",
+      "bytes": 2220759540,
+      "sha256": "cfd8c9cc72ab90643c47e63ce76922a725c9d34eb376902bda01f846ba5bb07f"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\evidence\\capture-manifest.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\evidence\\capture-manifest.json",
+      "relative": "source_outputs\\evidence\\capture-manifest.json",
+      "bytes": 422,
+      "sha256": "b85e4ded10b3a86dc48baf8a780e6a31336926d05256bd05dbf6582accca3439"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\frozen-sources\\sources-manifest.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\frozen-sources\\sources-manifest.json",
+      "relative": "source_outputs\\frozen-sources\\sources-manifest.json",
+      "bytes": 1892,
+      "sha256": "c784c4fa0ed8ab55c3467a860d0918e961c46686df72e816c87281b7ebc6e4a2"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\balance-before-generation.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\balance-before-generation.json",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\balance-before-generation.json",
+      "bytes": 311,
+      "sha256": "260417608de451bd3bf5cdc4948537844bf8062fb5f47b0e66938dcc5e7144f6"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\preflight.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\preflight.json",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\preflight.json",
+      "bytes": 5470,
+      "sha256": "85c89490cbeb7129b325fcbeb420b362e06b39b06365d3f2595e744c512d50ac"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\balance-before-generation.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\balance-before-generation.json",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\balance-before-generation.json",
+      "bytes": 311,
+      "sha256": "0fa3f087f056c8bbdf86b4c4e37a35092523593a386ce280839018f45757c788"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\preflight.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\preflight.json",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\preflight.json",
+      "bytes": 5199,
+      "sha256": "89187eeaeb9aa776c5b1d22f9ae2cf09a8b533ed3408541e84339d3064821c5d"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-output-limit\\balance-before-generation.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-output-limit\\balance-before-generation.json",
+      "relative": "source_outputs\\gigachat-pilot-output-limit\\balance-before-generation.json",
+      "bytes": 311,
+      "sha256": "98dadb032a590a904d9663daff08c60fecd3dcb08390dbb677ad7017afcb81ee"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-output-limit\\balance-before.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-output-limit\\balance-before.json",
+      "relative": "source_outputs\\gigachat-pilot-output-limit\\balance-before.json",
+      "bytes": 180,
+      "sha256": "80e81fdffaadcfed68f48be74d2e005a9d62a02c57bf0ae2c1b924c9c7bc345d"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-output-limit\\models-before.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-output-limit\\models-before.json",
+      "relative": "source_outputs\\gigachat-pilot-output-limit\\models-before.json",
+      "bytes": 872,
+      "sha256": "84a22ca4430bf0343a8f8a26a12134d22b3277d2d5db4bfc342766a59c4396f0"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-output-limit\\preflight.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-output-limit\\preflight.json",
+      "relative": "source_outputs\\gigachat-pilot-output-limit\\preflight.json",
+      "bytes": 4573,
+      "sha256": "d34f6c5806cfd2bc942961644fd1034d27df69a2621bb4bc2169403ff96d7b4f"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-repetition\\balance-before-generation.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-repetition\\balance-before-generation.json",
+      "relative": "source_outputs\\gigachat-pilot-repetition\\balance-before-generation.json",
+      "bytes": 311,
+      "sha256": "19a373e281ae3e1db925179daf6340a3d0d8771366aa049015b9b9660f8b6c3a"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-repetition\\preflight.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-repetition\\preflight.json",
+      "relative": "source_outputs\\gigachat-pilot-repetition\\preflight.json",
+      "bytes": 4935,
+      "sha256": "11113506ac8bcd04bd3debb449fc1802434157fc87cac669d250919e9251d6c7"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\assessment.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\assessment.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\assessment.json",
+      "bytes": 4915,
+      "sha256": "9739517fbc831f5f411254f0805ad59ce3f6c7e4709e58b4962700728bac894e"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\balance-after-generation.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\balance-after-generation.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\balance-after-generation.json",
+      "bytes": 311,
+      "sha256": "99a799bc723e929a8f3c5385cab80c7d35c89a928f44a6caee1f5982aa1886ce"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\balance-before-generation.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\balance-before-generation.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\balance-before-generation.json",
+      "bytes": 311,
+      "sha256": "b6e5907905f8eb0f051e05320027864e99127364350e5560efb08468ec290773"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\preflight.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\preflight.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\preflight.json",
+      "bytes": 5706,
+      "sha256": "4f125192d0abba6c4dbdd8fd19a7a516e541f45314110d058282bbf12db5a432"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\balance-after-generation.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\balance-after-generation.json",
+      "relative": "source_outputs\\gigachat-protocols\\balance-after-generation.json",
+      "bytes": 311,
+      "sha256": "0ffb9a80b9f97459d27606129f9025b7e72fec672848bd4ba60efeac1e585956"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\balance-before-generation.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\balance-before-generation.json",
+      "relative": "source_outputs\\gigachat-protocols\\balance-before-generation.json",
+      "bytes": 311,
+      "sha256": "99a799bc723e929a8f3c5385cab80c7d35c89a928f44a6caee1f5982aa1886ce"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\pair-verification.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\pair-verification.json",
+      "relative": "source_outputs\\gigachat-protocols\\pair-verification.json",
+      "bytes": 10259,
+      "sha256": "3596a486e43f28eefd133101fc804f057c9ec887847ee9f39d7e94b399919ccd"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\preflight.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\preflight.json",
+      "relative": "source_outputs\\gigachat-protocols\\preflight.json",
+      "bytes": 6148,
+      "sha256": "006a00504ef530e3bc9b15e51b63f80fae2fcb2e6499e26f0222cb4413bf3678"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\logs\\export-manifest.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\logs\\export-manifest.json",
+      "relative": "source_outputs\\logs\\export-manifest.json",
+      "bytes": 1952,
+      "sha256": "254a22caef446dbee08b6ca381f25aa6acd07d8d184f333166981e32b6403119"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\logs\\workstation-system-journal-reference.jsonl",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\logs\\workstation-system-journal-reference.jsonl",
+      "relative": "source_outputs\\logs\\workstation-system-journal-reference.jsonl",
+      "bytes": 300800,
+      "sha256": "519ace7816cdf1851a5217ce2beb709504bd0f6f6414ab0af43b0b36789e79ca"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\memory-artifacts\\linux-bash-Bash.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\memory-artifacts\\linux-bash-Bash.json",
+      "relative": "source_outputs\\memory-artifacts\\linux-bash-Bash.json",
+      "bytes": 19501,
+      "sha256": "0ad145e501dcfbf9020c780e7013730f9923d86b719341449eb1762a522357b1"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\memory-artifacts\\linux-bash-Bash.stderr.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\memory-artifacts\\linux-bash-Bash.stderr.txt",
+      "relative": "source_outputs\\memory-artifacts\\linux-bash-Bash.stderr.txt",
+      "bytes": 3142,
+      "sha256": "67d56e9063df8ac5215210cd893f159f8c4fe96bed1dbd9296ab7e58ceb248ad"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\memory-artifacts\\linux-pslist-PsList.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\memory-artifacts\\linux-pslist-PsList.json",
+      "relative": "source_outputs\\memory-artifacts\\linux-pslist-PsList.json",
+      "bytes": 36663,
+      "sha256": "194e866096b11028bed95872ee605fdfd8ddb74d08b731159a5c32212c30c0ba"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\memory-artifacts\\linux-pslist-PsList.stderr.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\memory-artifacts\\linux-pslist-PsList.stderr.txt",
+      "relative": "source_outputs\\memory-artifacts\\linux-pslist-PsList.stderr.txt",
+      "bytes": 3142,
+      "sha256": "67d56e9063df8ac5215210cd893f159f8c4fe96bed1dbd9296ab7e58ceb248ad"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\memory-artifacts\\linux-pstree-PsTree.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\memory-artifacts\\linux-pstree-PsTree.json",
+      "relative": "source_outputs\\memory-artifacts\\linux-pstree-PsTree.json",
+      "bytes": 22828,
+      "sha256": "c5066d23a3ee9601e2424f57892c9afbbbe041ea6775b122b11e1234d93162cd"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\memory-artifacts\\linux-pstree-PsTree.stderr.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\memory-artifacts\\linux-pstree-PsTree.stderr.txt",
+      "relative": "source_outputs\\memory-artifacts\\linux-pstree-PsTree.stderr.txt",
+      "bytes": 3142,
+      "sha256": "67d56e9063df8ac5215210cd893f159f8c4fe96bed1dbd9296ab7e58ceb248ad"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\memory-artifacts\\linux-sockstat-Sockstat.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\memory-artifacts\\linux-sockstat-Sockstat.json",
+      "relative": "source_outputs\\memory-artifacts\\linux-sockstat-Sockstat.json",
+      "bytes": 128758,
+      "sha256": "453c7a2b8ec962328ab035de3919d60c37e180660c6600c1c00f1a3588066c7c"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\memory-artifacts\\linux-sockstat-Sockstat.stderr.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\memory-artifacts\\linux-sockstat-Sockstat.stderr.txt",
+      "relative": "source_outputs\\memory-artifacts\\linux-sockstat-Sockstat.stderr.txt",
+      "bytes": 3142,
+      "sha256": "67d56e9063df8ac5215210cd893f159f8c4fe96bed1dbd9296ab7e58ceb248ad"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\memory-artifacts\\sha256.csv",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\memory-artifacts\\sha256.csv",
+      "relative": "source_outputs\\memory-artifacts\\sha256.csv",
+      "bytes": 1603,
+      "sha256": "f6178f0d2c2e2432d54f422326ed61864552cf0197b01a6f94a01bfe35aa41cc"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\private-ground-truth\\aborted-pilot.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\private-ground-truth\\aborted-pilot.json",
+      "relative": "source_outputs\\private-ground-truth\\aborted-pilot.json",
+      "bytes": 619,
+      "sha256": "068d22ac842bc83db9bc3b2bcea12851cd13a7638dd1553f78d3118f1143b595"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\private-ground-truth\\clock-check.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\private-ground-truth\\clock-check.json",
+      "relative": "source_outputs\\private-ground-truth\\clock-check.json",
+      "bytes": 410,
+      "sha256": "4ee5a848f10ea4d45bfe2954752537316222ed1cfe9a90ccb824e1b83a4204c3"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\private-ground-truth\\ground-truth.jsonl",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\private-ground-truth\\ground-truth.jsonl",
+      "relative": "source_outputs\\private-ground-truth\\ground-truth.jsonl",
+      "bytes": 4124,
+      "sha256": "e551a1936da5a31652ef36951117fa49214bf842f4b24bc5d7931196beaf7ff8"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\private-ground-truth\\live-verification.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\private-ground-truth\\live-verification.txt",
+      "relative": "source_outputs\\private-ground-truth\\live-verification.txt",
+      "bytes": 1270,
+      "sha256": "61ac9faddf33dce82f357befccb7bfc64e4a3a3dba8c264ffea3ac1f666341c7"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\private-ground-truth\\plan-frozen-before-run.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\private-ground-truth\\plan-frozen-before-run.json",
+      "relative": "source_outputs\\private-ground-truth\\plan-frozen-before-run.json",
+      "bytes": 130,
+      "sha256": "aa679704f63e233d13bc545f6e1dbf6d768a009bc1a28db620ed4357ee9c3b33"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\private-ground-truth\\plan.sha256",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\private-ground-truth\\plan.sha256",
+      "relative": "source_outputs\\private-ground-truth\\plan.sha256",
+      "bytes": 64,
+      "sha256": "452f1f862ead82ea24443753e45419f05e193627d9f5d6214c2a0e2d9a5a835f"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\private-ground-truth\\predefined-plan.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\private-ground-truth\\predefined-plan.json",
+      "relative": "source_outputs\\private-ground-truth\\predefined-plan.json",
+      "bytes": 4072,
+      "sha256": "0c84b89188d73ed1b770b36b989c5c6f5725481ba258e02c910d45cad55c3780"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\private-ground-truth\\previous-run-41.sh",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\private-ground-truth\\previous-run-41.sh",
+      "relative": "source_outputs\\private-ground-truth\\previous-run-41.sh",
+      "bytes": 3778,
+      "sha256": "ac12c889b20c4cd4cfd8e0c83fd56326fc65ac9454a4e9c13b164870afd94d72"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\private-ground-truth\\run-state.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\private-ground-truth\\run-state.json",
+      "relative": "source_outputs\\private-ground-truth\\run-state.json",
+      "bytes": 371,
+      "sha256": "c08a42a2e0e259d05545ea3d75834170c75187023bc760508f5fd1840d683ab4"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\private-ground-truth\\scoring-rubric-before-api.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\private-ground-truth\\scoring-rubric-before-api.json",
+      "relative": "source_outputs\\private-ground-truth\\scoring-rubric-before-api.json",
+      "bytes": 1593,
+      "sha256": "56fff2a604da069040718b498db110dec18cd6e7a3225fb79ba4faa8f33c99e0"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\results\\recall-results.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\results\\recall-results.json",
+      "relative": "source_outputs\\results\\recall-results.json",
+      "bytes": 20180,
+      "sha256": "61341903af5f90ddb1947693cba720173fa045b92289b0ee6e5e97b59e6eff5b"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\__pycache__\\Prepare-Free-API.cpython-312.pyc",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\__pycache__\\Prepare-Free-API.cpython-312.pyc",
+      "relative": "source_outputs\\__pycache__\\Prepare-Free-API.cpython-312.pyc",
+      "bytes": 6844,
+      "sha256": "7fb9c44cb264b8b7169cdc2de76cfdeee937f896429a53f1e6d71be3b6bdc8b5"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\__pycache__\\Run-Free-API.cpython-312.pyc",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\__pycache__\\Run-Free-API.cpython-312.pyc",
+      "relative": "source_outputs\\__pycache__\\Run-Free-API.cpython-312.pyc",
+      "bytes": 6978,
+      "sha256": "c6190f5e084d1438add70bd6db0f7c14351f4725ecd992e63c92b65600beb2a4"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\api-protocols\\logs_only\\request.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\api-protocols\\logs_only\\request.json",
+      "relative": "source_outputs\\api-protocols\\logs_only\\request.json",
+      "bytes": 494374,
+      "sha256": "ddd6be396c99d8a6b34d27cd89aa75249d9d8754d495131e55a998c5eb80e726"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\api-protocols\\logs_plus_memory\\request.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\api-protocols\\logs_plus_memory\\request.json",
+      "relative": "source_outputs\\api-protocols\\logs_plus_memory\\request.json",
+      "bytes": 777160,
+      "sha256": "61e0d3f666646c056f10ede73ebaabbd60ca8e8bce98829558833d6c717e9746"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\blind-codex-results\\logs_only\\answer.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\blind-codex-results\\logs_only\\answer.json",
+      "relative": "source_outputs\\blind-codex-results\\logs_only\\answer.json",
+      "bytes": 5237,
+      "sha256": "2d41930edd026e1d17d620734bf177cd25c37ef8ac90f1338513a25ff132bdf8"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\blind-codex-results\\logs_only\\audit.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\blind-codex-results\\logs_only\\audit.txt",
+      "relative": "source_outputs\\blind-codex-results\\logs_only\\audit.txt",
+      "bytes": 1081,
+      "sha256": "c48fecb4fc6f28e417e071e4e0fe32d08abd93030a9d6b9493a98e48d8f071ea"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\blind-codex-results\\logs_only\\input.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\blind-codex-results\\logs_only\\input.json",
+      "relative": "source_outputs\\blind-codex-results\\logs_only\\input.json",
+      "bytes": 204779,
+      "sha256": "773f56ee9de138ab640947a222d0adfc707e861a6bc8d15fe608290d9d08f213"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\blind-codex-results\\logs_plus_memory\\answer.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\blind-codex-results\\logs_plus_memory\\answer.json",
+      "relative": "source_outputs\\blind-codex-results\\logs_plus_memory\\answer.json",
+      "bytes": 7966,
+      "sha256": "600e16dfcf9eb4856bca34875515c9937e4f656b4fce4d47d5b67d28319d4b8e"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\blind-codex-results\\logs_plus_memory\\audit.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\blind-codex-results\\logs_plus_memory\\audit.txt",
+      "relative": "source_outputs\\blind-codex-results\\logs_plus_memory\\audit.txt",
+      "bytes": 970,
+      "sha256": "e8f97c1cdcd8dadd890e68e9f55e0ec8b381ebd3d6b5e8406e6839851a4d1b38"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\blind-codex-results\\logs_plus_memory\\input.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\blind-codex-results\\logs_plus_memory\\input.json",
+      "relative": "source_outputs\\blind-codex-results\\logs_plus_memory\\input.json",
+      "bytes": 374232,
+      "sha256": "4b0a25efafb1bc851b3ed0757143bd237f028ccbc9986c974df502fbd5e76562"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\frozen-sources\\logs\\server-bash_history",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\frozen-sources\\logs\\server-bash_history",
+      "relative": "source_outputs\\frozen-sources\\logs\\server-bash_history",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\frozen-sources\\logs\\server-demo-journal.jsonl",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\frozen-sources\\logs\\server-demo-journal.jsonl",
+      "relative": "source_outputs\\frozen-sources\\logs\\server-demo-journal.jsonl",
+      "bytes": 383,
+      "sha256": "d4ac0e85f83bd44361af75852020027ce3e647ab669fe5319f59cee484f960fd"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\frozen-sources\\logs\\server-system-journal.jsonl",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\frozen-sources\\logs\\server-system-journal.jsonl",
+      "relative": "source_outputs\\frozen-sources\\logs\\server-system-journal.jsonl",
+      "bytes": 362060,
+      "sha256": "f43497c3113fbde22ab7ef1804aa252fc4445ee9db57c6e78d6d8ff6a6ea3220"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\frozen-sources\\memory\\linux-bash-window.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\frozen-sources\\memory\\linux-bash-window.json",
+      "relative": "source_outputs\\frozen-sources\\memory\\linux-bash-window.json",
+      "bytes": 3381,
+      "sha256": "cbee4a4e7f9e9386d7938951f6c0ca9d19a1d8230eb1956276b2162020bbfccd"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\frozen-sources\\memory\\linux-pslist-PsList.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\frozen-sources\\memory\\linux-pslist-PsList.json",
+      "relative": "source_outputs\\frozen-sources\\memory\\linux-pslist-PsList.json",
+      "bytes": 36663,
+      "sha256": "194e866096b11028bed95872ee605fdfd8ddb74d08b731159a5c32212c30c0ba"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\frozen-sources\\memory\\linux-pstree-PsTree.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\frozen-sources\\memory\\linux-pstree-PsTree.json",
+      "relative": "source_outputs\\frozen-sources\\memory\\linux-pstree-PsTree.json",
+      "bytes": 22828,
+      "sha256": "c5066d23a3ee9601e2424f57892c9afbbbe041ea6775b122b11e1234d93162cd"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\frozen-sources\\memory\\linux-sockstat-Sockstat.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\frozen-sources\\memory\\linux-sockstat-Sockstat.json",
+      "relative": "source_outputs\\frozen-sources\\memory\\linux-sockstat-Sockstat.json",
+      "bytes": 128758,
+      "sha256": "453c7a2b8ec962328ab035de3919d60c37e180660c6600c1c00f1a3588066c7c"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\logs_only\\answer.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\logs_only\\answer.json",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\logs_only\\answer.json",
+      "bytes": 9791,
+      "sha256": "06b44d43f3b493aae34050f13d971f442b0a680d272c81d2ffee1e942d3235b8"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\logs_only\\answer.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\logs_only\\answer.txt",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\logs_only\\answer.txt",
+      "bytes": 12379,
+      "sha256": "438e2e7226aa8c550740b643f4978404bef87ab2d7039693154470db337381ec"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\logs_only\\attempt.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\logs_only\\attempt.json",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\logs_only\\attempt.json",
+      "bytes": 590,
+      "sha256": "6382f96a6906990b7d09e8e058e6401c37f6e5b9ee0dfc0783b3f293ea140feb"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\logs_only\\request.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\logs_only\\request.json",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\logs_only\\request.json",
+      "bytes": 203699,
+      "sha256": "5a9be08eafab07de96238caf818249830ad8f7efb5f8feafdbdf3fdfd9012f71"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\logs_only\\response-headers.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\logs_only\\response-headers.json",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\logs_only\\response-headers.json",
+      "bytes": 866,
+      "sha256": "7bbe53a3048521d3fa8259c05e85e3cd0b8ae22254e3a3c20776c1c38d87d63d"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\logs_only\\response.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\logs_only\\response.json",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\logs_only\\response.json",
+      "bytes": 13443,
+      "sha256": "fea7075428fda9f44c23385ca723bd688aa00eb862cf4f900f401dea4f69d52d"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\logs_only\\tokens-count.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\logs_only\\tokens-count.json",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\logs_only\\tokens-count.json",
+      "bytes": 105,
+      "sha256": "a22d8b8a1d948a7b81d27f604a88057c290f508cc60f664fdf69e44a4beb5016"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\logs_plus_memory\\answer.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\logs_plus_memory\\answer.txt",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\logs_plus_memory\\answer.txt",
+      "bytes": 1044,
+      "sha256": "aae5aa5464238b74e72da5f00e15b2d07fc5def6db3eb1334f2e9380e6fb0da1"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\logs_plus_memory\\attempt.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\logs_plus_memory\\attempt.json",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\logs_plus_memory\\attempt.json",
+      "bytes": 669,
+      "sha256": "b2696847059f9d6399ac821967b1a1f91be035ae865057ff35e6518673f7c743"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\logs_plus_memory\\request.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\logs_plus_memory\\request.json",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\logs_plus_memory\\request.json",
+      "bytes": 373152,
+      "sha256": "ac6c411a53fd042db4be3eb983afee6fedda114f9ff97faf210053d47af441e3"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\logs_plus_memory\\response-headers.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\logs_plus_memory\\response-headers.json",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\logs_plus_memory\\response-headers.json",
+      "bytes": 860,
+      "sha256": "abddcc339c8a5cdf312101b676e1718b98753fe7a87a352c38d12ac23b365277"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\logs_plus_memory\\response.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\logs_plus_memory\\response.json",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\logs_plus_memory\\response.json",
+      "bytes": 1398,
+      "sha256": "96a754df675d0f6c83eea2ff572de1ca8e7d37e000aa103089228d22e994ed13"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\logs_plus_memory\\tokens-count.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\logs_plus_memory\\tokens-count.json",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\logs_plus_memory\\tokens-count.json",
+      "bytes": 106,
+      "sha256": "b208c57c5f2b67f95a58ead5c570ab58e96edc540e486c22f2b538d560db496c"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\readable-sources\\logs\\server-bash_history",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\readable-sources\\logs\\server-bash_history",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\readable-sources\\logs\\server-bash_history",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\readable-sources\\logs\\server-demo-journal.jsonl",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\readable-sources\\logs\\server-demo-journal.jsonl",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\readable-sources\\logs\\server-demo-journal.jsonl",
+      "bytes": 437,
+      "sha256": "b6413543b766127d0324228d96cc3e1989fb2390b2c1b6f18d15745c9aa5e592"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\readable-sources\\logs\\server-system-journal.jsonl",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\readable-sources\\logs\\server-system-journal.jsonl",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\readable-sources\\logs\\server-system-journal.jsonl",
+      "bytes": 139299,
+      "sha256": "8fc28b4fa2ea571afcd4decea8f4df6542d340d1dd86d4c3dbf2a4700362365a"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\readable-sources\\memory\\linux-bash-window.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\readable-sources\\memory\\linux-bash-window.json",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\readable-sources\\memory\\linux-bash-window.json",
+      "bytes": 2808,
+      "sha256": "e7692ee407c6a6a113aa61b4a538b9bd17f5332c718d24d10cbe7d3e95543c8a"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\readable-sources\\memory\\linux-pslist-PsList.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\readable-sources\\memory\\linux-pslist-PsList.json",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\readable-sources\\memory\\linux-pslist-PsList.json",
+      "bytes": 19222,
+      "sha256": "609c4993e9d295d318090f1571a1b382a943dca276d72b0a64b773c534ac99d0"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\readable-sources\\memory\\linux-pstree-PsTree.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\readable-sources\\memory\\linux-pstree-PsTree.json",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\readable-sources\\memory\\linux-pstree-PsTree.json",
+      "bytes": 8309,
+      "sha256": "043d195724e62e068c9a6de9ffb728395f40923c682fe0a202de536393689d2a"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-lite-readable\\readable-sources\\memory\\linux-sockstat-Sockstat.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-lite-readable\\readable-sources\\memory\\linux-sockstat-Sockstat.json",
+      "relative": "source_outputs\\gigachat-pilot-lite-readable\\readable-sources\\memory\\linux-sockstat-Sockstat.json",
+      "bytes": 84987,
+      "sha256": "64c0c8bb53190c784c49970bc5ceb7d12c11726a85bf9b80d3749733ff2a175f"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\logs_only\\answer.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\logs_only\\answer.json",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\logs_only\\answer.json",
+      "bytes": 10018,
+      "sha256": "00982a82bad8fedd08b84b49656bca52e458d2484334de845ad222f724873b25"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\logs_only\\answer.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\logs_only\\answer.txt",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\logs_only\\answer.txt",
+      "bytes": 12606,
+      "sha256": "40d07943e42449b891165b59647b58fc8c2401fd0b60469e2e28c5f477d3659f"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\logs_only\\attempt.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\logs_only\\attempt.json",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\logs_only\\attempt.json",
+      "bytes": 590,
+      "sha256": "05a687d26e6a3eee3a18cc9601077f6c3f8f3051f76fa9c2982f479bca7ec532"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\logs_only\\request.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\logs_only\\request.json",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\logs_only\\request.json",
+      "bytes": 156253,
+      "sha256": "cda89e5cf92276d70a80775a46b0ad582e635da14469cf491235889756e54480"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\logs_only\\response-headers.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\logs_only\\response-headers.json",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\logs_only\\response-headers.json",
+      "bytes": 866,
+      "sha256": "1023e3dfaea35e7a1b5beb3323c738f077bb443c977c458b00730956d8940b5f"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\logs_only\\response.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\logs_only\\response.json",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\logs_only\\response.json",
+      "bytes": 13670,
+      "sha256": "8cf6956895787ba8d86c1a0430d5ccc4ad01e91055297d817634114f5e7c8eea"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\logs_only\\tokens-count.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\logs_only\\tokens-count.json",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\logs_only\\tokens-count.json",
+      "bytes": 105,
+      "sha256": "ea177b460d7a54672815b331e24aa3fd7c1674e78e964d0910a55684cfa5bf9e"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\logs_plus_memory\\answer.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\logs_plus_memory\\answer.txt",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\logs_plus_memory\\answer.txt",
+      "bytes": 236,
+      "sha256": "ae6a0f7ea5eb4b4bb669eb9b50fb50ea4071d73b4a24c55543045a5e11c67930"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\logs_plus_memory\\attempt.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\logs_plus_memory\\attempt.json",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\logs_plus_memory\\attempt.json",
+      "bytes": 670,
+      "sha256": "d3b8186e10ae90fb5735770cfbb010b46c5657ecfb9b990fbbe89ba1be45cb5b"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\logs_plus_memory\\request.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\logs_plus_memory\\request.json",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\logs_plus_memory\\request.json",
+      "bytes": 249526,
+      "sha256": "8ab9484fe47c994659f61d1da44686e96aa20acebf2500686a35dbf438563ff8"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\logs_plus_memory\\response-headers.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\logs_plus_memory\\response-headers.json",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\logs_plus_memory\\response-headers.json",
+      "bytes": 859,
+      "sha256": "5bdff985101d66e7138ef2ea6400a166ce0f168e1ed65af9b838fea8e3c06bf5"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\logs_plus_memory\\response.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\logs_plus_memory\\response.json",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\logs_plus_memory\\response.json",
+      "bytes": 536,
+      "sha256": "cba5dc929c80f26549a125c78c53ef221752f0ca0cfb78651cef6092b0579618"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\logs_plus_memory\\tokens-count.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\logs_plus_memory\\tokens-count.json",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\logs_plus_memory\\tokens-count.json",
+      "bytes": 106,
+      "sha256": "4d769999b05d88f26c2e60e444a3a89e73c4f2ffe5662aa24f89f52eade1fc0d"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\normalized-sources\\logs\\server-bash_history",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\normalized-sources\\logs\\server-bash_history",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\normalized-sources\\logs\\server-bash_history",
+      "bytes": 121,
+      "sha256": "85b885f6f8d35cdc128ae9211be6990ffd42b732258ffd7e6935525141bea942"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\normalized-sources\\logs\\server-demo-journal.jsonl",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\normalized-sources\\logs\\server-demo-journal.jsonl",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\normalized-sources\\logs\\server-demo-journal.jsonl",
+      "bytes": 999,
+      "sha256": "7b23a8ae818cd5e04200cd6b952b8dcd6dbe2663f41de22d0cdb5fc7b4805027"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\normalized-sources\\logs\\server-system-journal.jsonl",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\normalized-sources\\logs\\server-system-journal.jsonl",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\normalized-sources\\logs\\server-system-journal.jsonl",
+      "bytes": 134445,
+      "sha256": "86e88ce5ccb0a4f177fc851b0371f1ac90c4558ea7fff8e269d50c1e70713135"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\normalized-sources\\memory\\linux-bash-window.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\normalized-sources\\memory\\linux-bash-window.json",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\normalized-sources\\memory\\linux-bash-window.json",
+      "bytes": 2312,
+      "sha256": "143e474add4b7c524b88402ed0ac9e538b52e0d60b7c482bac4fbf6914342829"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\normalized-sources\\memory\\linux-pslist-PsList.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\normalized-sources\\memory\\linux-pslist-PsList.json",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\normalized-sources\\memory\\linux-pslist-PsList.json",
+      "bytes": 29932,
+      "sha256": "a00e53674bc8d666f598697597ba3cd41e2819f016ef814c674df5daf689a9f0"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\normalized-sources\\memory\\linux-pstree-PsTree.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\normalized-sources\\memory\\linux-pstree-PsTree.json",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\normalized-sources\\memory\\linux-pstree-PsTree.json",
+      "bytes": 12159,
+      "sha256": "6ea9da9acfdec45124df8cbc520c6e257c410b30d329584753197263f4fcb0f4"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-long-context\\normalized-sources\\memory\\linux-sockstat-Sockstat.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-long-context\\normalized-sources\\memory\\linux-sockstat-Sockstat.json",
+      "relative": "source_outputs\\gigachat-pilot-long-context\\normalized-sources\\memory\\linux-sockstat-Sockstat.json",
+      "bytes": 37764,
+      "sha256": "f973cd15f79973584bd738f2a224a3f993cc463de16379d6a11a4ac88f84768b"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-output-limit\\logs_only\\answer.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-output-limit\\logs_only\\answer.txt",
+      "relative": "source_outputs\\gigachat-pilot-output-limit\\logs_only\\answer.txt",
+      "bytes": 21443,
+      "sha256": "faf04f29a6c17567b9a686672af40872218c7cc9da1e2acd61dee5cc6edeb6f6"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-output-limit\\logs_only\\attempt.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-output-limit\\logs_only\\attempt.json",
+      "relative": "source_outputs\\gigachat-pilot-output-limit\\logs_only\\attempt.json",
+      "bytes": 661,
+      "sha256": "7bb98b61f324a23da2b6d35526ecdce7bb8e25700b4a51cefdd8b1b91e10c2c0"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-output-limit\\logs_only\\request.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-output-limit\\logs_only\\request.json",
+      "relative": "source_outputs\\gigachat-pilot-output-limit\\logs_only\\request.json",
+      "bytes": 153088,
+      "sha256": "bd63710105e9ef6a5dec5bd00a73ed6b4282c1a79717da412e5e00a2238c06f5"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-output-limit\\logs_only\\response-headers.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-output-limit\\logs_only\\response-headers.json",
+      "relative": "source_outputs\\gigachat-pilot-output-limit\\logs_only\\response-headers.json",
+      "bytes": 866,
+      "sha256": "6ade765b60edd7839489a291af7502cde4d1b88278f6f16e7547c7d675c4557f"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-output-limit\\logs_only\\response.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-output-limit\\logs_only\\response.json",
+      "relative": "source_outputs\\gigachat-pilot-output-limit\\logs_only\\response.json",
+      "bytes": 24770,
+      "sha256": "dc18565576e285c8fe91a61dd6f9c0dac01abb0cd6ca65731579a3c12c35fdb4"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-output-limit\\logs_only\\tokens-count.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-output-limit\\logs_only\\tokens-count.json",
+      "relative": "source_outputs\\gigachat-pilot-output-limit\\logs_only\\tokens-count.json",
+      "bytes": 105,
+      "sha256": "dfc10925f059f8f9db33acac9a3449ce81685cfda88555963964c718876fddb5"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-output-limit\\logs_plus_memory\\request.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-output-limit\\logs_plus_memory\\request.json",
+      "relative": "source_outputs\\gigachat-pilot-output-limit\\logs_plus_memory\\request.json",
+      "bytes": 246361,
+      "sha256": "f39af665c51c433bbb82cf38565dd5a2c9b7b0c59cf905946e2a21ba81ce31e7"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-output-limit\\logs_plus_memory\\tokens-count.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-output-limit\\logs_plus_memory\\tokens-count.json",
+      "relative": "source_outputs\\gigachat-pilot-output-limit\\logs_plus_memory\\tokens-count.json",
+      "bytes": 106,
+      "sha256": "fdbc3c1fbb9e74711585c2e2fbea60fe68351814932e9f32225cf4fa6db24cde"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-output-limit\\normalized-sources\\logs\\server-bash_history",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-output-limit\\normalized-sources\\logs\\server-bash_history",
+      "relative": "source_outputs\\gigachat-pilot-output-limit\\normalized-sources\\logs\\server-bash_history",
+      "bytes": 121,
+      "sha256": "85b885f6f8d35cdc128ae9211be6990ffd42b732258ffd7e6935525141bea942"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-output-limit\\normalized-sources\\logs\\server-demo-journal.jsonl",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-output-limit\\normalized-sources\\logs\\server-demo-journal.jsonl",
+      "relative": "source_outputs\\gigachat-pilot-output-limit\\normalized-sources\\logs\\server-demo-journal.jsonl",
+      "bytes": 999,
+      "sha256": "7b23a8ae818cd5e04200cd6b952b8dcd6dbe2663f41de22d0cdb5fc7b4805027"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-output-limit\\normalized-sources\\logs\\server-system-journal.jsonl",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-output-limit\\normalized-sources\\logs\\server-system-journal.jsonl",
+      "relative": "source_outputs\\gigachat-pilot-output-limit\\normalized-sources\\logs\\server-system-journal.jsonl",
+      "bytes": 134445,
+      "sha256": "86e88ce5ccb0a4f177fc851b0371f1ac90c4558ea7fff8e269d50c1e70713135"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-output-limit\\normalized-sources\\memory\\linux-bash-window.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-output-limit\\normalized-sources\\memory\\linux-bash-window.json",
+      "relative": "source_outputs\\gigachat-pilot-output-limit\\normalized-sources\\memory\\linux-bash-window.json",
+      "bytes": 2312,
+      "sha256": "143e474add4b7c524b88402ed0ac9e538b52e0d60b7c482bac4fbf6914342829"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-output-limit\\normalized-sources\\memory\\linux-pslist-PsList.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-output-limit\\normalized-sources\\memory\\linux-pslist-PsList.json",
+      "relative": "source_outputs\\gigachat-pilot-output-limit\\normalized-sources\\memory\\linux-pslist-PsList.json",
+      "bytes": 29932,
+      "sha256": "a00e53674bc8d666f598697597ba3cd41e2819f016ef814c674df5daf689a9f0"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-output-limit\\normalized-sources\\memory\\linux-pstree-PsTree.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-output-limit\\normalized-sources\\memory\\linux-pstree-PsTree.json",
+      "relative": "source_outputs\\gigachat-pilot-output-limit\\normalized-sources\\memory\\linux-pstree-PsTree.json",
+      "bytes": 12159,
+      "sha256": "6ea9da9acfdec45124df8cbc520c6e257c410b30d329584753197263f4fcb0f4"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-output-limit\\normalized-sources\\memory\\linux-sockstat-Sockstat.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-output-limit\\normalized-sources\\memory\\linux-sockstat-Sockstat.json",
+      "relative": "source_outputs\\gigachat-pilot-output-limit\\normalized-sources\\memory\\linux-sockstat-Sockstat.json",
+      "bytes": 37764,
+      "sha256": "f973cd15f79973584bd738f2a224a3f993cc463de16379d6a11a4ac88f84768b"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-repetition\\logs_only\\answer.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-repetition\\logs_only\\answer.txt",
+      "relative": "source_outputs\\gigachat-pilot-repetition\\logs_only\\answer.txt",
+      "bytes": 22229,
+      "sha256": "e6bd827b1362f8760e80e744a7941c5ce83d752dc4955a52918de3ea72755d7d"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-repetition\\logs_only\\attempt.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-repetition\\logs_only\\attempt.json",
+      "relative": "source_outputs\\gigachat-pilot-repetition\\logs_only\\attempt.json",
+      "bytes": 663,
+      "sha256": "9d5d062f004ad20add79dbe1639272699a81a8e3483872dd1b10e86731450f6b"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-repetition\\logs_only\\request.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-repetition\\logs_only\\request.json",
+      "relative": "source_outputs\\gigachat-pilot-repetition\\logs_only\\request.json",
+      "bytes": 153847,
+      "sha256": "58aab14e671436c8099e637af4fa9a7659068bc963baa4f62c78233427fe3992"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-repetition\\logs_only\\response-headers.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-repetition\\logs_only\\response-headers.json",
+      "relative": "source_outputs\\gigachat-pilot-repetition\\logs_only\\response-headers.json",
+      "bytes": 866,
+      "sha256": "67b76ee26ac3bed561a20e38d8c134b61c7311fd08574879ae14ce698336c1e7"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-repetition\\logs_only\\response.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-repetition\\logs_only\\response.json",
+      "relative": "source_outputs\\gigachat-pilot-repetition\\logs_only\\response.json",
+      "bytes": 25605,
+      "sha256": "5bc50db033198bb5f2b4e6b72f7ea7fbf96a0175aa7b327725642a8b024e31e0"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-repetition\\logs_only\\tokens-count.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-repetition\\logs_only\\tokens-count.json",
+      "relative": "source_outputs\\gigachat-pilot-repetition\\logs_only\\tokens-count.json",
+      "bytes": 105,
+      "sha256": "ea177b460d7a54672815b331e24aa3fd7c1674e78e964d0910a55684cfa5bf9e"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-repetition\\logs_plus_memory\\request.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-repetition\\logs_plus_memory\\request.json",
+      "relative": "source_outputs\\gigachat-pilot-repetition\\logs_plus_memory\\request.json",
+      "bytes": 247120,
+      "sha256": "4312058bc4891775832ea66671e837ce2a645c90f205a99e2ef4ffb54463f92d"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-repetition\\logs_plus_memory\\tokens-count.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-repetition\\logs_plus_memory\\tokens-count.json",
+      "relative": "source_outputs\\gigachat-pilot-repetition\\logs_plus_memory\\tokens-count.json",
+      "bytes": 106,
+      "sha256": "4d769999b05d88f26c2e60e444a3a89e73c4f2ffe5662aa24f89f52eade1fc0d"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-repetition\\normalized-sources\\logs\\server-bash_history",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-repetition\\normalized-sources\\logs\\server-bash_history",
+      "relative": "source_outputs\\gigachat-pilot-repetition\\normalized-sources\\logs\\server-bash_history",
+      "bytes": 121,
+      "sha256": "85b885f6f8d35cdc128ae9211be6990ffd42b732258ffd7e6935525141bea942"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-repetition\\normalized-sources\\logs\\server-demo-journal.jsonl",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-repetition\\normalized-sources\\logs\\server-demo-journal.jsonl",
+      "relative": "source_outputs\\gigachat-pilot-repetition\\normalized-sources\\logs\\server-demo-journal.jsonl",
+      "bytes": 999,
+      "sha256": "7b23a8ae818cd5e04200cd6b952b8dcd6dbe2663f41de22d0cdb5fc7b4805027"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-repetition\\normalized-sources\\logs\\server-system-journal.jsonl",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-repetition\\normalized-sources\\logs\\server-system-journal.jsonl",
+      "relative": "source_outputs\\gigachat-pilot-repetition\\normalized-sources\\logs\\server-system-journal.jsonl",
+      "bytes": 134445,
+      "sha256": "86e88ce5ccb0a4f177fc851b0371f1ac90c4558ea7fff8e269d50c1e70713135"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-repetition\\normalized-sources\\memory\\linux-bash-window.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-repetition\\normalized-sources\\memory\\linux-bash-window.json",
+      "relative": "source_outputs\\gigachat-pilot-repetition\\normalized-sources\\memory\\linux-bash-window.json",
+      "bytes": 2312,
+      "sha256": "143e474add4b7c524b88402ed0ac9e538b52e0d60b7c482bac4fbf6914342829"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-repetition\\normalized-sources\\memory\\linux-pslist-PsList.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-repetition\\normalized-sources\\memory\\linux-pslist-PsList.json",
+      "relative": "source_outputs\\gigachat-pilot-repetition\\normalized-sources\\memory\\linux-pslist-PsList.json",
+      "bytes": 29932,
+      "sha256": "a00e53674bc8d666f598697597ba3cd41e2819f016ef814c674df5daf689a9f0"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-repetition\\normalized-sources\\memory\\linux-pstree-PsTree.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-repetition\\normalized-sources\\memory\\linux-pstree-PsTree.json",
+      "relative": "source_outputs\\gigachat-pilot-repetition\\normalized-sources\\memory\\linux-pstree-PsTree.json",
+      "bytes": 12159,
+      "sha256": "6ea9da9acfdec45124df8cbc520c6e257c410b30d329584753197263f4fcb0f4"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pilot-repetition\\normalized-sources\\memory\\linux-sockstat-Sockstat.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pilot-repetition\\normalized-sources\\memory\\linux-sockstat-Sockstat.json",
+      "relative": "source_outputs\\gigachat-pilot-repetition\\normalized-sources\\memory\\linux-sockstat-Sockstat.json",
+      "bytes": 37764,
+      "sha256": "f973cd15f79973584bd738f2a224a3f993cc463de16379d6a11a4ac88f84768b"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\answer.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\answer.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\answer.json",
+      "bytes": 9868,
+      "sha256": "e655ad448ec9b73c5453cc67ccfae40fde0e7edd1271fa48f3bfe76b36254629"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\answer.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\answer.txt",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\answer.txt",
+      "bytes": 12600,
+      "sha256": "d76a5f6af78e5e3c676e6876062e7ad932ac11b1031bc6cb151325cf56e153f9"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\attempt.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\attempt.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\attempt.json",
+      "bytes": 598,
+      "sha256": "40ca36f24bd48edcf6cba3e60bc76b306ecdad9319abd6a6733de90372fcc9a8"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\request.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\request.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\request.json",
+      "bytes": 203703,
+      "sha256": "0ca7006ac8941b60a36c6ce012bb8498a4190d082d17006af40d37a27df3a421"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\response-headers.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\response-headers.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\response-headers.json",
+      "bytes": 866,
+      "sha256": "6f71b84026b5357b09cf1b6eaf05f4389528d604198166f02c1101c86f8c8644"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\response.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\response.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\response.json",
+      "bytes": 13692,
+      "sha256": "7cfd49fe7ef05a5033cc313538e7cf2873c4e48f5bfc106d7e6bb212669aa545"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\tokens-count.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\tokens-count.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_only\\tokens-count.json",
+      "bytes": 105,
+      "sha256": "a22d8b8a1d948a7b81d27f604a88057c290f508cc60f664fdf69e44a4beb5016"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\answer.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\answer.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\answer.json",
+      "bytes": 9614,
+      "sha256": "92d6f01e9e2a2694ae7466bc57536f8e80910b6036fe8d7282d660853bba86fa"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\answer.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\answer.txt",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\answer.txt",
+      "bytes": 12202,
+      "sha256": "cd7505c0e9f97ff63bbbfb430f9bfa1923b03434be49ef254197f92060c1b91e"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\attempt.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\attempt.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\attempt.json",
+      "bytes": 607,
+      "sha256": "564ec809ef5ff4347a22683aa6f73f7f52fc63c7b307066c889821197317879c"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\request.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\request.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\request.json",
+      "bytes": 373156,
+      "sha256": "2ea211b8c334c67fe093f515ebf7025729a9aa00bd119fa6acacc60114c1143c"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\response-headers.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\response-headers.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\response-headers.json",
+      "bytes": 866,
+      "sha256": "75d6c322d3407750bc80978cf4eef0e2355aef52ea331dde2fbb473b2fe9e165"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\response.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\response.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\response.json",
+      "bytes": 13272,
+      "sha256": "91b78328f09235d3c908786ff392dfb0408cd4754119e8fc0bc4b0712112efc5"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\tokens-count.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\tokens-count.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\logs_plus_memory\\tokens-count.json",
+      "bytes": 106,
+      "sha256": "b208c57c5f2b67f95a58ead5c570ab58e96edc540e486c22f2b538d560db496c"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\logs\\server-bash_history",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\logs\\server-bash_history",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\logs\\server-bash_history",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\logs\\server-demo-journal.jsonl",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\logs\\server-demo-journal.jsonl",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\logs\\server-demo-journal.jsonl",
+      "bytes": 437,
+      "sha256": "b6413543b766127d0324228d96cc3e1989fb2390b2c1b6f18d15745c9aa5e592"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\logs\\server-system-journal.jsonl",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\logs\\server-system-journal.jsonl",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\logs\\server-system-journal.jsonl",
+      "bytes": 139299,
+      "sha256": "8fc28b4fa2ea571afcd4decea8f4df6542d340d1dd86d4c3dbf2a4700362365a"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\memory\\linux-bash-window.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\memory\\linux-bash-window.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\memory\\linux-bash-window.json",
+      "bytes": 2808,
+      "sha256": "e7692ee407c6a6a113aa61b4a538b9bd17f5332c718d24d10cbe7d3e95543c8a"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\memory\\linux-pslist-PsList.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\memory\\linux-pslist-PsList.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\memory\\linux-pslist-PsList.json",
+      "bytes": 19222,
+      "sha256": "609c4993e9d295d318090f1571a1b382a943dca276d72b0a64b773c534ac99d0"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\memory\\linux-pstree-PsTree.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\memory\\linux-pstree-PsTree.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\memory\\linux-pstree-PsTree.json",
+      "bytes": 8309,
+      "sha256": "043d195724e62e068c9a6de9ffb728395f40923c682fe0a202de536393689d2a"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\memory\\linux-sockstat-Sockstat.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\memory\\linux-sockstat-Sockstat.json",
+      "relative": "source_outputs\\gigachat-pro-comparison-broad-prompt\\readable-sources\\memory\\linux-sockstat-Sockstat.json",
+      "bytes": 84987,
+      "sha256": "64c0c8bb53190c784c49970bc5ceb7d12c11726a85bf9b80d3749733ff2a175f"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\logs_only\\answer.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\logs_only\\answer.json",
+      "relative": "source_outputs\\gigachat-protocols\\logs_only\\answer.json",
+      "bytes": 6783,
+      "sha256": "7e22662fa0b8158e6780d37e52c05e4aa2292bf09a5492f8b46210114548c538"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\logs_only\\answer.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\logs_only\\answer.txt",
+      "relative": "source_outputs\\gigachat-protocols\\logs_only\\answer.txt",
+      "bytes": 8563,
+      "sha256": "714eaddde8bf50fdceb07b03936d81e6f83f908773f1d367e352dad503863008"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\logs_only\\attempt.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\logs_only\\attempt.json",
+      "relative": "source_outputs\\gigachat-protocols\\logs_only\\attempt.json",
+      "bytes": 598,
+      "sha256": "eaf837041a0e9aeef8b7600f51d2bdaf0a6000a21719bb68b59dd33de54e09a7"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\logs_only\\request.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\logs_only\\request.json",
+      "relative": "source_outputs\\gigachat-protocols\\logs_only\\request.json",
+      "bytes": 205150,
+      "sha256": "5678575c255a48b515c20e29525a7a80092bc57d4692204de8e2ddf5eb5ca6d3"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\logs_only\\response-headers.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\logs_only\\response-headers.json",
+      "relative": "source_outputs\\gigachat-protocols\\logs_only\\response-headers.json",
+      "bytes": 866,
+      "sha256": "bf14e1046e2bad6dd92dae5413657f57a6b22941d2e68c3bd9dc697169ea3cc0"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\logs_only\\response.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\logs_only\\response.json",
+      "relative": "source_outputs\\gigachat-protocols\\logs_only\\response.json",
+      "bytes": 9325,
+      "sha256": "e67c8c98d09d08b0c68cc2536f9583e21b3075361f02f8939488b2699246a833"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\logs_only\\tokens-count.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\logs_only\\tokens-count.json",
+      "relative": "source_outputs\\gigachat-protocols\\logs_only\\tokens-count.json",
+      "bytes": 106,
+      "sha256": "c33be0af72fc4fa32138eee2bce3f0345d9249942813ae97676722d36cb8a4d5"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\logs_plus_memory\\answer.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\logs_plus_memory\\answer.json",
+      "relative": "source_outputs\\gigachat-protocols\\logs_plus_memory\\answer.json",
+      "bytes": 6614,
+      "sha256": "851c54b83dae9ee0bd399eff0c1d5d70b9af099adcf2bfcb42f1e986cd5924d8"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\logs_plus_memory\\answer.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\logs_plus_memory\\answer.txt",
+      "relative": "source_outputs\\gigachat-protocols\\logs_plus_memory\\answer.txt",
+      "bytes": 8422,
+      "sha256": "9d6624ace48bc0ffb1b9530843673e41b8a96a3542d60fcf6637e47444c3f68d"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\logs_plus_memory\\attempt.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\logs_plus_memory\\attempt.json",
+      "relative": "source_outputs\\gigachat-protocols\\logs_plus_memory\\attempt.json",
+      "bytes": 609,
+      "sha256": "13dc725dd1d06a53766591d20f14a455c38804ddbff964d68e3d24f8141ae909"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\logs_plus_memory\\request.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\logs_plus_memory\\request.json",
+      "relative": "source_outputs\\gigachat-protocols\\logs_plus_memory\\request.json",
+      "bytes": 374603,
+      "sha256": "c037b336f45154e2b7b32659b15a98e57e7db53887c8e8e28333bc12f4f9c6fb"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\logs_plus_memory\\response-headers.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\logs_plus_memory\\response-headers.json",
+      "relative": "source_outputs\\gigachat-protocols\\logs_plus_memory\\response-headers.json",
+      "bytes": 866,
+      "sha256": "0b2dac175bf064116051ac8a43a2359aad821eeb605492691f413ee1c200010a"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\logs_plus_memory\\response.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\logs_plus_memory\\response.json",
+      "relative": "source_outputs\\gigachat-protocols\\logs_plus_memory\\response.json",
+      "bytes": 9224,
+      "sha256": "4e67bca443498417a7f3edb70d23af96de2b841710f8c4273a668892bc8e98a7"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\logs_plus_memory\\tokens-count.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\logs_plus_memory\\tokens-count.json",
+      "relative": "source_outputs\\gigachat-protocols\\logs_plus_memory\\tokens-count.json",
+      "bytes": 107,
+      "sha256": "7d325d58aca9512601048def9161af797913ee4f595780f622caff0085654984"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\readable-sources\\logs\\server-bash_history",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\readable-sources\\logs\\server-bash_history",
+      "relative": "source_outputs\\gigachat-protocols\\readable-sources\\logs\\server-bash_history",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\readable-sources\\logs\\server-demo-journal.jsonl",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\readable-sources\\logs\\server-demo-journal.jsonl",
+      "relative": "source_outputs\\gigachat-protocols\\readable-sources\\logs\\server-demo-journal.jsonl",
+      "bytes": 437,
+      "sha256": "b6413543b766127d0324228d96cc3e1989fb2390b2c1b6f18d15745c9aa5e592"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\readable-sources\\logs\\server-system-journal.jsonl",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\readable-sources\\logs\\server-system-journal.jsonl",
+      "relative": "source_outputs\\gigachat-protocols\\readable-sources\\logs\\server-system-journal.jsonl",
+      "bytes": 139299,
+      "sha256": "8fc28b4fa2ea571afcd4decea8f4df6542d340d1dd86d4c3dbf2a4700362365a"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\readable-sources\\memory\\linux-bash-window.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\readable-sources\\memory\\linux-bash-window.json",
+      "relative": "source_outputs\\gigachat-protocols\\readable-sources\\memory\\linux-bash-window.json",
+      "bytes": 2808,
+      "sha256": "e7692ee407c6a6a113aa61b4a538b9bd17f5332c718d24d10cbe7d3e95543c8a"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\readable-sources\\memory\\linux-pslist-PsList.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\readable-sources\\memory\\linux-pslist-PsList.json",
+      "relative": "source_outputs\\gigachat-protocols\\readable-sources\\memory\\linux-pslist-PsList.json",
+      "bytes": 19222,
+      "sha256": "609c4993e9d295d318090f1571a1b382a943dca276d72b0a64b773c534ac99d0"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\readable-sources\\memory\\linux-pstree-PsTree.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\readable-sources\\memory\\linux-pstree-PsTree.json",
+      "relative": "source_outputs\\gigachat-protocols\\readable-sources\\memory\\linux-pstree-PsTree.json",
+      "bytes": 8309,
+      "sha256": "043d195724e62e068c9a6de9ffb728395f40923c682fe0a202de536393689d2a"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\gigachat-protocols\\readable-sources\\memory\\linux-sockstat-Sockstat.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\gigachat-protocols\\readable-sources\\memory\\linux-sockstat-Sockstat.json",
+      "relative": "source_outputs\\gigachat-protocols\\readable-sources\\memory\\linux-sockstat-Sockstat.json",
+      "bytes": 84987,
+      "sha256": "64c0c8bb53190c784c49970bc5ceb7d12c11726a85bf9b80d3749733ff2a175f"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\logs\\server\\bash_history",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\logs\\server\\bash_history",
+      "relative": "source_outputs\\logs\\server\\bash_history",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\logs\\server\\demo-journal.jsonl",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\logs\\server\\demo-journal.jsonl",
+      "relative": "source_outputs\\logs\\server\\demo-journal.jsonl",
+      "bytes": 383,
+      "sha256": "d4ac0e85f83bd44361af75852020027ce3e647ab669fe5319f59cee484f960fd"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\logs\\server\\system-journal.jsonl",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\logs\\server\\system-journal.jsonl",
+      "relative": "source_outputs\\logs\\server\\system-journal.jsonl",
+      "bytes": 362060,
+      "sha256": "f43497c3113fbde22ab7ef1804aa252fc4445ee9db57c6e78d6d8ff6a6ea3220"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\logs\\workstation\\system-journal.jsonl",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\logs\\workstation\\system-journal.jsonl",
+      "relative": "source_outputs\\logs\\workstation\\system-journal.jsonl",
+      "bytes": 300800,
+      "sha256": "519ace7816cdf1851a5217ce2beb709504bd0f6f6414ab0af43b0b36789e79ca"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\setup-evidence\\server\\baseline.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\setup-evidence\\server\\baseline.txt",
+      "relative": "source_outputs\\setup-evidence\\server\\baseline.txt",
+      "bytes": 15743,
+      "sha256": "0465580217c93dc4346ba5deadfcf6384d26e7723bf2e062940152a25ba85844"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\setup-evidence\\server\\initial-host.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\setup-evidence\\server\\initial-host.txt",
+      "relative": "source_outputs\\setup-evidence\\server\\initial-host.txt",
+      "bytes": 1390,
+      "sha256": "34acebf73d9fa3a0fe78810b70cdbc3b64da706c04d5e73712b473197b61bcea"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\setup-evidence\\server\\setup.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\setup-evidence\\server\\setup.txt",
+      "relative": "source_outputs\\setup-evidence\\server\\setup.txt",
+      "bytes": 912,
+      "sha256": "0b8323ef326f617ea2f31433fa134bbaae7af946681a48074b69a3e148e7b1ea"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\setup-evidence\\workstation\\baseline.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\setup-evidence\\workstation\\baseline.txt",
+      "relative": "source_outputs\\setup-evidence\\workstation\\baseline.txt",
+      "bytes": 69514,
+      "sha256": "a4f809c76329dd25827a70dab43617dc2cc29535c449f46da3a2ca9200d133c3"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\setup-evidence\\workstation\\initial-host.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\setup-evidence\\workstation\\initial-host.txt",
+      "relative": "source_outputs\\setup-evidence\\workstation\\initial-host.txt",
+      "bytes": 1372,
+      "sha256": "9cdf64f9a2f6615aef8a345166ebef753e5cee98ae5f2b0c3e2c603d3491d218"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\outputs\\setup-evidence\\workstation\\setup.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_outputs\\setup-evidence\\workstation\\setup.txt",
+      "relative": "source_outputs\\setup-evidence\\workstation\\setup.txt",
+      "bytes": 922,
+      "sha256": "d1b1ec6fcc1f969afd1aaa1700ac4ce947cca30df7511278790720d6b95cf1d2"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\aborted-run-state.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\aborted-run-state.json",
+      "relative": "source_work\\aborted-run-state.json",
+      "bytes": 302,
+      "sha256": "58c6efc8368d571e2406009c1f1a3ba5a4339ace0e9d66856228de4c50a5e4d2"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\build_symbols.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\build_symbols.py",
+      "relative": "source_work\\build_symbols.py",
+      "bytes": 2684,
+      "sha256": "2e9f3d499c07089a9d1426a2c273e50bf1b0158a8614ad01deb17bcfecf4cfba"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\event.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\event.py",
+      "relative": "source_work\\event.py",
+      "bytes": 232,
+      "sha256": "ae452a98d2dcf83a6a4a8d035aeca951f4f2b43a456f41eb05112d48701a59e0"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\experiment_plan.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\experiment_plan.json",
+      "relative": "source_work\\experiment_plan.json",
+      "bytes": 4072,
+      "sha256": "0c84b89188d73ed1b770b36b989c5c6f5725481ba258e02c910d45cad55c3780"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\export_after_capture.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\export_after_capture.py",
+      "relative": "source_work\\export_after_capture.py",
+      "bytes": 2769,
+      "sha256": "719562f69d6ecd072c59642b39de8e62fd0bcdfcb8cab748a887adcffdb04c6c"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\extract_kernel.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\extract_kernel.py",
+      "relative": "source_work\\extract_kernel.py",
+      "bytes": 697,
+      "sha256": "51b46a09816a531da9d7e4b1c96631333f936e37fa969e3b05533cd8d02d05c6"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\finalize_blind_codex.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\finalize_blind_codex.py",
+      "relative": "source_work\\finalize_blind_codex.py",
+      "bytes": 11554,
+      "sha256": "def0c2d4b3e851b10418c90b2598737435ae111f599398462d55a51fdd8acd9a"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\finalize_capture.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\finalize_capture.py",
+      "relative": "source_work\\finalize_capture.py",
+      "bytes": 5019,
+      "sha256": "55b5ff32f1cc64673988e2b9d056718478d6f15930e621e26dfde76a1661d508"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\finalize_experiment.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\finalize_experiment.py",
+      "relative": "source_work\\finalize_experiment.py",
+      "bytes": 16830,
+      "sha256": "8b8a1a6f536ceeb103ed71be260a440efdb980ea3dcea35ec6f84a6c13a41834"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\fix_transport.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\fix_transport.py",
+      "relative": "source_work\\fix_transport.py",
+      "bytes": 1616,
+      "sha256": "ec787cce0ae78ee2e7714a00a20001cd0557d3d9641fc9fba0b9eccca6c389dd"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\gigachat-root.crt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\gigachat-root.crt",
+      "relative": "source_work\\gigachat-root.crt",
+      "bytes": 2088,
+      "sha256": "936a43fea6e8e525bcc0f81acd9c3d21b4fc4b9b68acea7906d698005afc6504"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\gigachat_client.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\gigachat_client.py",
+      "relative": "source_work\\gigachat_client.py",
+      "bytes": 2025,
+      "sha256": "3427e04a01b5ed049bfe021576c5750298fcca3f51cf5da40f8e5accd7bb598f"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\isf-validation.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\isf-validation.txt",
+      "relative": "source_work\\isf-validation.txt",
+      "bytes": 506,
+      "sha256": "c0b9decb73be35466cfee79736d6c0f2bc788d946ac5f21011be77dff2f7df19"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\peer.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\peer.py",
+      "relative": "source_work\\peer.py",
+      "bytes": 1415,
+      "sha256": "78577b0d9e4be14556c8c6b638cc618d5abb6da0198c1b98425347ce73a806b0"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\preflight.sh",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\preflight.sh",
+      "relative": "source_work\\preflight.sh",
+      "bytes": 765,
+      "sha256": "d6f16f4859974e8de6103a4716e64b0dc0785792923f23d81886348e05d5b7eb"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\prepare_blind_codex.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\prepare_blind_codex.py",
+      "relative": "source_work\\prepare_blind_codex.py",
+      "bytes": 1191,
+      "sha256": "b40687f3aaba56476601735be0fca16af536eddd86ce1fb7bb5214c7e0da2509"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\prepare_focused_comparison.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\prepare_focused_comparison.py",
+      "relative": "source_work\\prepare_focused_comparison.py",
+      "bytes": 4550,
+      "sha256": "225ab89fe9f9ac98e239f2b6936e74a24ef21fed292f5f49284e9ccb52c0bf81"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\prepare_gigachat.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\prepare_gigachat.py",
+      "relative": "source_work\\prepare_gigachat.py",
+      "bytes": 11022,
+      "sha256": "b3ab3354e9e5cb79ef4d0f581385de0868ad3d4202f82e123d13b9e41eb0b1e6"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\prepare_gigachat_readable.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\prepare_gigachat_readable.py",
+      "relative": "source_work\\prepare_gigachat_readable.py",
+      "bytes": 7159,
+      "sha256": "5c60da3782b5364311e8386fc7a06ea06b00095a605c39fbcfe4ad6769f9ff31"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\prepare_gigachat_schema.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\prepare_gigachat_schema.py",
+      "relative": "source_work\\prepare_gigachat_schema.py",
+      "bytes": 906,
+      "sha256": "d5fb32e56c6bac88dbd3430419c60919e2926695bac330c24544ccc0bac6dd19"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\prepare_run.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\prepare_run.py",
+      "relative": "source_work\\prepare_run.py",
+      "bytes": 4025,
+      "sha256": "434a63208855601d721abe978e6072323939fd56bc70876e9b20a1e7ef2f176b"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\run-state.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\run-state.json",
+      "relative": "source_work\\run-state.json",
+      "bytes": 1076,
+      "sha256": "a9037a80d11fe40fd6c3c139ff7e619307887464241e09fcf25d7a04d9fc1346"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\run_gigachat.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\run_gigachat.py",
+      "relative": "source_work\\run_gigachat.py",
+      "bytes": 3231,
+      "sha256": "411a74e4db4c4baa1bda7a338027563a7a5866335bc55431355c148a43673ad2"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\run_incident.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\run_incident.py",
+      "relative": "source_work\\run_incident.py",
+      "bytes": 7191,
+      "sha256": "44e2e368d8a3be774a012f77e7e6091c0f02b16e189eac46ffe1a80e12c50557"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\show-review.ps1",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\show-review.ps1",
+      "relative": "source_work\\show-review.ps1",
+      "bytes": 2728,
+      "sha256": "752c036a78befb4b9ae31a98a045c34d52218426428fc878dd02d91ca9fd814e"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\show-symbol-validation.ps1",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\show-symbol-validation.ps1",
+      "relative": "source_work\\show-symbol-validation.ps1",
+      "bytes": 1161,
+      "sha256": "5a126d0fd619c9a7ae0032bb5b0c2b820b962a3419e229407df86087f1630766"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\sshops.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\sshops.py",
+      "relative": "source_work\\sshops.py",
+      "bytes": 2515,
+      "sha256": "412c6029df4b17f925be258907867fa1aed0eb538c660f2d09288e937281de57"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\stabilize_sessions.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\stabilize_sessions.py",
+      "relative": "source_work\\stabilize_sessions.py",
+      "bytes": 1805,
+      "sha256": "818ac3caf9eba1ee41aa81f5681a0eb345cb38eebdc892a86157878786c66f09"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\symbols-ready.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\symbols-ready.json",
+      "relative": "source_work\\symbols-ready.json",
+      "bytes": 926,
+      "sha256": "a0754291323d07a5aa094577097aa961a55f22ee57f3f002ab636dd1490e9171"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\symbol_probe.sh",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\symbol_probe.sh",
+      "relative": "source_work\\symbol_probe.sh",
+      "bytes": 433,
+      "sha256": "9bea521a74b2e2304c414f3fb6d6d6ce025154135b8932538d7e319c10cb420d"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\verify_memory_artifacts.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\verify_memory_artifacts.py",
+      "relative": "source_work\\verify_memory_artifacts.py",
+      "bytes": 1277,
+      "sha256": "0767b135ecd66d766a05e004ae4172368a6ce27ef8e012a0e67c30558c51775e"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\verify_protocol_pair.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\verify_protocol_pair.py",
+      "relative": "source_work\\verify_protocol_pair.py",
+      "bytes": 2746,
+      "sha256": "b9dd9b1e30870d5dedd85120635ed41c655693d3cd80ba8f96cc2181168172f9"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\vol-help.txt",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\vol-help.txt",
+      "relative": "source_work\\vol-help.txt",
+      "bytes": 26305,
+      "sha256": "0323a0905fd9b6f911aa7f536ac1829d962f20175303c265937bace6b0498c16"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\vol.py",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\vol.py",
+      "relative": "source_work\\vol.py",
+      "bytes": 150,
+      "sha256": "a2610ad28b39dd301444e0ea04c46fb7858c8974a92df143d4663cafefc3049c"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\with-gigachat-key.ps1",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\source_work\\with-gigachat-key.ps1",
+      "relative": "source_work\\with-gigachat-key.ps1",
+      "bytes": 634,
+      "sha256": "397fefc7ab322ca91b73f8e3b6d330c215bdf4a80317a565878a05010064fe97"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\symbols\\linux\\alt-server-6.12.74.json",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\analysis_dependencies\\symbols\\linux\\alt-server-6.12.74.json",
+      "relative": "analysis_dependencies\\symbols\\linux\\alt-server-6.12.74.json",
+      "bytes": 56519623,
+      "sha256": "4b468cb911059abf4bb977d0a063e695ac04ae9bfb6ff11556d5876c2e54b20f"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\System.map",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\analysis_dependencies\\System.map",
+      "relative": "analysis_dependencies\\System.map",
+      "bytes": 7778869,
+      "sha256": "3827209c71ecc2c84a00c4b65fff2cd570c22f893b6be04a251093fd6e4bdcc0"
+    },
+    {
+      "original": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-23-02-bos23-032\\work\\dwarf2json.exe",
+      "archive": "C:\\Users\\Boris\\Documents\\Codex\\2026-11-20\\41-llm-bos23-032-23-18\\work\\archive\\S0\\analysis_dependencies\\dwarf2json.exe",
+      "relative": "analysis_dependencies\\dwarf2json.exe",
+      "bytes": 3071488,
+      "sha256": "4c994f2feef63c4bfad4da002685cf77678d278aa6dd45a9a286f1aba7d48e21"
+    }
+  ],
+  "secret_policy": "API keys and DPAPI key files remain outside the research archive."
+}

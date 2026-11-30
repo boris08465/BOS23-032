@@ -1,0 +1,9 @@
+{
+  "operation": "send",
+  "object": "/home/user/bos41-study/S3/renamed.txt",
+  "command": "cat /home/user/bos41-study/S3/renamed.txt >&9 && python3 /home/user/bos41-study/S3/event.py /home/user/bos41-study/S3/case-journal.jsonl send /home/user/bos41-study/S3/renamed.txt",
+  "concealment": false,
+  "host": "server",
+  "guest_start": "2026-11-29T18:45:34.039193372+00:00",
+  "host_start": "2026-11-29T18:45:36.558879+00:00"
+}

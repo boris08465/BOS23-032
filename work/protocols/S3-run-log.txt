@@ -1,0 +1,8 @@
+S3 action 1 create complete
+S3 action 2 rename complete
+S3 action 3 connect complete
+S3 action 4 send complete
+S3 action 5 close_connection complete
+S3 action 6 backdate complete
+S3 action 7 redact_log complete
+S3 READY FOR CAPTURE

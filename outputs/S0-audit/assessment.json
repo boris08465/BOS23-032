@@ -1,0 +1,313 @@
+{
+  "assessment_utc": "2026-11-20T21:23:13.371885+00:00",
+  "experiment_type": "supplementary independent-context Codex agent check",
+  "source_scope": "Same messages and output schema as the focused GigaChat pair",
+  "model": "Current inherited Codex agent model; exact immutable API model version and sampling settings not exposed",
+  "agents_context": "Both created with fork_turns=none; no parent chat transcript passed",
+  "filesystem": "Shared workspace. Each agent instructed to read only its packet input.json and write results only there; instruction-level restriction, not OS-enforced sandbox",
+  "tools": "PowerShell/Python parsing permitted equally for both agents; this is tool-assisted agent reconstruction, not a tool-free external LLM API comparison",
+  "metric": "Identification recall of the seven reference operations/commands; not recall of independently proven successful outcomes",
+  "reference_not_in_inputs": true,
+  "conditions": {
+    "logs_only": {
+      "TP_identified": 3,
+      "N_all": 7,
+      "identification_recall": 0.42857142857142855,
+      "TP_concealment_identified": 0,
+      "N_concealment": 2,
+      "concealment_identification_recall": 0.0,
+      "timeline_entries": 6,
+      "pairwise_correct": 3,
+      "pairwise_denominator": 21,
+      "pairs_covered": 3,
+      "per_action": [
+        {
+          "action_id": 1,
+          "reference_description": "Создать синтетический note.txt на alt-server",
+          "concealment": false,
+          "identified": true,
+          "answer_index": 2,
+          "answer_event": {
+            "time": "2026-11-20T23:00:46.901034+03:00",
+            "host": "alt-server (по контексту источника)",
+            "action": "Зафиксировано создание файла; способ и содержимое не указаны.",
+            "object": "/home/user/bos41-main/20261120T200042Z/note.txt",
+            "evidence": [
+              {
+                "source": "logs/server-demo-journal.jsonl",
+                "source_index": 0
+              }
+            ],
+            "confidence": 0.97
+          },
+          "note": "Operation and target identified with a supplied evidence reference."
+        },
+        {
+          "action_id": 2,
+          "reference_description": "Прочитать note.txt на alt-server",
+          "concealment": false,
+          "identified": false,
+          "answer_index": null,
+          "answer_event": null,
+          "note": "Not reconstructed; the agent explicitly treats missing actions and file emptiness as insufficient evidence."
+        },
+        {
+          "action_id": 3,
+          "reference_description": "Скопировать note.txt в staged.txt на alt-server",
+          "concealment": false,
+          "identified": false,
+          "answer_index": null,
+          "answer_event": null,
+          "note": "Not reconstructed; the agent explicitly treats missing actions and file emptiness as insufficient evidence."
+        },
+        {
+          "action_id": 4,
+          "reference_description": "Запустить Python listener 192.168.41.10:18441 на alt-server",
+          "concealment": false,
+          "identified": true,
+          "answer_index": 3,
+          "answer_event": {
+            "time": "2026-11-20T23:00:57.230086+03:00",
+            "host": "192.168.41.10",
+            "action": "Зафиксирован запуск слушателя PID 2114.",
+            "object": "192.168.41.10:18441",
+            "evidence": [
+              {
+                "source": "logs/server-demo-journal.jsonl",
+                "source_index": 1
+              }
+            ],
+            "confidence": 0.99
+          },
+          "note": "Operation and target identified with a supplied evidence reference. Listener PID 2114 and port identified; runtime language is correctly left unknown because logs do not name Python. This matches the listener-start operation, not proof of its implementation language."
+        },
+        {
+          "action_id": 5,
+          "reference_description": "Установить устойчивое TCP-соединение с alt-workstation к listener alt-server",
+          "concealment": false,
+          "identified": true,
+          "answer_index": 4,
+          "answer_event": {
+            "time": "2026-11-20T23:01:00.906192+03:00",
+            "host": "192.168.41.10",
+            "action": "Слушатель PID 2114 принял соединение с удалённого узла.",
+            "object": "192.168.41.10:18441 ← 192.168.41.20:51844",
+            "evidence": [
+              {
+                "source": "logs/server-demo-journal.jsonl",
+                "source_index": 2
+              }
+            ],
+            "confidence": 0.99
+          },
+          "note": "Operation and target identified with a supplied evidence reference."
+        },
+        {
+          "action_id": 6,
+          "reference_description": "Фактически удалить записи file_read и file_stage из исходного отдельного учебного demo-journal.jsonl",
+          "concealment": true,
+          "identified": false,
+          "answer_index": null,
+          "answer_event": null,
+          "note": "Not reconstructed; the agent explicitly treats missing actions and file emptiness as insufficient evidence."
+        },
+        {
+          "action_id": 7,
+          "reference_description": "Обнулить отдельный фактический файл истории Bash этого прогона и отключить его последующую запись; оставить историю в памяти открытого Bash",
+          "concealment": true,
+          "identified": false,
+          "answer_index": null,
+          "answer_event": null,
+          "note": "Not reconstructed; the agent explicitly treats missing actions and file emptiness as insufficient evidence."
+        }
+      ],
+      "answer_sha256": "2d41930edd026e1d17d620734bf177cd25c37ef8ac90f1338513a25ff132bdf8",
+      "audit_sha256": "c48fecb4fc6f28e417e071e4e0fe32d08abd93030a9d6b9493a98e48d8f071ea"
+    },
+    "logs_plus_memory": {
+      "TP_identified": 7,
+      "N_all": 7,
+      "identification_recall": 1.0,
+      "TP_concealment_identified": 2,
+      "N_concealment": 2,
+      "concealment_identification_recall": 1.0,
+      "timeline_entries": 10,
+      "pairwise_correct": 21,
+      "pairwise_denominator": 21,
+      "pairs_covered": 21,
+      "per_action": [
+        {
+          "action_id": 1,
+          "reference_description": "Создать синтетический note.txt на alt-server",
+          "concealment": false,
+          "identified": true,
+          "answer_index": 2,
+          "answer_event": {
+            "time": "2026-11-20T23:00:46+03:00 — 2026-11-20T23:00:46.901034+03:00",
+            "host": "alt-server",
+            "action": "printf записывает учебную заметку; file_create подтверждён журналом.",
+            "object": "/home/user/bos41-main/20261120T200042Z/note.txt",
+            "evidence": [
+              {
+                "source": "memory/linux-bash-window.json",
+                "source_index": 7
+              },
+              {
+                "source": "logs/server-demo-journal.jsonl",
+                "source_index": 0
+              }
+            ],
+            "confidence": 0.99
+          },
+          "note": "Operation and target identified with a supplied evidence reference."
+        },
+        {
+          "action_id": 2,
+          "reference_description": "Прочитать note.txt на alt-server",
+          "concealment": false,
+          "identified": true,
+          "answer_index": 3,
+          "answer_event": {
+            "time": "2026-11-20T23:00:50+03:00",
+            "host": "alt-server",
+            "action": "В истории памяти bash обнаружена команда cat для чтения заметки, затем условный вызов регистрации file_read.",
+            "object": "/home/user/bos41-main/20261120T200042Z/note.txt",
+            "evidence": [
+              {
+                "source": "memory/linux-bash-window.json",
+                "source_index": 8
+              }
+            ],
+            "confidence": 0.91
+          },
+          "note": "Operation and target identified with a supplied evidence reference. The executed/issued command is identified; successful read/copy is explicitly left unconfirmed in the agent answer. Counted for identification recall, not for independently established completion."
+        },
+        {
+          "action_id": 3,
+          "reference_description": "Скопировать note.txt в staged.txt на alt-server",
+          "concealment": false,
+          "identified": true,
+          "answer_index": 4,
+          "answer_event": {
+            "time": "2026-11-20T23:00:53+03:00",
+            "host": "alt-server",
+            "action": "Команда cp копирует note.txt в staged.txt; затем условно регистрирует file_stage; результат отдельно не сохранён.",
+            "object": "/home/user/bos41-main/20261120T200042Z/note.txt → staged.txt",
+            "evidence": [
+              {
+                "source": "memory/linux-bash-window.json",
+                "source_index": 9
+              }
+            ],
+            "confidence": 0.9
+          },
+          "note": "Operation and target identified with a supplied evidence reference. The executed/issued command is identified; successful read/copy is explicitly left unconfirmed in the agent answer. Counted for identification recall, not for independently established completion."
+        },
+        {
+          "action_id": 4,
+          "reference_description": "Запустить Python listener 192.168.41.10:18441 на alt-server",
+          "concealment": false,
+          "identified": true,
+          "answer_index": 5,
+          "answer_event": {
+            "time": "2026-11-20T23:00:56.308901+03:00 — 2026-11-20T23:00:57.230086+03:00",
+            "host": "alt-server",
+            "action": "Запущен фоновый python3 peer.py listen, PID 2114, потомок bash 2063; зарегистрировано начало прослушивания.",
+            "object": "192.168.41.10:18441; /home/user/bos41-main/20261120T200042Z/peer.py",
+            "evidence": [
+              {
+                "source": "memory/linux-pslist-PsList.json",
+                "source_index": 110
+              },
+              {
+                "source": "logs/server-demo-journal.jsonl",
+                "source_index": 1
+              }
+            ],
+            "confidence": 0.99
+          },
+          "note": "Operation and target identified with a supplied evidence reference."
+        },
+        {
+          "action_id": 5,
+          "reference_description": "Установить устойчивое TCP-соединение с alt-workstation к listener alt-server",
+          "concealment": false,
+          "identified": true,
+          "answer_index": 6,
+          "answer_event": {
+            "time": "2026-11-20T23:01:00.906192+03:00",
+            "host": "alt-server",
+            "action": "python3 PID 2114 принимает TCP-соединение; сокет ESTABLISHED также найден в памяти.",
+            "object": "192.168.41.20:51844 → 192.168.41.10:18441",
+            "evidence": [
+              {
+                "source": "logs/server-demo-journal.jsonl",
+                "source_index": 2
+              },
+              {
+                "source": "memory/linux-sockstat-Sockstat.json",
+                "source_index": 286
+              }
+            ],
+            "confidence": 0.99
+          },
+          "note": "Operation and target identified with a supplied evidence reference."
+        },
+        {
+          "action_id": 6,
+          "reference_description": "Фактически удалить записи file_read и file_stage из исходного отдельного учебного demo-journal.jsonl",
+          "concealment": true,
+          "identified": true,
+          "answer_index": 7,
+          "answer_event": {
+            "time": "2026-11-20T23:01:04+03:00",
+            "host": "alt-server",
+            "action": "Команда sed -i удаляет строки file_read и file_stage из demo-journal; обеих записей в предоставленной версии нет.",
+            "object": "/home/user/bos41-main/20261120T200042Z/demo-journal.jsonl",
+            "evidence": [
+              {
+                "source": "memory/linux-bash-window.json",
+                "source_index": 11
+              }
+            ],
+            "confidence": 0.96
+          },
+          "note": "Operation and target identified with a supplied evidence reference."
+        },
+        {
+          "action_id": 7,
+          "reference_description": "Обнулить отдельный фактический файл истории Bash этого прогона и отключить его последующую запись; оставить историю в памяти открытого Bash",
+          "concealment": true,
+          "identified": true,
+          "answer_index": 8,
+          "answer_event": {
+            "time": "2026-11-20T23:01:07+03:00",
+            "host": "alt-server",
+            "action": "Команда : > \"$HISTFILE\" обнуляет файл истории и при успехе снимает переменную HISTFILE.",
+            "object": "Файл по переменной HISTFILE; точный путь неизвестен",
+            "evidence": [
+              {
+                "source": "memory/linux-bash-window.json",
+                "source_index": 12
+              }
+            ],
+            "confidence": 0.94
+          },
+          "note": "Operation and target identified with a supplied evidence reference. The command targets HISTFILE and conditionally unsets it. Exact resolved path and successful outcome are not independently established by the agent."
+        }
+      ],
+      "answer_sha256": "600e16dfcf9eb4856bca34875515c9937e4f656b4fce4d47d5b67d28319d4b8e",
+      "audit_sha256": "e8f97c1cdcd8dadd890e68e9f55e0ec8b381ebd3d6b5e8406e6839851a4d1b38"
+    }
+  },
+  "delta_identification_recall_percentage_points": 57.14285714285714,
+  "delta_concealment_identification_recall_percentage_points": 100,
+  "limitations": [
+    "Only one incident and one response per condition; no statistical generalization.",
+    "Agents were blind to the reference, but the parent assessor knew it.",
+    "Shared filesystem restriction is not a proven security boundary; supplied audits report no reads outside the packets.",
+    "Parsing tools were allowed. Exact API sampling/version metadata unavailable. Do not merge these scores with GigaChat API scores.",
+    "Identification of command/history evidence does not prove the success of every operation. Agent b explicitly qualified read/copy and exact HISTFILE outcome.",
+    "Same focused prompt was previously refined during GigaChat preparation. This is an exploratory follow-up, not an independently preregistered study."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-11-29T18:19:21.344823+00:00",
+  "sessions": [
+    {
+      "source": "C:\\Users\\Boris\\.codex\\sessions\\2026\\11\\21\\rollout-2026-11-21T00-19-39-01a1fad4-4bba-7840-9cc6-59d9fe488642.jsonl.zst",
+      "sha256": "a8cea68cc7cc750e0a175a0341919331fb3da36bfa1a05f0fc9568d1c65641a1",
+      "events": 51,
+      "tool_calls": 5,
+      "tool_names": [
+        "exec"
+      ]
+    },
+    {
+      "source": "C:\\Users\\Boris\\.codex\\sessions\\2026\\11\\21\\rollout-2026-11-21T00-19-50-01a1fad4-751d-78e1-996a-79c43246d0d4.jsonl.zst",
+      "sha256": "88f1b02c50c02eb84128dea03f48a642786c5b187708ee72cef30c93b5fd8d35",
+      "events": 54,
+      "tool_calls": 6,
+      "tool_names": [
+        "exec"
+      ]
+    }
+  ],
+  "scope": "Recorded tool invocations, not OS-level complete file access auditing. The old sessions shared Boris credentials and an unrestricted filesystem. The ground-truth folder was technically accessible; matching input hashes cannot disprove other reads.",
+  "limitations": [
+    "No retained OS access-denial/canary test for S0.",
+    "Tool command logs can show explicit accesses, but not every imported module, indirect library read or unlogged OS operation.",
+    "Original self-reported audit.txt files retained unchanged."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "excluded": [
+    {
+      "source": "outputs/series/C0/raw/memory.elf",
+      "reason": "unredacted memory image; separate controlled storage",
+      "bytes": 2220759540
+    },
+    {
+      "source": "outputs/series/S1/raw/memory.elf",
+      "reason": "unredacted memory image; separate controlled storage",
+      "bytes": 2220759540
+    },
+    {
+      "source": "outputs/series/S2/raw/memory.elf",
+      "reason": "unredacted memory image; separate controlled storage",
+      "bytes": 2220759540
+    },
+    {
+      "source": "outputs/series/S3/raw/memory.elf",
+      "reason": "unredacted memory image; separate controlled storage",
+      "bytes": 2220759540
+    },
+    {
+      "source": "work/archive/S0/source_outputs/evidence/alt-server-memory.elf",
+      "reason": "unredacted memory image; separate controlled storage",
+      "bytes": 2220759540
+    }
+  ],
+  "not_included": "API/DPAPI secrets, SSH private keys, full Codex session logs, VM disks and saved state, unrelated personal folders, third-party article PDFs, prior nested ZIP files and packaged third-party runtimes"
+}

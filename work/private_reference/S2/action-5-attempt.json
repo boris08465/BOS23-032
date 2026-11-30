@@ -1,0 +1,9 @@
+{
+  "operation": "start_worker",
+  "object": "/home/user/bos41-study/S2/bundle.tar",
+  "command": "python3 /home/user/bos41-study/S2/peer.py hold /home/user/bos41-study/S2/bundle.tar /home/user/bos41-study/S2/case-journal.jsonl &",
+  "concealment": false,
+  "host": "server",
+  "guest_start": "2026-11-29T18:42:16.645744681+00:00",
+  "host_start": "2026-11-29T18:42:16.551959+00:00"
+}

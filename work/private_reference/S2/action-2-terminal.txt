@@ -1,0 +1,20 @@
+study> printf 'row-one\n' > /home/user/bos41-study/S2/ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl create /home/user/bos41-study/S2/ledger.txt; printf "\n__DONE__1 rc=%s\n" "$?"
+
+__DONE__1 rc=0
+study> printf 'row-two\n' >> /home/user/bos41-study/S2/ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl append /home/user/bos41-study/S2/ledger.txt; printf "\n__DONE__2 rc=%s\n" "$?"
+
+__DONE__2 rc=0
+study> 
+
+
+
+
+
+
+
+
+
+
+
+
+

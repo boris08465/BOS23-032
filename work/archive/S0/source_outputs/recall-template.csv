@@ -1,0 +1,3 @@
+condition,TP_all,N_all,recall_all,TP_concealment,N_concealment,recall_concealment,pairwise_order_correct,pairwise_order_total,status
+logs_only,,7,,,2,,,21,not_run
+logs_plus_memory,,7,,,2,,,21,not_run

@@ -1,0 +1,98 @@
+{
+  "events": [
+    {
+      "operation": "create",
+      "object": "/home/user/bos41-study/S3/payload.txt",
+      "time": "2026-11-29T18:45:29.352084+00:00",
+      "time_end": null,
+      "status": "command_detected",
+      "evidence_ids": [
+        "JS:1",
+        "B:1"
+      ],
+      "reason": "operation recorded in journal or command history"
+    },
+    {
+      "operation": "rename",
+      "object": "/home/user/bos41-study/S3/renamed.txt",
+      "time": "2026-11-29T18:45:30+00:00",
+      "time_end": null,
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "B:2",
+        "F:3"
+      ],
+      "reason": "command/journal correlated with independent captured state; does not prove every historical intermediate state"
+    },
+    {
+      "operation": "listen",
+      "object": "192.168.41.20:18453",
+      "time": "2026-11-29T18:45:30.748615+00:00",
+      "time_end": null,
+      "status": "command_detected",
+      "evidence_ids": [
+        "JW:1"
+      ],
+      "reason": "operation recorded in journal or command history"
+    },
+    {
+      "operation": "connect",
+      "object": "192.168.41.20:18453",
+      "time": "2026-11-29T18:45:32.540594+00:00",
+      "time_end": null,
+      "status": "command_detected",
+      "evidence_ids": [
+        "JS:2",
+        "JW:2",
+        "B:3"
+      ],
+      "reason": "operation recorded in journal or command history"
+    },
+    {
+      "operation": "send",
+      "object": "/home/user/bos41-study/S3/renamed.txt",
+      "time": "2026-11-29T18:45:34+00:00",
+      "time_end": null,
+      "status": "command_detected",
+      "evidence_ids": [
+        "B:4"
+      ],
+      "reason": "operation recorded in journal or command history"
+    },
+    {
+      "operation": "close_connection",
+      "object": "192.168.41.20:18453",
+      "time": "2026-11-29T18:45:35.686572+00:00",
+      "time_end": null,
+      "status": "command_detected",
+      "evidence_ids": [
+        "JS:3",
+        "B:5"
+      ],
+      "reason": "operation recorded in journal or command history"
+    },
+    {
+      "operation": "backdate",
+      "object": "/home/user/bos41-study/S3/renamed.txt",
+      "time": "2026-11-29T18:45:37+00:00",
+      "time_end": null,
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "B:6",
+        "F:3"
+      ],
+      "reason": "command/journal correlated with independent captured state; does not prove every historical intermediate state"
+    },
+    {
+      "operation": "redact_log",
+      "object": "/home/user/bos41-study/S3/case-journal.jsonl",
+      "time": "2026-11-29T18:45:38+00:00",
+      "time_end": null,
+      "status": "command_detected",
+      "evidence_ids": [
+        "B:7"
+      ],
+      "reason": "operation recorded in journal or command history"
+    }
+  ]
+}

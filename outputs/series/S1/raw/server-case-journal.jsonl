@@ -1,0 +1,3 @@
+{"time": "2026-11-29T18:35:31.044583+00:00", "operation": "create", "object": "/home/user/bos41-study/S1/note.txt", "pid": 2292, "result": "utility_exit_zero"}
+{"time": "2026-11-29T18:35:35.843389+00:00", "operation": "listen", "object": "192.168.41.10:18451", "pid": 2325}
+{"time": "2026-11-29T18:36:51.720938+00:00", "operation": "connect", "object": "192.168.41.10:18451", "pid": 2325}

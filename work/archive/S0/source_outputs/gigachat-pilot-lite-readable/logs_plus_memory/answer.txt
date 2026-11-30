@@ -1,0 +1,33 @@
+{
+    "timeline": [
+        {
+            "time": "2026-11-20T20:00:42+00:00",
+            "host": "alt-server",
+            "action": "command executed",
+            "object": "shopt -s histappend",
+            "evidence": [
+                {
+                    "source": "memory/linux-bash-window.json",
+                    "source_index": 2
+                }
+            ],
+            "confidence": 1
+        },
+        {
+            "time": "2026-11-20T20:00:42+00:00",
+            "host": "alt-server",
+            "action": "command executed",
+            "object": "PROMPT_COMMAND='history -a'",
+            "evidence": [
+                {
+                    "source": "memory/linux-bash-window.json",
+                    "source_index": 3
+                }
+            ],
+            "confidence": 1
+        },
+        {
+            "time": "2026-11-20T20:00:42+00:00",
+            "host": "alt-server",
+            "action": "command executed",
+            "object": "PS1='bos41:user@alt-server:\\\\w

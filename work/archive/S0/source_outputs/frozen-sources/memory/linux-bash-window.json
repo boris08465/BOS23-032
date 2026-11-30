@@ -1,0 +1,100 @@
+[
+  {
+    "Command": "tmux capture-plan -p -J -S -200 -t bos41-main-20261120T200042Z",
+    "CommandTime": "2026-11-20T20:32:47+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "tmux capture-pane -p -J -S -200 -t bos41-main-20261120T200042Z",
+    "CommandTime": "2026-11-20T20:32:55+00:00",
+    "PID": 1301,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "shopt -s histappend",
+    "CommandTime": "2026-11-20T20:00:42+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "PROMPT_COMMAND='history -a'",
+    "CommandTime": "2026-11-20T20:00:42+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "PS1='bos41:user@alt-server:\\w\\$ '",
+    "CommandTime": "2026-11-20T20:00:42+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "printf 'BOS41 dedicated teaching shell; UTC '; date -u --iso-8601=ns",
+    "CommandTime": "2026-11-20T20:00:42+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "cd \"$BOS41_DIR\"",
+    "CommandTime": "2026-11-20T20:00:42+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "printf \"BOS41 synthetic teaching note\\n\" > \"$BOS41_DIR/note.txt\" && python3 \"$BOS41_DIR/event.py\" \"$BOS41_DIR/demo-journal.jsonl\" file_create \"$BOS41_DIR/note.txt\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-20T20:00:46+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "cat \"$BOS41_DIR/note.txt\" && python3 \"$BOS41_DIR/event.py\" \"$BOS41_DIR/demo-journal.jsonl\" file_read \"$BOS41_DIR/note.txt\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-20T20:00:50+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "cp \"$BOS41_DIR/note.txt\" \"$BOS41_DIR/staged.txt\" && python3 \"$BOS41_DIR/event.py\" \"$BOS41_DIR/demo-journal.jsonl\" file_stage \"$BOS41_DIR/staged.txt\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-20T20:00:53+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "python3 \"$BOS41_DIR/peer.py\" listen \"$BOS41_DIR/demo-journal.jsonl\" & BOS41_PID=$!; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-20T20:00:57+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "sed -i '/\"event\":\"file_read\"/d; /\"event\":\"file_stage\"/d' \"$BOS41_DIR/demo-journal.jsonl\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-20T20:01:04+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": ": > \"$HISTFILE\" && unset HISTFILE; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-20T20:01:07+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  },
+  {
+    "Command": "printf \"\\nREADY FOR MEMORY CAPTURE\\n\"; printf \"\\n__BOS41_COMPLETE__ rc=%s\\n\" \"$?\"",
+    "CommandTime": "2026-11-20T20:01:11+00:00",
+    "PID": 2063,
+    "Process": "bash",
+    "__children": []
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "run": {
+    "runid": "20261120T195210Z",
+    "session": "bos41-main-20261120T195210Z",
+    "remote": "/home/user/bos41-main/20261120T195210Z",
+    "phase": "running",
+    "capture_vm": "alt-server",
+    "capture_count": 0,
+    "session_persistence": "transient systemd units as user; survives SSH control logout"
+  },
+  "classification": "aborted pilot before first successful incident action",
+  "reason": "screen stuff expanded variables and escape sequences; attempt to write /note.txt denied; no intended incident file created; buffer transport validated afterward",
+  "exclude_from_model": true
+}

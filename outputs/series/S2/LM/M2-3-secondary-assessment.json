@@ -1,0 +1,283 @@
+{
+  "n": 7,
+  "tp": 6,
+  "fp": 2,
+  "recall": 0.8571428571428571,
+  "hide_recall": 0.5,
+  "other_recall": 1.0,
+  "precision": 0.75,
+  "claimed_confirmed_n": 6,
+  "unsupported_confirmation_n": 2,
+  "confirmed_n": 4,
+  "confirmed_recall": 0.5714285714285714,
+  "confirmed_hide_recall": 0.5,
+  "order_correct_pairs": 15,
+  "order_covered_pairs": 15,
+  "order_accuracy": 1.0,
+  "order_coverage": 0.7142857142857143,
+  "point_time_n": 6,
+  "point_time_coverage": 0.8571428571428571,
+  "point_time_median_abs_error_seconds": 0.17297136783599854,
+  "interval_time_n": 0,
+  "interval_endpoint_mae_seconds": null,
+  "matched": [
+    {
+      "answer_index": 0,
+      "event": {
+        "operation": "create",
+        "object": "/home/user/bos41-study/S2/ledger.txt",
+        "time": "2026-11-29T18:42:10.427490+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JS:1",
+          "H:5",
+          "B:1"
+        ],
+        "reason": "Matched create operation in journal, history, and bash records"
+      },
+      "truth": {
+        "operation": "create",
+        "object": "/home/user/bos41-study/S2/ledger.txt",
+        "command": "printf 'row-one\\n' > /home/user/bos41-study/S2/ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl create /home/user/bos41-study/S2/ledger.txt",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:42:10.338748631+00:00",
+        "host_start": "2026-11-29T18:42:10.243386+00:00",
+        "guest_end": "2026-11-29T18:42:10.869688514+00:00",
+        "host_end": "2026-11-29T18:42:10.776205+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": true
+    },
+    {
+      "answer_index": 1,
+      "event": {
+        "operation": "append",
+        "object": "/home/user/bos41-study/S2/ledger.txt",
+        "time": "2026-11-29T18:42:12.012023+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JS:2",
+          "H:6",
+          "B:2"
+        ],
+        "reason": "Append operation confirmed across multiple sources"
+      },
+      "truth": {
+        "operation": "append",
+        "object": "/home/user/bos41-study/S2/ledger.txt",
+        "command": "printf 'row-two\\n' >> /home/user/bos41-study/S2/ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl append /home/user/bos41-study/S2/ledger.txt",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:42:11.924703129+00:00",
+        "host_start": "2026-11-29T18:42:11.830751+00:00",
+        "guest_end": "2026-11-29T18:42:12.459558870+00:00",
+        "host_end": "2026-11-29T18:42:12.365497+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": true
+    },
+    {
+      "answer_index": 2,
+      "event": {
+        "operation": "archive",
+        "object": "/home/user/bos41-study/S2/bundle.tar",
+        "time": "2026-11-29T18:42:13.619279+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JS:3",
+          "H:8",
+          "B:3"
+        ],
+        "reason": "Archive creation recorded in journal, history, and bash logs"
+      },
+      "truth": {
+        "operation": "archive",
+        "object": "/home/user/bos41-study/S2/bundle.tar",
+        "command": "tar -cf /home/user/bos41-study/S2/bundle.tar -C /home/user/bos41-study/S2 ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl archive /home/user/bos41-study/S2/bundle.tar",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:42:13.517149200+00:00",
+        "host_start": "2026-11-29T18:42:13.420441+00:00",
+        "guest_end": "2026-11-29T18:42:14.059838379+00:00",
+        "host_end": "2026-11-29T18:42:13.964163+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": false
+    },
+    {
+      "answer_index": 3,
+      "event": {
+        "operation": "connect",
+        "object": "192.168.41.20:18452",
+        "time": "2026-11-29T18:42:15.211532+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JS:4",
+          "H:7",
+          "B:4"
+        ],
+        "reason": "Connect operation matched in server-side journal, history, and bash logs"
+      },
+      "truth": {
+        "operation": "connect",
+        "object": "192.168.41.20:18452",
+        "command": "python3 /home/user/bos41-study/S2/peer.py once 192.168.41.20 18452 /home/user/bos41-study/S2/case-journal.jsonl",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:42:15.119121263+00:00",
+        "host_start": "2026-11-29T18:42:15.019647+00:00",
+        "guest_end": "2026-11-29T18:42:15.591424786+00:00",
+        "host_end": "2026-11-29T18:42:15.494425+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": false
+    },
+    {
+      "answer_index": 6,
+      "event": {
+        "operation": "start_worker",
+        "object": "/home/user/bos41-study/S2/bundle.tar",
+        "time": "2026-11-29T18:42:16.741958+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JS:5",
+          "H:8",
+          "B:5"
+        ],
+        "reason": "Worker start confirmed in journal, history, and bash logs"
+      },
+      "truth": {
+        "operation": "start_worker",
+        "object": "/home/user/bos41-study/S2/bundle.tar",
+        "command": "python3 /home/user/bos41-study/S2/peer.py hold /home/user/bos41-study/S2/bundle.tar /home/user/bos41-study/S2/case-journal.jsonl &",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:42:16.645744681+00:00",
+        "host_start": "2026-11-29T18:42:16.551959+00:00",
+        "guest_end": "2026-11-29T18:42:17.131397731+00:00",
+        "host_end": "2026-11-29T18:42:17.036921+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": true
+    },
+    {
+      "answer_index": 7,
+      "event": {
+        "operation": "delete",
+        "object": "/home/user/bos41-study/S2/bundle.tar",
+        "time": "2026-11-29T18:42:18+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "B:6"
+        ],
+        "reason": "Delete command executed as per bash log"
+      },
+      "truth": {
+        "operation": "delete",
+        "object": "/home/user/bos41-study/S2/bundle.tar",
+        "command": "rm /home/user/bos41-study/S2/bundle.tar",
+        "concealment": true,
+        "host": "server",
+        "guest_start": "2026-11-29T18:42:18.184913657+00:00",
+        "host_start": "2026-11-29T18:42:18.090028+00:00",
+        "guest_end": "2026-11-29T18:42:18.722976673+00:00",
+        "host_end": "2026-11-29T18:42:18.621216+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": true
+    }
+  ],
+  "false_reconstructions": [
+    {
+      "index": 5,
+      "event": {
+        "operation": "receive",
+        "object": "192.168.41.20:18452",
+        "time": "2026-11-29T18:42:15.130768+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JW:2"
+        ],
+        "reason": "Data reception logged on workstation"
+      },
+      "reason": "unmatched_operation_or_object"
+    },
+    {
+      "index": 8,
+      "event": {
+        "operation": "redact_log",
+        "object": "/home/user/bos41-study/S2/case-history",
+        "time": "2026-11-29T18:42:19+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "H:9",
+          "B:7"
+        ],
+        "reason": "Log redaction via sed command confirmed in both history and bash logs"
+      },
+      "reason": "unmatched_operation_or_object"
+    }
+  ],
+  "duplicates": [
+    {
+      "index": 4,
+      "event": {
+        "operation": "connect",
+        "object": "192.168.41.20:18452",
+        "time": "2026-11-29T18:42:15.130689+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JW:1"
+        ],
+        "reason": "Workstation connect operation documented"
+      }
+    }
+  ],
+  "abstained": [],
+  "point_time_details": [
+    {
+      "truth_index": 0,
+      "absolute_error_seconds": 0.1767280101776123
+    },
+    {
+      "truth_index": 1,
+      "absolute_error_seconds": 0.18010759353637695
+    },
+    {
+      "truth_index": 2,
+      "absolute_error_seconds": 0.16921472549438477
+    },
+    {
+      "truth_index": 3,
+      "absolute_error_seconds": 0.14374041557312012
+    },
+    {
+      "truth_index": 4,
+      "absolute_error_seconds": 0.14661264419555664
+    },
+    {
+      "truth_index": 5,
+      "absolute_error_seconds": 0.45394444465637207
+    }
+  ],
+  "interval_time_details": [],
+  "case": "S2",
+  "source": "LM",
+  "method": "M2",
+  "rep": 3,
+  "technical_failure": null,
+  "analysis": "exploratory_post_hoc_lossless_array_wrapping"
+}

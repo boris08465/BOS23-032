@@ -1,0 +1,13 @@
+alt-server
+2026-11-20T20:01:11,135186824+00:00
+bos41-main-20261120T200042Z: 1 windows (created Fri Nov 20 23:00:42 2026) (attached)
+   2062       1 Fri Nov 20 23:00:41 2026 /bin/tmux new-session -d -s bos41-main-20261120T200042Z bash --noprofile --rcfile /home/user/bos41-main/20261120T200042Z/bashrc -i
+   2063    2062 Fri Nov 20 23:00:41 2026 bash --noprofile --rcfile /home/user/bos41-main/20261120T200042Z/bashrc -i
+   2114    2063 Fri Nov 20 23:00:56 2026 python3 /home/user/bos41-main/20261120T200042Z/peer.py listen /home/user/bos41-main/20261120T200042Z/demo-journal.jsonl
+0      0      192.168.41.10:22    192.168.41.20:57012                                  
+0      0      192.168.41.10:18441 192.168.41.20:51844 users:(("python3",pid=2114,fd=4))
+0      0          10.0.2.15:22         10.0.2.2:56544                                  
+0      0          10.0.2.15:22         10.0.2.2:56543                                  
+0      0          10.0.2.15:22         10.0.2.2:58940                                  
+/home/user/bos41-main/20261120T200042Z/demo-journal.jsonl size=383 inode=393284 mtime=2026-11-20 23:01:04.367444558 +0300
+/home/user/bos41-main/20261120T200042Z/bash_history size=0 inode=393281 mtime=2026-11-20 23:01:07.871529226 +0300

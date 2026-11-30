@@ -1,0 +1,9 @@
+{
+  "operation": "delete",
+  "object": "/home/user/bos41-study/S2/bundle.tar",
+  "command": "rm /home/user/bos41-study/S2/bundle.tar",
+  "concealment": true,
+  "host": "server",
+  "guest_start": "2026-11-29T18:42:18.184913657+00:00",
+  "host_start": "2026-11-29T18:42:18.090028+00:00"
+}

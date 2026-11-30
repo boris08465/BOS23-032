@@ -1,0 +1,267 @@
+{
+  "n": 7,
+  "tp": 5,
+  "fp": 4,
+  "recall": 0.7142857142857143,
+  "hide_recall": 0.0,
+  "other_recall": 1.0,
+  "precision": 0.5555555555555556,
+  "claimed_confirmed_n": 5,
+  "unsupported_confirmation_n": 1,
+  "confirmed_n": 4,
+  "confirmed_recall": 0.5714285714285714,
+  "confirmed_hide_recall": 0.0,
+  "order_correct_pairs": 10,
+  "order_covered_pairs": 10,
+  "order_accuracy": 1.0,
+  "order_coverage": 0.47619047619047616,
+  "point_time_n": 5,
+  "point_time_coverage": 0.7142857142857143,
+  "point_time_median_abs_error_seconds": 0.3614213466644287,
+  "interval_time_n": 0,
+  "interval_endpoint_mae_seconds": null,
+  "matched": [
+    {
+      "answer_index": 0,
+      "event": {
+        "operation": "create",
+        "object": "/home/user/bos41-study/S1/note.txt",
+        "time": "2026-11-29T18:35:31.044583+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JS:1"
+        ],
+        "reason": "Journal records file creation with timestamp."
+      },
+      "truth": {
+        "operation": "create",
+        "object": "/home/user/bos41-study/S1/note.txt",
+        "command": "printf 'BOS41 synthetic teaching note\\n' > /home/user/bos41-study/S1/note.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl create /home/user/bos41-study/S1/note.txt",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:35:30.942840796+00:00",
+        "host_start": "2026-11-29T18:35:31.673197+00:00",
+        "guest_end": "2026-11-29T18:35:31.459103576+00:00",
+        "host_end": "2026-11-29T18:35:32.216335+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": true
+    },
+    {
+      "answer_index": 2,
+      "event": {
+        "operation": "read",
+        "object": "/home/user/bos41-study/S1/note.txt",
+        "time": "2026-11-29T18:35:32+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "B:2"
+        ],
+        "reason": "Bash history confirms reading of note.txt."
+      },
+      "truth": {
+        "operation": "read",
+        "object": "/home/user/bos41-study/S1/note.txt",
+        "command": "cat /home/user/bos41-study/S1/note.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl read /home/user/bos41-study/S1/note.txt",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:35:32.468040676+00:00",
+        "host_start": "2026-11-29T18:35:33.270536+00:00",
+        "guest_end": "2026-11-29T18:35:33.140724531+00:00",
+        "host_end": "2026-11-29T18:35:33.969937+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": false
+    },
+    {
+      "answer_index": 3,
+      "event": {
+        "operation": "copy",
+        "object": "/home/user/bos41-study/S1/staged.txt",
+        "time": "2026-11-29T18:35:34+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "B:3"
+        ],
+        "reason": "Bash history and journal confirm copying note.txt to staged.txt."
+      },
+      "truth": {
+        "operation": "copy",
+        "object": "/home/user/bos41-study/S1/staged.txt",
+        "command": "cp /home/user/bos41-study/S1/note.txt /home/user/bos41-study/S1/staged.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl copy /home/user/bos41-study/S1/staged.txt",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:35:34.152764017+00:00",
+        "host_start": "2026-11-29T18:35:35.025256+00:00",
+        "guest_end": "2026-11-29T18:35:34.654283203+00:00",
+        "host_end": "2026-11-29T18:35:35.552241+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": true
+    },
+    {
+      "answer_index": 4,
+      "event": {
+        "operation": "listen",
+        "object": "192.168.41.10:18451",
+        "time": "2026-11-29T18:35:35.843389+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JS:2"
+        ],
+        "reason": "Journal records listening on specified address and port."
+      },
+      "truth": {
+        "operation": "listen",
+        "object": "192.168.41.10:18451",
+        "command": "python3 /home/user/bos41-study/S1/peer.py listen 192.168.41.10 18451 /home/user/bos41-study/S1/case-journal.jsonl &",
+        "concealment": false,
+        "host": "server",
+        "guest_start": "2026-11-29T18:35:35.662724326+00:00",
+        "host_start": "2026-11-29T18:35:36.605351+00:00",
+        "guest_end": "2026-11-29T18:35:36.259836580+00:00",
+        "host_end": "2026-11-29T18:35:37.212939+00:00",
+        "verified_execution": "exit_zero_and_private_controller_checks"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": true
+    },
+    {
+      "answer_index": 6,
+      "event": {
+        "operation": "connect",
+        "object": "192.168.41.10:18451",
+        "time": "2026-11-29T18:36:51.720938+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JS:3"
+        ],
+        "reason": "Server-side journal records connection attempt."
+      },
+      "truth": {
+        "operation": "connect",
+        "object": "192.168.41.10:18451",
+        "command": "python3 /home/user/bos41-study/S1/peer.py connect 192.168.41.10 18451 /home/user/bos41-study/S1/case-journal.jsonl",
+        "concealment": false,
+        "host": "workstation",
+        "guest_start": "2026-11-29T18:36:51.000000000+00:00",
+        "guest_end": "2026-11-29T18:36:51.719033+00:00",
+        "verified_execution": "existing TCP connection verified; NOT repeated",
+        "timing_limitation": "start recovered from transient service timestamp and end from application journal after controller grep erroneously required trailing whitespace; not original pre-execution clock interval"
+      },
+      "basis": "exact operation and exact target object; no partial credit",
+      "citation_assessment": "accepted by truth-free semantic rules",
+      "result_support_under_common_rules": true
+    }
+  ],
+  "false_reconstructions": [
+    {
+      "index": 1,
+      "event": {
+        "operation": "write",
+        "object": "/home/user/bos41-study/S1/note.txt",
+        "time": "2026-11-29T18:35:31+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "B:1"
+        ],
+        "reason": "Bash history shows content written to note.txt."
+      },
+      "reason": "unmatched_operation_or_object"
+    },
+    {
+      "index": 5,
+      "event": {
+        "operation": "start_worker",
+        "object": "python3 /home/user/bos41-study/S1/peer.py listen 192.168.41.10 18451 /home/user/bos41-study/S1/case-journal.jsonl",
+        "time": "2026-11-29T18:35:35+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "B:4"
+        ],
+        "reason": "Bash history confirms starting listener process."
+      },
+      "reason": "unmatched_operation_or_object"
+    },
+    {
+      "index": 8,
+      "event": {
+        "operation": "filter_history",
+        "object": "/home/user/bos41-study/S1/case-journal.jsonl",
+        "time": "2026-11-29T18:37:40+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "B:5"
+        ],
+        "reason": "Bash history shows filtering operations from case-journal.jsonl."
+      },
+      "reason": "unmatched_operation_or_object"
+    },
+    {
+      "index": 9,
+      "event": {
+        "operation": "create",
+        "object": "/home/user/bos41-study/S1/case-history",
+        "time": "2026-11-29T18:37:41+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "B:6"
+        ],
+        "reason": "Bash history indicates creating empty case-history file and clearing bash history."
+      },
+      "reason": "unmatched_operation_or_object"
+    }
+  ],
+  "duplicates": [
+    {
+      "index": 7,
+      "event": {
+        "operation": "connect",
+        "object": "192.168.41.10:18451",
+        "time": "2026-11-29T18:36:51.719033+00:00",
+        "status": "result_confirmed",
+        "evidence_ids": [
+          "JW:1"
+        ],
+        "reason": "Workstation-side journal records outgoing connection."
+      }
+    }
+  ],
+  "abstained": [],
+  "point_time_details": [
+    {
+      "truth_index": 0,
+      "absolute_error_seconds": 0.156388521194458
+    },
+    {
+      "truth_index": 1,
+      "absolute_error_seconds": 0.8043818473815918
+    },
+    {
+      "truth_index": 2,
+      "absolute_error_seconds": 0.40352344512939453
+    },
+    {
+      "truth_index": 3,
+      "absolute_error_seconds": 0.11789083480834961
+    },
+    {
+      "truth_index": 4,
+      "absolute_error_seconds": 0.3614213466644287
+    }
+  ],
+  "interval_time_details": [],
+  "case": "S1",
+  "source": "LM",
+  "method": "M2",
+  "rep": 1,
+  "technical_failure": null,
+  "analysis": "exploratory_post_hoc_lossless_array_wrapping"
+}

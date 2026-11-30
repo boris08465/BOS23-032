@@ -1,0 +1,147 @@
+{
+  "case": "S2",
+  "base": "/home/user/bos41-study/S2",
+  "port": 18452,
+  "peer": "192.168.41.20:18452",
+  "history_path": "/home/user/bos41-study/S2/case-history",
+  "log_path": "/home/user/bos41-study/S2/case-journal.jsonl",
+  "actions": [
+    {
+      "operation": "create",
+      "object": "/home/user/bos41-study/S2/ledger.txt",
+      "command": "printf 'row-one\\n' > /home/user/bos41-study/S2/ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl create /home/user/bos41-study/S2/ledger.txt",
+      "concealment": false,
+      "host": "server"
+    },
+    {
+      "operation": "append",
+      "object": "/home/user/bos41-study/S2/ledger.txt",
+      "command": "printf 'row-two\\n' >> /home/user/bos41-study/S2/ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl append /home/user/bos41-study/S2/ledger.txt",
+      "concealment": false,
+      "host": "server"
+    },
+    {
+      "operation": "archive",
+      "object": "/home/user/bos41-study/S2/bundle.tar",
+      "command": "tar -cf /home/user/bos41-study/S2/bundle.tar -C /home/user/bos41-study/S2 ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl archive /home/user/bos41-study/S2/bundle.tar",
+      "concealment": false,
+      "host": "server"
+    },
+    {
+      "operation": "connect",
+      "object": "192.168.41.20:18452",
+      "command": "python3 /home/user/bos41-study/S2/peer.py once 192.168.41.20 18452 /home/user/bos41-study/S2/case-journal.jsonl",
+      "concealment": false,
+      "host": "server"
+    },
+    {
+      "operation": "start_worker",
+      "object": "/home/user/bos41-study/S2/bundle.tar",
+      "command": "python3 /home/user/bos41-study/S2/peer.py hold /home/user/bos41-study/S2/bundle.tar /home/user/bos41-study/S2/case-journal.jsonl &",
+      "concealment": false,
+      "host": "server"
+    },
+    {
+      "operation": "delete",
+      "object": "/home/user/bos41-study/S2/bundle.tar",
+      "command": "rm /home/user/bos41-study/S2/bundle.tar",
+      "concealment": true,
+      "host": "server"
+    },
+    {
+      "operation": "filter_history",
+      "object": "/home/user/bos41-study/S2/case-history",
+      "command": "sed -i '/^tar /d; /^rm /d' /home/user/bos41-study/S2/case-history",
+      "concealment": true,
+      "host": "server"
+    }
+  ],
+  "order": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      5,
+      6
+    ]
+  ],
+  "prepared_utc": "2026-11-29T18:34:47.519024+00:00",
+  "scope": "seven main operations only; setup, helper logging, protocol handshake, Bash job-control and acquisition observations excluded"
+}

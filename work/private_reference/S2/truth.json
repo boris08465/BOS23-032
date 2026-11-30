@@ -1,0 +1,86 @@
+[
+  {
+    "operation": "create",
+    "object": "/home/user/bos41-study/S2/ledger.txt",
+    "command": "printf 'row-one\\n' > /home/user/bos41-study/S2/ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl create /home/user/bos41-study/S2/ledger.txt",
+    "concealment": false,
+    "host": "server",
+    "guest_start": "2026-11-29T18:42:10.338748631+00:00",
+    "host_start": "2026-11-29T18:42:10.243386+00:00",
+    "guest_end": "2026-11-29T18:42:10.869688514+00:00",
+    "host_end": "2026-11-29T18:42:10.776205+00:00",
+    "verified_execution": "exit_zero_and_private_controller_checks"
+  },
+  {
+    "operation": "append",
+    "object": "/home/user/bos41-study/S2/ledger.txt",
+    "command": "printf 'row-two\\n' >> /home/user/bos41-study/S2/ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl append /home/user/bos41-study/S2/ledger.txt",
+    "concealment": false,
+    "host": "server",
+    "guest_start": "2026-11-29T18:42:11.924703129+00:00",
+    "host_start": "2026-11-29T18:42:11.830751+00:00",
+    "guest_end": "2026-11-29T18:42:12.459558870+00:00",
+    "host_end": "2026-11-29T18:42:12.365497+00:00",
+    "verified_execution": "exit_zero_and_private_controller_checks"
+  },
+  {
+    "operation": "archive",
+    "object": "/home/user/bos41-study/S2/bundle.tar",
+    "command": "tar -cf /home/user/bos41-study/S2/bundle.tar -C /home/user/bos41-study/S2 ledger.txt && python3 /home/user/bos41-study/S2/event.py /home/user/bos41-study/S2/case-journal.jsonl archive /home/user/bos41-study/S2/bundle.tar",
+    "concealment": false,
+    "host": "server",
+    "guest_start": "2026-11-29T18:42:13.517149200+00:00",
+    "host_start": "2026-11-29T18:42:13.420441+00:00",
+    "guest_end": "2026-11-29T18:42:14.059838379+00:00",
+    "host_end": "2026-11-29T18:42:13.964163+00:00",
+    "verified_execution": "exit_zero_and_private_controller_checks"
+  },
+  {
+    "operation": "connect",
+    "object": "192.168.41.20:18452",
+    "command": "python3 /home/user/bos41-study/S2/peer.py once 192.168.41.20 18452 /home/user/bos41-study/S2/case-journal.jsonl",
+    "concealment": false,
+    "host": "server",
+    "guest_start": "2026-11-29T18:42:15.119121263+00:00",
+    "host_start": "2026-11-29T18:42:15.019647+00:00",
+    "guest_end": "2026-11-29T18:42:15.591424786+00:00",
+    "host_end": "2026-11-29T18:42:15.494425+00:00",
+    "verified_execution": "exit_zero_and_private_controller_checks"
+  },
+  {
+    "operation": "start_worker",
+    "object": "/home/user/bos41-study/S2/bundle.tar",
+    "command": "python3 /home/user/bos41-study/S2/peer.py hold /home/user/bos41-study/S2/bundle.tar /home/user/bos41-study/S2/case-journal.jsonl &",
+    "concealment": false,
+    "host": "server",
+    "guest_start": "2026-11-29T18:42:16.645744681+00:00",
+    "host_start": "2026-11-29T18:42:16.551959+00:00",
+    "guest_end": "2026-11-29T18:42:17.131397731+00:00",
+    "host_end": "2026-11-29T18:42:17.036921+00:00",
+    "verified_execution": "exit_zero_and_private_controller_checks"
+  },
+  {
+    "operation": "delete",
+    "object": "/home/user/bos41-study/S2/bundle.tar",
+    "command": "rm /home/user/bos41-study/S2/bundle.tar",
+    "concealment": true,
+    "host": "server",
+    "guest_start": "2026-11-29T18:42:18.184913657+00:00",
+    "host_start": "2026-11-29T18:42:18.090028+00:00",
+    "guest_end": "2026-11-29T18:42:18.722976673+00:00",
+    "host_end": "2026-11-29T18:42:18.621216+00:00",
+    "verified_execution": "exit_zero_and_private_controller_checks"
+  },
+  {
+    "operation": "filter_history",
+    "object": "/home/user/bos41-study/S2/case-history",
+    "command": "sed -i '/^tar /d; /^rm /d' /home/user/bos41-study/S2/case-history",
+    "concealment": true,
+    "host": "server",
+    "guest_start": "2026-11-29T18:42:19.771466950+00:00",
+    "host_start": "2026-11-29T18:42:19.677109+00:00",
+    "guest_end": "2026-11-29T18:42:20.256682776+00:00",
+    "host_end": "2026-11-29T18:42:20.155805+00:00",
+    "verified_execution": "exit_zero_and_private_controller_checks"
+  }
+]

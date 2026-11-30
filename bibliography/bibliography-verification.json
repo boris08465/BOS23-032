@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "source": "NIST SP 800-86",
+    "url": "https://csrc.nist.gov/pubs/sp/800/86/final",
+    "basis": "Official publication page: authors, year, DOI and scope verified"
+  },
+  {
+    "id": 2,
+    "source": "RFC 3227",
+    "url": "https://www.rfc-editor.org/info/rfc3227/",
+    "basis": "Official RFC text and publication metadata verified"
+  },
+  {
+    "id": 3,
+    "source": "ForenSiX",
+    "url": "https://ieeexplore.ieee.org/document/11036790/",
+    "basis": "IEEE indexed publisher record and current Crossref metadata: 39(5),74–80,2025"
+  },
+  {
+    "id": 4,
+    "source": "Studiawan et al.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2666281725001222",
+    "basis": "Publisher record, authors university copy and Crossref; volume54 supplement,301982"
+  },
+  {
+    "id": 5,
+    "source": "Loumachi et al.",
+    "url": "https://www.mdpi.com/2073-431X/14/2/67",
+    "basis": "Publisher article and Crossref;14(2),67,2025"
+  },
+  {
+    "id": 6,
+    "source": "Уймин А. Г.",
+    "url": "https://media-publisher.ru/wp-content/uploads/3-12-2022.pdf",
+    "basis": "Original publisher PDF,17–22; Crossref institutional-author anomaly resolved using original PDF"
+  },
+  {
+    "id": 7,
+    "source": "Греков В. С.",
+    "url": "https://www.uralolimp.website/prof/ru/article/view/36",
+    "basis": "Official page and original PDF download/36/38; printed63–76; volume2 issue006"
+  },
+  {
+    "id": 8,
+    "source": "MITRE T1070",
+    "url": "https://attack.mitre.org/techniques/T1070/",
+    "basis": "Official ATT&CK page and listed subtechniques verified"
+  },
+  {
+    "id": 9,
+    "source": "Bash Reference Manual",
+    "url": "https://www.gnu.org/software/bash/manual/bash.html",
+    "basis": "Official indexed text verified for HISTFILE and history; live fetching in this audit timed out or returned403, source not treated as absent"
+  },
+  {
+    "id": 10,
+    "source": "unlink(2)",
+    "url": "https://man7.org/linux/man-pages/man2/unlink.2.html",
+    "basis": "Linux man-pages original text: last link and last open descriptor verified"
+  },
+  {
+    "id": 11,
+    "source": "Volatility3",
+    "url": "https://volatility3.readthedocs.io/en/stable/symbol-tables.html",
+    "basis": "Official2.28.2 documentation; exact Linux banner matching"
+  },
+  {
+    "id": 12,
+    "source": "GigaChat2Pro",
+    "url": "https://developers.sber.ru/docs/ru/gigachat/models/gigachat-2-pro",
+    "basis": "Official model page; documented128000-token context"
+  }
+]

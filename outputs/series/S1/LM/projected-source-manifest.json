@@ -1,0 +1,58 @@
+[
+  {
+    "logical_source": "server-case-journal.jsonl",
+    "file": "LM\\projected_sources\\server-case-journal.jsonl",
+    "encoding": "UTF-8 JSON array; even when logical source retains original .jsonl/history name",
+    "sha256": "db95050e5adeff750f5aaed3c994c9c9ae3360c6c87894a8ed1af72acfffea37",
+    "original_raw_row": "_raw_index field (history also has _raw_line)"
+  },
+  {
+    "logical_source": "workstation-case-journal.jsonl",
+    "file": "LM\\projected_sources\\workstation-case-journal.jsonl",
+    "encoding": "UTF-8 JSON array; even when logical source retains original .jsonl/history name",
+    "sha256": "dc617df181d57726fe9b72c04796ac6c64532eb3084221e2ad894218c1505879",
+    "original_raw_row": "_raw_index field (history also has _raw_line)"
+  },
+  {
+    "logical_source": "server-case-history",
+    "file": "LM\\projected_sources\\server-case-history",
+    "encoding": "UTF-8 JSON array; even when logical source retains original .jsonl/history name",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "original_raw_row": "_raw_index field (history also has _raw_line)"
+  },
+  {
+    "logical_source": "filesystem-observation-journal.json",
+    "file": "LM\\projected_sources\\filesystem-observation-journal.json",
+    "encoding": "UTF-8 JSON array; even when logical source retains original .jsonl/history name",
+    "sha256": "955eea5d3c8a370fbcb019521f9d7563e95329da877c9c67c008e3a4d513669f",
+    "original_raw_row": "_raw_index field (history also has _raw_line)"
+  },
+  {
+    "logical_source": "projected-linux.bash.Bash.json",
+    "file": "LM\\projected_sources\\projected-linux.bash.Bash.json",
+    "encoding": "UTF-8 JSON array; even when logical source retains original .jsonl/history name",
+    "sha256": "ec3219e1011d2c0f99a3dc25d42df3d3bdaaaad3358cf36cdfa143b59b174353",
+    "original_raw_row": "_raw_index field (history also has _raw_line)"
+  },
+  {
+    "logical_source": "projected-linux.pslist.PsList.json",
+    "file": "LM\\projected_sources\\projected-linux.pslist.PsList.json",
+    "encoding": "UTF-8 JSON array; even when logical source retains original .jsonl/history name",
+    "sha256": "411bd7434aee350ef14fc42f2f5079faf1e14a736a9a2636e45fb503971d52e3",
+    "original_raw_row": "_raw_index field (history also has _raw_line)"
+  },
+  {
+    "logical_source": "projected-linux.sockstat.Sockstat.json",
+    "file": "LM\\projected_sources\\projected-linux.sockstat.Sockstat.json",
+    "encoding": "UTF-8 JSON array; even when logical source retains original .jsonl/history name",
+    "sha256": "bd285cf759ce47a797ae6ce8b78bc97f34e59cbfe9029e9d149f80c8ec894d74",
+    "original_raw_row": "_raw_index field (history also has _raw_line)"
+  },
+  {
+    "logical_source": "projected-linux.lsof.Lsof.json",
+    "file": "LM\\projected_sources\\projected-linux.lsof.Lsof.json",
+    "encoding": "UTF-8 JSON array; even when logical source retains original .jsonl/history name",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "original_raw_row": "_raw_index field (history also has _raw_line)"
+  }
+]

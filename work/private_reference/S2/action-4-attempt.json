@@ -1,0 +1,9 @@
+{
+  "operation": "connect",
+  "object": "192.168.41.20:18452",
+  "command": "python3 /home/user/bos41-study/S2/peer.py once 192.168.41.20 18452 /home/user/bos41-study/S2/case-journal.jsonl",
+  "concealment": false,
+  "host": "server",
+  "guest_start": "2026-11-29T18:42:15.119121263+00:00",
+  "host_start": "2026-11-29T18:42:15.019647+00:00"
+}

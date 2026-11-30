@@ -1,0 +1,104 @@
+
+
+
+Reading Package Lists... 0%
+
+Reading Package Lists... 100%
+
+Reading Package Lists... Done
+
+
+
+Building Dependency Tree... 0%
+
+Building Dependency Tree... 0%
+
+Building Dependency Tree... 50%
+
+Building Dependency Tree... 50%
+
+Building Dependency Tree... 87%
+
+Building Dependency Tree... Done
+
+
+The following extra packages will be installed:
+
+  libsqlite3  python3  python3-base
+
+The following packages will be upgraded
+
+  python3  python3-base
+
+The following NEW packages will be installed:
+
+  libsqlite3  python3-modules-sqlite3
+
+2 upgraded, 2 newly installed, 0 removed and 172 not upgraded.
+
+Need to get 10.9MB of archives.
+
+After unpacking 1649kB of additional disk space will be used.
+
+
+
+0% [Working]
+            
+Get:1 http://ftp.altlinux.org p11/branch/x86_64/classic libsqlite3 3.53.3-alt1:p11+429263.100.1.1@1786538863 [710kB]
+
+
+            
+0% [1 libsqlite3 31579/710kB 4%]
+                                
+6% [Working]
+            
+Get:2 http://ftp.altlinux.org p11/branch/x86_64/classic python3 3.12.13-alt1:p11+427596.100.2.1@1786178037 [1679kB]
+
+
+            
+6% [2 python3 0/1679kB 0%]
+                          
+21% [Working]
+             
+Get:3 http://ftp.altlinux.org p11/branch/x86_64/classic python3-base 3.12.13-alt1:p11+427596.100.2.1@1786178037 [8412kB]
+
+
+             
+21% [3 python3-base 0/8412kB 0%]
+                                
+80% [3 python3-base 6405205/8412kB 76%]
+                                       
+99% [Working]
+             
+Get:4 http://ftp.altlinux.org p11/branch/x86_64/classic python3-modules-sqlite3 3.12.13-alt1:p11+427596.100.2.1@1786178037 [73.9kB]
+
+
+             
+99% [4 python3-modules-sqlite3 0/73.9kB 0%]
+                                           
+100% [Working]
+              
+Fetched 10.9MB in 1s (10.9MB/s)
+
+Committing changes...
+
+Preparing...                            ################################# [100%]
+
+Updating / installing...
+
+1: python3-base-3.12.13-alt1            ################################# [ 17%]
+
+2: python3-3.12.13-alt1                 ################################# [ 33%]
+
+3: libsqlite3-3.53.3-alt1               ################################# [ 50%]
+
+4: python3-modules-sqlite3-3.12.13-alt1 ################################# [ 67%]
+
+Cleaning up / removing...
+
+5: python3-base-3.12.7-alt1             ################################# [ 83%]
+
+6: python3-3.12.7-alt1                  ################################# [100%]
+
+Done.
+

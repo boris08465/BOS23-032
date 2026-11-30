@@ -1,0 +1,44 @@
+[
+  {
+    "Command": "printf 'BOS41 synthetic teaching note\\n' > /home/user/bos41-study/S1/note.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl create /home/user/bos41-study/S1/note.txt",
+    "CommandTime": "2026-11-29T18:35:31+00:00",
+    "PID": 2292,
+    "Process": "bash",
+    "_raw_index": 5
+  },
+  {
+    "Command": "cat /home/user/bos41-study/S1/note.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl read /home/user/bos41-study/S1/note.txt",
+    "CommandTime": "2026-11-29T18:35:32+00:00",
+    "PID": 2292,
+    "Process": "bash",
+    "_raw_index": 6
+  },
+  {
+    "Command": "cp /home/user/bos41-study/S1/note.txt /home/user/bos41-study/S1/staged.txt && python3 /home/user/bos41-study/S1/event.py /home/user/bos41-study/S1/case-journal.jsonl copy /home/user/bos41-study/S1/staged.txt",
+    "CommandTime": "2026-11-29T18:35:34+00:00",
+    "PID": 2292,
+    "Process": "bash",
+    "_raw_index": 7
+  },
+  {
+    "Command": "python3 /home/user/bos41-study/S1/peer.py listen 192.168.41.10 18451 /home/user/bos41-study/S1/case-journal.jsonl &",
+    "CommandTime": "2026-11-29T18:35:35+00:00",
+    "PID": 2292,
+    "Process": "bash",
+    "_raw_index": 8
+  },
+  {
+    "Command": "sed -i '/\"operation\": \"read\"/d; /\"operation\": \"copy\"/d' /home/user/bos41-study/S1/case-journal.jsonl",
+    "CommandTime": "2026-11-29T18:37:40+00:00",
+    "PID": 2292,
+    "Process": "bash",
+    "_raw_index": 9
+  },
+  {
+    "Command": ": > /home/user/bos41-study/S1/case-history && unset HISTFILE",
+    "CommandTime": "2026-11-29T18:37:41+00:00",
+    "PID": 2292,
+    "Process": "bash",
+    "_raw_index": 10
+  }
+]

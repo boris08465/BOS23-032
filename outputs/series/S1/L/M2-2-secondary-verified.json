@@ -1,0 +1,68 @@
+{
+  "events": [
+    {
+      "operation": "create",
+      "object": "/home/user/bos41-study/S1/note.txt",
+      "time": "2026-11-29T18:35:31.044583+00:00",
+      "status": "result_confirmed",
+      "evidence_ids": [
+        "JS:1"
+      ],
+      "reason": "Journal records file creation"
+    },
+    {
+      "operation": "listen",
+      "object": "192.168.41.10:18451",
+      "time": "2026-11-29T18:35:35.843389+00:00",
+      "status": "command_detected",
+      "evidence_ids": [
+        "JS:2"
+      ],
+      "reason": "Journal confirms listen operation on peer"
+    },
+    {
+      "operation": "connect",
+      "object": "192.168.41.10:18451",
+      "time": "2026-11-29T18:36:51.720938+00:00",
+      "status": "command_detected",
+      "evidence_ids": [
+        "JS:3"
+      ],
+      "reason": "Server journal confirms connection attempt"
+    },
+    {
+      "operation": "connect",
+      "object": "192.168.41.10:18451",
+      "time": "2026-11-29T18:36:51.719033+00:00",
+      "status": "command_detected",
+      "evidence_ids": [
+        "JW:1"
+      ],
+      "reason": "Workstation journal confirms connect operation"
+    }
+  ],
+  "verification": {
+    "rejected": [],
+    "changes": [
+      {
+        "index": 1,
+        "reason": "independent_result_not_confirmed",
+        "before": "result_confirmed",
+        "after": "command_detected"
+      },
+      {
+        "index": 2,
+        "reason": "independent_result_not_confirmed",
+        "before": "result_confirmed",
+        "after": "command_detected"
+      },
+      {
+        "index": 3,
+        "reason": "independent_result_not_confirmed",
+        "before": "result_confirmed",
+        "after": "command_detected"
+      }
+    ],
+    "policy": "truth-free semantic operation/object/citation check; result status constrained by independent state; possible false negatives from rule coverage"
+  }
+}
